@@ -1,0 +1,106 @@
+# .github/workflows/sovereign_ci.yml
+# CLOUD_1 — GITHUB_ACTIONS_CI
+# [P3][I3] · Week 4 · Free 2000 min/month
+# Triggers on push to main · gates: 49/49 tests · grammar contracts · scalar report
+
+name: DIRIME Sovereign CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+
+  grammar_tests:
+    name: Grammar Contracts (49/49)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r IMV/requirements.txt
+          pip install pytest pytest-cov
+
+      - name: Run test suite
+        run: |
+          pytest IMV/tests/ -v --tb=short
+        # GATE: must pass all tests — failure blocks merge
+
+      - name: Run grammar contract tests
+        run: |
+          pytest IMV/tests/test_grammar_contracts.py -v
+        # GATE: new tests from TASK_1.1-1.3
+
+  corpus_integrity:
+    name: Corpus Integrity Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check no duplicate BIBLIO-SOURCES
+        run: |
+          python3 - <<'EOF'
+          import os
+          from pathlib import Path
+          biblia = Path("CORPUS/BIBLIA")
+          if biblia.exists():
+              files = list(biblia.iterdir())
+              names = [f.name for f in files]
+              dupes = [n for n in names if names.count(n) > 1]
+              if dupes:
+                  print(f"FAIL: duplicate files: {dupes}")
+                  exit(1)
+              print(f"OK: {len(files)} BIBLIO-SOURCES, no duplicates")
+          else:
+              print("WARN: CORPUS/BIBLIA not found — skip")
+          EOF
+
+  scalar_report:
+    name: Scalar S Report (artifact)
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r IMV/requirements.txt
+      - name: Generate scalar report
+        run: |
+          python3 - <<'EOF'
+          import json, time, sqlite3
+          from pathlib import Path
+          db = Path("IMV/data/sovereign.db")
+          report = {"timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ"), "scalar": 0.0}
+          if db.exists():
+              try:
+                  conn = sqlite3.connect(str(db))
+                  # Adjust query to match actual schema
+                  row = conn.execute("SELECT scalar FROM system_state ORDER BY id DESC LIMIT 1").fetchone()
+                  if row:
+                      report["scalar"] = round(row[0], 4)
+                  conn.close()
+              except Exception as e:
+                  report["error"] = str(e)
+          Path("scalar_report.json").write_text(json.dumps(report, indent=2))
+          print(f"Scalar S = {report['scalar']}")
+          EOF
+      - name: Upload scalar report
+        uses: actions/upload-artifact@v4
+        with:
+          name: scalar-report
+          path: scalar_report.json
+          retention-days: 30

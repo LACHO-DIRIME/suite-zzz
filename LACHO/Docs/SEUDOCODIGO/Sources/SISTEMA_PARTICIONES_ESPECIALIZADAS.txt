@@ -1,0 +1,37 @@
+SISTEMA DE PARTICIONES ESPECIALIZADAS - ESTRUCTURA MAESTRA
+=================================================================
+
+TOTAL DE TÉRMINOS: 206
+KEYWORDS ESPECIALIZADAS: 7
+PARTICIONES POR KEYWORD: 35
+PARTICIONES TOTALES ESPECIALIZADAS: 245
+
+DISTRIBUCIÓN DE RANGOS:
+1. SLAVE_ESPECIALIZADO:     Rango 1-35    (Términos de ejecución automatizada)
+2. WORKER_ESPECIALIZADO:    Rango 36-70   (Términos de productividad operativa)
+3. ACTOR_ESPECIALIZADO:     Rango 71-105  (Términos de interacción inteligente)
+4. LARGE_ESPECIALIZADO:     Rango 106-140 (Términos de escala y magnitud)
+5. ANCHOR_ESPECIALIZADO:    Rango 141-175 (Términos de fijación referencial)
+6. MENTOR_ESPECIALIZADO:    Rango 176-210 (Términos de guía formativa)
+7. MANTENCE_ESPECIALIZADO:   Rango 211-245 (Términos de soporte sistémico)
+
+CONVENCIONES ACTUALIZADAS:
+- Cada keyword tiene sus propios términos afines
+- Eliminadas convenciones repetidas
+- Rangos no solapados para cada keyword
+- Estructura coherente con el valor conceptual de cada keyword
+
+ARCHIVOS CREADOS:
+- MACHINA_SLAVE_ESPECIALIZADO.txt
+- MACHINA_WORKER_ESPECIALIZADO.txt
+- MACHINA_ACTOR_ESPECIALIZADO.txt
+- MACHINA_LARGE_ESPECIALIZADO.txt
+- MACHINA_ANCHOR_ESPECIALIZADO.txt
+- MACHINA_MENTOR_ESPECIALIZADO.txt
+- MACHINA_MANTENCE_ESPECIALIZADO.txt
+
+REFERENCIAS CRUZADAS:
+Los términos originales de FIRST/INPUT/OUTPUT/LAST se mantienen
+como referencia histórica, pero las nuevas particiones
+especializadas reemplazan la estructura anterior
+para mayor coherencia conceptual.

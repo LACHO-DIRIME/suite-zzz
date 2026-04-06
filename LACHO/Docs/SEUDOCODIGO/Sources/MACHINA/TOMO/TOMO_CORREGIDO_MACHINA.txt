@@ -1,0 +1,228 @@
+LEXICOGRAFIA ACRONOMICA DE LAS MAQUINAS DE PROCESAMIENTO - VERSIÓN CORREGIDA
+===========================================================================
+
+<algoritmico>
+COMPUTO 
+[c:UNIDAD_DISPOSITIVO]
+[o:OMISION_OPERACION]
+[m:TOKEN_MATEMATICO]
+[u:UNIDAD_USUARIO]
+[t:MODELO_TECNICO]
+[_o:TERMINO_FUNCIONAL]
+[a:UNIDAD_EXTRAIBLE_INDEXABLE]
+[b:NIVEL_OSCURIDAD_DATOS]
+[l:LIMITE_SUPERIOR_ECONOMICO]
+[e:UNIDAD_ACCESO_DISPOSITIVO]
+[p:RESTRICCION_LOGITUD]
+
+COMPUTABLE 
+[c:/CARGA_TECNICA]
+[o:/OMISION_ORIGEN]
+[m:/MITAD_BUSQUEDA]
+[p:/LOGITUD_COHERENTE]
+[u:/ECONOMIA_FINANCIERA/MANEJO_LOANS]
+[t:/TRANSITOR_AMISTOSO]
+[a:/INDEXACION_NIVEL_GRAFICO]
+[b:/NIVEL_OSCURIDAD_DATOS]
+[l:/LIMITE_SUPERIOR_ECONOMICO]
+[e:/UNIDAD_ACCESO_DISPOSITIVO]
+
+COMPUTACION
+[.com/REGISTRO_BLANDO]
+[.om/LIDER_AXEPTICOS]
+[.p/RESTRICCION_LOGITUD]
+[Compu:_ESPACIO_TRABAJO] - integra componentes de lenguaje -- base cultural escrita
+[Ingreso:_FORMATO_FORMACION] - integra componentes de razon -- dualidad razon ego/razon sin palabras
+[u:/MATEMATICO_ECONOMISTA] - integra elementos lexico ---- imparcialidad dataje -- LEXICOGRAFO+=$dataje
+[t:/TECNICATURA_MODELAR] - LEXICOGRAFO+=@armable -- influencer creativo -- LEXICOGRAFO+=dato_influencer
+[a:/INDEXACION_NIVEL_GRAFICO] - TABLA_CONVENCIONAL_GRADO_ASIGNACION -- LEXICOGRAFIA DE NIVELES
+[c:/CARGA_CAPAS]
+[i:INDICE_NIPON] - LEXICOGRAFO+=lexuno,+=gramdom,+=taxis
+[/o..] - ORDEN_LEXICOGRAFICO_LEXICO_FUENTES_NIPONAS - LEXICOGRAFO+=taxin,+=taximp,+=taxyz; +=ramword,+tori_nipon
+[/n..] - LEXICOGRAFO+=director,+=/capa,+=.nivel;+=:fase;+=modelado -- ONTOLOGICO+='[]'IMPERATIVO,+='[c:]'COMANDO_LEXICOGRAFO
+
+COMPUTADORA
+'./.':PASO_A_NIVEL
+'//.':SIGUIENTE_ORDEN_SUBINDICE - LEXICOGRAFO+=ingresar -- ONTOLOGICO+='{c://.}',IMPERATIVO+=[c:/tomo]
+TAXONOMICO+='tomo:{./.katakana./.KANJI./.caracter_UNICODE./.[c:/tori_nipon]./.[c:/ramword]./.+=[c:/]./.director./.+[c:]./.[]./.modelado./.fase./.nivel./.capa./.+=director./././.[/n..]
+DECLARATIVO+=+=ramword,+tori_nipon - #./.taximp./.taxin./.taxyz./.DECLARATIVO -#./././.[/o..] /[_].taxis./../.[_].gramdom./../.[_].lexuno
+DECLARATIVO+=/ - ./.[i:INDICE_NIPON]./.[c:/CARGA_CAPAS]./.[a:INDEXACION_NIVEL_GRAFICO]./. LEXICOGRAFIA_DE_NIVELES./.TABLA_CONVENCIONAL_GRADO_ASIGNACION
+DECLARATIVO+=/Superficie_particionada(%ahora)./.Superficie_particionable(..antes)./.GRAMATICAL+=Cantidad_unidades./.Tipo_dato GRAMATICAL./.dato_influencer
+LEXICOGRAFO+=@armable - influencer creativo - LEXICOGRAFO+./.[t:/TECNICATURA_MODELAR]./.DECLARATIVO IMPERATIVO +=$dataje(LEXICOGRAFIA,ACRONOMICA,DE,LAS,MAQUINAS,DE,PROCESAMIENTO,:,COMPUTO,COMPUTABLE,COMPUTACION)./.}
+
+ingresar+=INFORMACION././/.{c//.INFORMANTE}././/.ingresar+=INFORMATICA././/.[c:/tomo INFORMANTE]././/.tomo:{FORMANTE}
+././/../.COMPUTACION././/.COMPUTABLE././/.COMPUTO././/.PROCESAMIENTO././/.DE././/.MAQUINAS././/.LAS././/.DE././/.ACRONOMICA././/.LEXICOGRAFICA././/.$dataje{DECLARATIVO,IMPERATIVO,./.,[t:/TECNICATURA_MODELAR]}
+_c././/.@armable+=INFORMANTE./.o././/.dato_influencer+=Cantidad_unidades INFORMATICA./...antes+=fila./.%ahora dato+=INFORMADOR
+././/.INFORME./.Superficie_particion_leida(despues.ORDENADO.despues.ORDENADOR.despues.ORDENANTE+=director despues+=./.ORDENANTE[_].taxis)
+
+ORDENAMIENTO.dato_influencer+="SI NO SE VEN LOS LIMITES, NO SE TIENEN LIMITES"
+ORDENAMIENTO.dato_influencer+=TELEMATICA
+ORDENAMIENTO.dato_influencer+=DATO
+ORDENAMIENTO.dato_influencer+=DATADO
+ORDENAMIENTO.dato_influencer+=DATAMIENTO
+ORDENAMIENTO.dato_influencer+=DATACION
+ORDENAMIENTO.dato_influencer+=DATAJE
+ORDENAMIENTO.dato_influencer+='RAZON SIN PALABRAS'
+ORDENAMIENTO.dato_influencer.taxis+='COMPUTACION CADENAS RESTRINGIBLES''[c:/]'INSTRUCCION_TIPO_GRAMDOM: LEXICOGRAFO+='[c:/ramword]';'[c:/tori_nipon]' SEMIOLOGIA+='caracter_UNICODE' : lexicografo+='KANJI' : GRAMATICAL+=katakana: SINTACTICO+=hiragana
+"RIESGO DE LA INTELIGENCIA ARTIFICIAL: EL EGO SOLO EXISTE SI HAY PALABRAS"
+ORDENAMIENTO.dato_influencer.gramdom._.lexuno._.taxis._CON+=CONDUCTO_CON+=CONDUCTOR_CON+=CONDUCTIBILIDAD_CON+=CONDUCION_CON+=CONDUCTIBIBLE_CON+=CONDUCIBLE_CON+=CAPA.ORDENADOR_ORDENAMIENTO_CON+=CAPA '-' "insidencia superficie"_CON+=CAPACIDAD_CON+=CAPACITABLE_CON+=CAPACITOR_CON
+"NEGACION DE INTERES OPCIONAL SUPERIOR"
+taximp.taxin.[NIVEL.om_o+=KANJI_o_CON+=hiragana]
+
+'ORDENANTE'"director"_con'_':"+="_
+COMPUTABLE SEMILOLOGIA+=[_].com.om_o_CON+=KANJI.com_COM_o+=hiragana
+[_].com+=COMPUTO 
+[_].com.om=CARGA_TECNICA_o+
+[c:/_o+[_]]
+[_].com.om=OMISION_ORIGEN_o+
+[o:/_o+[_{_}[_][_]]
+[_].com.om=MITAD_BUSQUEDA_o:
+[m:/_]
+[_].com.om=LOGITUD:COHERENTE_a:
+[_:/LOGITUD_COHERENTE]
+[u:/ECONOMIA_FINANCIERA/MANEJO_LOANS]
+[t:/TRANSITOR_AMISTOSO]
+[a:UNIDAD_EXTRAIBLE_INDEXABLE]
+[b:NIVEL_OSCURIDAD_DATOS]
+[l:LIMITE_SUPERIOR_ECONOMICO]
+[e:UNIDAD_ACCESO_DISPOSITIVO]
+
+<referencial_reverencial_PRAXIS>
+NIVELIDAD - insidencia superficie
+NIVELISMO
+NIVELADOR
+FAZ
+FASE
+FACETADO
+FACETADOR
+FACETISMO
+CARA
+CARACTER
+CARACTERISTICA
+CARACTERIZADOR
+CARACTERIZABLE
+
+<axis>
+PAR
+PALABRA
+HECHOS
+PARALELISMO PALABRAS HECHOS
+
+<director>
+CARA
+ETIQUETA
+POTENCIAL
+</director>
+
+MUTABILIDAD
+MUTACION
+MUTADOR
+MUTANTE
+
+<teoria_de_listas_semanticas>
+MUTABILIDAD VACIO RECEPTIVO
+MUTADOR VACIO CONDUCTIVO
+FINAL MUTABILIDAD
+MUTACION FINAL HACIA TOKEN "QI/KI" 5º esencia
+64 TOKENS MUTANTES PROTOCOLO MENSAJERIA
+64 TOKENS MUTANTES PROTOCOLO MENSAJES
+64 TOKENS MUTANTES CREACION OBJETOS
+
+<indexaciones>
+CARA VALOR
+CARACTER VALOR
+LETRA VALOR
+PALABRA VALOR
+
+<valoraciones>
+UNO
+UNICIMO
+UNIDAD
+UNITARIO
+UNIDECIMAL
+UNIHEXADECIMAL
+UNIOCTAL
+UNIBINARIO
+UNITARIAMENTE
+UNITARIAMIENTO
+UNIDAD
+UNIDECIMO
+UNICIDAD
+UNION
+UNIBLE
+UNTOR - actor metodo motor
+</valoraciones>
+
+PARTE APARTADO
+PARTE TOMO
+</indexaciones>
+
+PARTICIPACION
+PARTICIPIO
+PARTICION - influencia superficie
+PARTICULA
+PARTICULARMENTE
+
+<teoria_de_listas_semanticas>
+CONSUL - auto dirimente
+</axis>
+
+CONSULADO - agencia actor
+CONSULTA - universo expectral
+CONSULTANTE - universal
+CONSOLIDACION - integrista modular
+CONSOLIDANTE - integral
+CONSOLIDADOR - cero conceptual -- cero ego -- "KU" = SIN LENGUAJE FORMAL ni razon IDIOMATICA
+CONSOLIDADO - unidad
+CONSOLIDAD - unitarismo
+CONSOLIDISTA - participacion unitaria
+CONSOLIDAMIENTO - extension unitario
+CONSOLIDAMIENTACION - expansion unidad
+</referencial_reverencial_PRAXIS>
+</algoritmico>
+
+CONVENCIONES ESPECIALIZADAS POR KEYWORD - SISTEMA CORREGIDO:
+
+PARA MÉTODOS USANDO TEORÍA DE PARTICIONES:
+largo/longitud/indexacion><superficie=<cantidad particiones
+ancho/latitud/ingresos/peso<>superficie=>cantidad particiones
+
+LAYERS ESPECIALIZADOS COHERENTES:
+- SLAVE: Procesos datos ejecución automatizada - [c:] CARGA/COMANDO
+- WORKER: Tareas productividad operativa - [o:] OMISION/OPERACION  
+- ACTOR: Interacción comportamiento inteligente - [m:] TOKEN/MATEMATICO
+- LARGE: Escala magnitud expansiva - [u:] UNIDAD/USUARIO
+- ANCHOR: Fijación estabilidad referencial - [t:] MODELO TECNICO
+- MENTOR: Guía desarrollo formativo - [_o:] TERMINO FUNCIONAL
+- MANTENCE: Soporte conservación sistémica - [a:] UNIDAD EXTRAIBLE INDEXABLE
+
+SEPARADORES CORREGIDOS Y ESPECIALIZADOS:
+[c:] - CARGA/COMANDO (SLAVE)
+[o:] - OMISION/OPERACION (WORKER)
+[m:] - TOKEN/MATEMATICO (ACTOR)
+[u:] - UNIDAD/USUARIO (LARGE)
+[t:] - MODELO_TECNICO (ANCHOR)
+[_o:] - TERMINO_FUNCIONAL (MENTOR)
+[a:] - UNIDAD_EXTRAIBLE_INDEXABLE (MANTENCE)
+[b:] - NIVEL_OSCURIDAD_DATOS (compartido)
+[l:] - LIMITE_SUPERIOR_ECONOMICO (compartido)
+[e:] - UNIDAD_ACCESO_DISPOSITIVO (compartido)
+[p:] - RESTRICCION_LOGITUD (compartido)
+
+OPERADORES CORREGIDOS:
+[.com/] - REGISTRO_BLANDO
+[.om/] - LIDER_AXEPTICOS
+[.p/] - RESTRICCION_LOGITUD
+[Compu:_] - ESPACIO_TRABAJO
+[Ingreso:_] - FORMATO_FORMACION
+[/o..] - ORDEN_LEXICOGRAFICO
+[/n..] - NIVELES_DECLARATIVO
+[i:] - INDICE_NIPON
+
+ESTRUCTURA ALGORITMICA CORREGIDA:
+- Eliminados duplicados y inconsistencias
+- Separadores especializados por keyword
+- Coherencia en nomenclatura (guiones bajos consistentes)
+- Corrección de "Kanju" a "KANJI"
+- Estructura modular y escalable
+- Integración con sistema de particiones especializadas

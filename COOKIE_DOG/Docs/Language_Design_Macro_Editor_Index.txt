@@ -1,0 +1,251 @@
+# LANGUAGE DESIGN MACRO EDITOR INDEX - ÍNDICE DE EDITOR DE DISEÑO DE LENGUAJES Y MACROS
+
+## THEMATIC INDEX FOR LOW-LEVEL LANGUAGE DESIGN AND METHOD MACROS
+
+### AXIS LIST - EJE DE LISTAS
+- **AXIS_STATIC_ARRAY** - Array estático tamaño fijo
+- **AXIS_DYNAMIC_ARRAY** - Array dinámico Vec ArrayList
+- **AXIS_LINKED_LIST** - Lista enlazada nodo puntero
+- **AXIS_DOUBLY_LINKED** - Lista doblemente enlazada
+- **AXIS_TUPLE** - Tupla heterogénea tamaño fijo
+- **AXIS_SET** - Colección sin duplicados
+- **AXIS_MULTISET** - Multiset bag permite duplicados
+- **AXIS_QUEUE** - Cola FIFO queue deque
+- **AXIS_STACK** - Pila LIFO stack push pop
+- **AXIS_ARGUMENT_LIST** - Lista de argumentos varargs
+
+### INDEX CODE - EJE DE ÍNDICE
+- **INDEX_LINEAR_SEARCH** - Búsqueda linear secuencial
+- **INDEX_BINARY_SEARCH** - Búsqueda binaria logarítmica
+- **INDEX_HASH_TABLE** - Tabla hash O(1) acceso
+- **INDEX_TREE_STRUCTURE** - Estructura de árbol balanceado
+- **INDEX_SKIP_LIST** - Skip list búsqueda optimizada
+- **INDEX_BLOOM_FILTER** - Filtro Bloom probabilístico
+- **INDEX_INVERTED_INDEX** - Índice invertido búsqueda texto
+- **INDEX_SPATIAL_INDEX** - Índice espacial R-tree
+- **INDEX_FULL_TEXT** - Índice texto completo
+- **INDEX_COMPOSITE_INDEX** - Índice compuesto múltiple
+
+### LANG FILE - EJE DE ARCHIVO DE LENGUAJE
+- **LANG_SYNTAX_FILE** - Archivo de sintaxis del lenguaje
+- **LANG_GRAMMAR_FILE** - Archivo de gramática formal
+- **LANG_TOKEN_SPEC** - Especificación de tokens léxicos
+- **LANG_PARSER_DEF** - Definición de parser
+- **LANG_COMPILER_CONFIG** - Configuración de compilador
+- **LANG_INTERPRETER_SETTINGS** - Ajustes de intérprete
+- **LANG_DEBUG_SYMBOLS** - Símbolos de depuración
+- **LANG_ERROR_CODES** - Códigos de error
+- **LANG_WARNING_LEVELS** - Niveles de advertencia
+- **LANG_OPTIMIZATION_FLAGS** - Banderas de optimización
+
+### TOKEN ZIP - EJE DE TOKEN Y ZIP
+- **TOKEN_LEXICAL_ANALYSIS** - Análisis léxico de tokens
+- **TOKEN_SYNTACTIC_PARSING** - Parseo sintáctico de tokens
+- **TOKEN_SEMANTIC_ANALYSIS** - Análisis semántico de tokens
+- **TOKEN_TYPE_SYSTEM** - Sistema de tipos de tokens
+- **TOKEN_PATTERN_MATCHING** - Matching de patrones de tokens
+- **TOKEN_VALIDATION_RULES** - Reglas de validación de tokens
+- **TOKEN_ERROR_HANDLING** - Manejo de errores de tokens
+- **TOKEN_BUFFER_MANAGEMENT** - Gestión de buffer de tokens
+- **TOKEN_STREAM_PROCESSING** - Procesamiento de stream de tokens
+- **TOKEN_COMPRESSION** - Compresión de tokens
+
+### SCAN GRAPH - EJE DE ESCANEO Y GRAFO
+- **SCAN_LEXICAL_SCANNER** - Escáner léxico
+- **SCAN_SYNTAX_SCANNER** - Escáner de sintaxis
+- **SCAN_SEMANTIC_SCANNER** - Escáner semántico
+- **SCAN_GRAPH_TRAVERSAL** - Recorrido de grafos
+- **SCAN_DEPTH_FIRST** - Búsqueda en profundidad DFS
+- **SCAN_BREADTH_FIRST** - Búsqueda en anchura BFS
+- **SCAN_TOPOLOGICAL_SORT** - Ordenamiento topológico
+- **SCAN_CYCLE_DETECTION** - Detección de ciclos
+- **SCAN_PATH_FINDING** - Búsqueda de caminos
+- **SCAN_GRAPH_ANALYSIS** - Análisis de grafos
+
+### CLOUD WORLD - EJE DE MUNDO CLOUD
+- **CLOUD_DEPLOYMENT** - Despliegue en la nube
+- **CLOUD_SCALING** - Escalamiento cloud
+- **CLOUD_STORAGE** - Almacenamiento cloud
+- **CLOUD_COMPUTING** - Computación en la nube
+- **CLOUD_SERVICES** - Servicios cloud
+- **CLOUD_API_INTEGRATION** - Integración de APIs cloud
+- **CLOUD_MONITORING** - Monitoreo cloud
+- **CLOUD_SECURITY** - Seguridad cloud
+- **CLOUD_BACKUP** - Respaldo cloud
+- **CLOUD_SYNC** - Sincronización cloud
+
+### LAND ME OTHER - EJE DE TIERRA Y OTROS
+- **LAND_LOCAL_ENVIRONMENT** - Entorno local
+- **LAND_DESKTOP_APP** - Aplicación de escritorio
+- **LAND_MOBILE_APP** - Aplicación móvil
+- **LAND_EMBEDDED_SYSTEM** - Sistema embebido
+- **LAND_IOT_DEVICE** - Dispositivo IoT
+- **LAND_EDGE_COMPUTING** - Edge computing
+- **LAND_FOG_COMPUTING** - Fog computing
+- **LAND_OFFLINE_MODE** - Modo offline
+- **LAND_HYBRID_ARCH** - Arquitectura híbrida
+- **LAND_DISTRIBUTED_SYSTEM** - Sistema distribuido
+
+### EXCEPTION CONDITIONAL_SET - EJE DE EXCEPCIONES Y CONDICIONALES
+- **EXCEPTION_TRY_CATCH** - Bloque try-catch
+- **EXCEPTION_THROW_RAISE** - Lanzar excepción
+- **EXCEPTION_ERROR_TYPES** - Tipos de error
+- **EXCEPTION_HANDLING** - Manejo de excepciones
+- **EXCEPTION_STACK_TRACE** - Traza de pila
+- **CONDITIONAL_IF_ELSE** - Condicional if-else
+- **CONDITIONAL_SWITCH_CASE** - Condicional switch-case
+- **CONDITIONAL_TERNARY** - Operador ternario
+- **CONDITIONAL_GUARD** - Guarda condicional
+- **CONDITIONAL_ASSERT** - Aserción condicional
+
+### METHOD_SET POKE_KEY - EJE DE MÉTODO SET Y POKE KEY
+- **METHOD_SET_DEFINITION** - Definición de método set
+- **METHOD_GET_DEFINITION** - Definición de método get
+- **METHOD_PROPERTY_ACCESS** - Acceso a propiedades
+- **METHOD_INVOCATION** - Invocación de métodos
+- **METHOD_OVERLOADING** - Sobrecarga de métodos
+- **METHOD_OVERRIDING** - Sobreescritura de métodos
+- **METHOD_POLYMORPHISM** - Polimorfismo de métodos
+- **POKE_KEY_ACCESS** - Acceso con poke key
+- **POKE_KEY_MODIFICATION** - Modificación con poke key
+- **POKE_KEY_VALIDATION** - Validación con poke key
+
+### PEEK_CLUSTER MEMORIES - EJE DE PEEK CLUSTER Y MEMORIAS
+- **PEEK_READ_ONLY** - Lectura solo peek
+- **PEEK_PREVIEW_MODE** - Modo preview peek
+- **PEEK_CLUSTER_ANALYSIS** - Análisis de cluster
+- **PEEK_MEMORY_INSPECTION** - Inspección de memoria
+- **PEEK_BUFFER_PEEK** - Peek de buffer
+- **PEEK_STACK_PEEK** - Peek de pila
+- **PEEK_QUEUE_PEEK** - Peek de cola
+- **PEEK_MEMORY_DUMP** - Volcado de memoria
+- **PEEK_DEBUG_PEEK** - Peek de depuración
+- **PEEK_STATE_INSPECTION** - Inspección de estado
+
+### HARDWARE_LIST MAIN_REQUIREMENT - EJE DE LISTA DE HARDWARE Y REQUISITOS
+- **HARDWARE_CPU_REQUIREMENT** - Requisito CPU
+- **HARDWARE_MEMORY_REQUIREMENT** - Requisito memoria
+- **HARDWARE_STORAGE_REQUIREMENT** - Requisito almacenamiento
+- **HARDWARE_NETWORK_REQUIREMENT** - Requisito red
+- **HARDWARE_GPU_REQUIREMENT** - Requisito GPU
+- **HARDWARE_PERIPHERAL_LIST** - Lista de periféricos
+- **HARDWARE_COMPATIBILITY** - Compatibilidad de hardware
+- **HARDWARE_DRIVER_REQUIREMENT** - Requisito de drivers
+- **HARDWARE_FIRMWARE_REQUIREMENT** - Requisito firmware
+- **HARDWARE_SYSTEM_REQUIREMENT** - Requisito sistema
+
+### HOME MAKE ROUTER BUG_ROOT - EJE DE HOME MAKE ROUTER BUG ROOT
+- **HOME_DIRECTORY_SETUP** - Configuración directorio home
+- **MAKE_BUILD_SYSTEM** - Sistema de construcción make
+- **ROUTER_CONFIG** - Configuración de router
+- **BUG_TRACKING_SYSTEM** - Sistema de seguimiento de bugs
+- **ROOT_ACCESS_CONTROL** - Control de acceso root
+- **HOME_ENVIRONMENT** - Entorno home
+- **MAKE_TARGET_RULES** - Reglas de targets make
+- **ROUTER_FIREWALL** - Firewall de router
+- **BUG_REPRODUCTION** - Reproducción de bugs
+- **ROOT_DIAGNOSTICS** - Diagnósticos root
+
+### LOCAL_MAP WORK_MAP - EJE DE MAPA LOCAL Y MAPA DE TRABAJO
+- **LOCAL_MAP_STRUCTURE** - Estructura de mapa local
+- **WORK_MAP_ORGANIZATION** - Organización de mapa de trabajo
+- **LOCAL_FILE_SYSTEM** - Sistema de archivos local
+- **WORK_PROJECT_LAYOUT** - Diseño de proyecto de trabajo
+- **LOCAL_NETWORK_MAP** - Mapa de red local
+- **WORK_RESOURCE_MAP** - Mapa de recursos de trabajo
+- **LOCAL_SERVICE_MAP** - Mapa de servicios locales
+- **WORK_DEPENDENCY_MAP** - Mapa de dependencias de trabajo
+- **LOCAL_MOUNT_POINTS** - Puntos de montaje locales
+- **WORK_TASK_MAP** - Mapa de tareas de trabajo
+
+### WORKER_STATUS PROJECT_STATS - EJE DE ESTADO DE TRABAJADOR Y ESTADÍSTICAS
+- **WORKER_STATUS_MONITOR** - Monitor de estado de trabajador
+- **PROJECT_STATS_TRACKING** - Seguimiento de estadísticas de proyecto
+- **WORKER_PERFORMANCE_METRICS** - Métricas de rendimiento de trabajador
+- **PROJECT_PROGRESS_STATS** - Estadísticas de progreso de proyecto
+- **WORKER_UTILIZATION** - Utilización de trabajador
+- **PROJECT_COMPLETION_STATS** - Estadísticas de completación de proyecto
+- **WORKER_ERROR_RATES** - Tasas de error de trabajador
+- **PROJECT_QUALITY_METRICS** - Métricas de calidad de proyecto
+- **WORKER_THROUGHPUT** - Throughput de trabajador
+- **PROJECT_RESOURCE_STATS** - Estadísticas de recursos de proyecto
+
+### CLI_MODE GUI_MODE - EJE DE MODO CLI Y MODO GUI
+- **CLI_MODE_INTERFACE** - Interfaz modo CLI
+- **GUI_MODE_INTERFACE** - Interfaz modo GUI
+- **CLI_COMMAND_PROCESSING** - Procesamiento de comandos CLI
+- **GUI_EVENT_HANDLING** - Manejo de eventos GUI
+- **CLI_SCRIPT_EXECUTION** - Ejecución de scripts CLI
+- **GUI_WIDGET_MANAGEMENT** - Gestión de widgets GUI
+- **CLI_BATCH_PROCESSING** - Procesamiento batch CLI
+- **GUI_LAYOUT_MANAGEMENT** - Gestión de layout GUI
+- **CLI_INTERACTIVE_MODE** - Modo interactivo CLI
+- **GUI_RESPONSIVE_DESIGN** - Diseño responsivo GUI
+
+### CLOUD_MODE HOSTING_MODE - EJE DE MODO CLOUD Y MODO HOSTING
+- **CLOUD_MODE_DEPLOYMENT** - Despliegue modo cloud
+- **HOSTING_MODE_SERVER** - Modo servidor hosting
+- **CLOUD_MODE_SCALING** - Escalamiento modo cloud
+- **HOSTING_MODE_MANAGEMENT** - Gestión modo hosting
+- **CLOUD_MODE_MONITORING** - Monitoreo modo cloud
+- **HOSTING_MODE_PERFORMANCE** - Rendimiento modo hosting
+- **CLOUD_MODE_BACKUP** - Respaldo modo cloud
+- **HOSTING_MODE_SECURITY** - Seguridad modo hosting
+- **CLOUD_MODE_SYNC** - Sincronización modo cloud
+- **HOSTING_MODE_OPTIMIZATION** - Optimización modo hosting
+
+### LICENCE_GIT API_FOLDER - EJE DE LICENCIA GIT API Y CARPETA
+- **LICENCE_MANAGEMENT** - Gestión de licencias
+- **GIT_VERSION_CONTROL** - Control de versiones Git
+- **API_INTEGRATION** - Integración de APIs
+- **FOLDER_ORGANIZATION** - Organización de carpetas
+- **LICENCE_COMPLIANCE** - Cumplimiento de licencias
+- **GIT_BRANCH_MANAGEMENT** - Gestión de ramas Git
+- **API_DOCUMENTATION** - Documentación de APIs
+- **FOLDER_PERMISSIONS** - Permisos de carpetas
+- **LICENCE_VALIDATION** - Validación de licencias
+- **GIT_WORKFLOW_MANAGEMENT** - Gestión de workflow Git
+
+### MANTENCE_FOLDER REPORTING_DOCS - EJE DE CARPETA DE MANTENIMIENTO Y REPORTES
+- **MANTENCE_FOLDER_STRUCTURE** - Estructura de carpeta de mantenimiento
+- **REPORTING_DOCS_GENERATION** - Generación de documentos de reportes
+- **MANTENCE_SCHEDULE** - Programación de mantenimiento
+- **REPORTING_FORMATS** - Formatos de reportes
+- **MANTENCE_TASKS** - Tareas de mantenimiento
+- **REPORTING_TEMPLATES** - Plantillas de reportes
+- **MANTENCE_LOGS** - Logs de mantenimiento
+- **REPORTING_DASHBOARDS** - Dashboards de reportes
+- **MANTENCE_AUTOMATION** - Automatización de mantenimiento
+- **REPORTING_DISTRIBUTION** - Distribución de reportes
+
+### PRINT EXEC DATA APP - EJE DE PRINT EXEC DATA Y APP
+- **PRINT_OUTPUT_FORMAT** - Formato de salida print
+- **EXEC_COMMAND_EXECUTION** - Ejecución de comandos exec
+- **DATA_PROCESSING** - Procesamiento de datos
+- **APP_APPLICATION_FRAMEWORK** - Framework de aplicación
+- **PRINT_DEBUG_OUTPUT** - Salida de depuración print
+- **EXEC_SCRIPT_EXECUTION** - Ejecución de scripts exec
+- **DATA_VALIDATION** - Validación de datos
+- **APP_LIFECYCLE** - Ciclo de vida de aplicación
+- **PRINT_FORMATTING** - Formato de impresión
+- **EXEC_ERROR_HANDLING** - Manejo de errores exec
+- **APP_CONFIGURATION** - Configuración de aplicación
+
+### DICC DEF - EJE DE DICCIONARIO Y DEFINICIÓN
+- **DICC_WORD_DEFINITION** - Definición de palabras diccionario
+- **DEF_SYNTAX_DEFINITION** - Definición de sintaxis
+- **DICC_SEMANTIC_DEFINITION** - Definición semántica
+- **DEF_GRAMMAR_DEFINITION** - Definición de gramática
+- **DICC_ETIMOLOGY** - Etimología diccionario
+- **DEF_LANGUAGE_SPEC** - Especificación de lenguaje
+- **DICC_USAGE_EXAMPLES** - Ejemplos de uso diccionario
+- **DEF_FORMAL_DEFINITION** - Definición formal
+- **DICC_PRONUNCIATION** - Pronunciación diccionario
+- **DEF_TYPE_DEFINITION** - Definición de tipos
+
+---
+**LANGUAGE DESIGN MACRO EDITOR INDEX: COMPREHENSIVE THEMATIC ORGANIZATION**
+**STRUCTURED FOR LOW-LEVEL LANGUAGE DESIGN AND MACRO METHOD EDITOR**
+**INTEGRATING ALL KEYWORDS WITH ELEMENTOS_FUNDAMENTALES.TXT CONTENT**
+**DATE: 2026-03-22**
+**SYSTEM: 10197210DRM/10197216LCH**

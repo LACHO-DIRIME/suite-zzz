@@ -1,0 +1,76 @@
+/* NEW LANGUAGE TEMPLATE — new_language.lang
+   Copy this file to LANG/samples/YOUR_LANG.lang
+   and edit to define your language.
+   Lang Design IDE v0.1.0 */
+
+/* ===================================================
+   STEP 1: Define your language metadata
+   =================================================== */
+
+LANG_ID    = "YOUR_LANG"
+LANG_VER   = "0.1"
+LANG_DESC  = "Brief description of what this language does"
+
+/* ===================================================
+   STEP 2: Define keywords
+   =================================================== */
+
+KEYWORDS ::= [
+    "KEYWORD_1",
+    "KEYWORD_2",
+    "KEYWORD_3"
+]
+
+/* ===================================================
+   STEP 3: Define operators
+   =================================================== */
+
+OPERATORS ::= [
+    "=>",     /* maps to / produces */
+    "=><=" ,  /* sovereign bind (LACHO-style) */
+    "::=",    /* definition (CONV-style) */
+    "|",      /* alternative */
+    "&"       /* conjunction */
+]
+
+/* ===================================================
+   STEP 4: Define the canonical sentence structure
+   =================================================== */
+
+/* Replace with your language's sentence structure.
+   LACHO example:
+   SENTENCE ::= LIBRARY SUBJECT BIND VERB OBJECT KNOT TERM
+   
+   COOKIE_DOG example:
+   SENTENCE ::= METHOD PATH => RESPONSE_TYPE
+*/
+
+SENTENCE ::= ELEMENT_1 ELEMENT_2 OPERATOR ELEMENT_3
+
+/* ===================================================
+   STEP 5: Write example sentences
+   =================================================== */
+
+/* Valid sentence 1 */
+KEYWORD_1 subject => object
+
+/* Valid sentence 2 */
+KEYWORD_2 subject => { result_1, result_2 }
+
+/* ===================================================
+   STEP 6: Define error cases for testing
+   =================================================== */
+
+/* These should FAIL validation: */
+/* INVALID: missing operator */
+/* KEYWORD_1 subject object */
+
+/* INVALID: unknown keyword */
+/* UNKNOWN_KW subject => object */
+
+/* ===================================================
+   STEP 7: Create your spec JSON
+   Copy LANG/specs/lacho_spec.json
+   Edit for your language and save as:
+   LANG/specs/YOUR_LANG_spec.json
+   =================================================== */

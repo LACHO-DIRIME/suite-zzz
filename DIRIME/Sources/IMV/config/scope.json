@@ -1,0 +1,27 @@
+{
+  "name": "IMV_core_modules",
+  "allowed_modules": [
+    "grammar",
+    "samu",
+    "ledger",
+    "chat",
+    "main",
+    "crypto",
+    "social"
+  ],
+  "status": "ACTIVE",
+  "crypto": {
+    "seats": ["HEAD", "KEY", "LINK", "SEAL", "SHIELD", "SPARK", "FLOW", "WAY"],
+    "status": "partial",
+    "ram_budget_mb": 50,
+    "implementation_percentage": 45
+  },
+  "social": {
+    "components": ["SCHEDULER", "MASKING", "NOTE", "RELAY", "DRIP", "CHAIR", "HEADCAT", "STREAMING", "LAUNCH_BOT"],
+    "status": "partial",
+    "ram_budget_mb": 100,
+    "implementation_percentage": 37,
+    "agents_loaded": 10,
+    "endpoints_available": 12
+  }
+}

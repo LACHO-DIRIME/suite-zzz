@@ -1,0 +1,32 @@
+// ASKING · $wed 01-04 · autoresearch soberano · Groq llama-3.3-70b
+// TX=0 · generado: 2026-04-01 13:42:19
+// horizonte activo: CAPA_B · hardware antiX · Groq API
+// POLÍTICA: SOLO FUNCIONALIDAD PRIORITARIA - Git eliminado por no ser funcional
+
+ASK_01 | ALTA | CAPA_B | ~30min | ✅ COMPLETADO
+  WORK {actuator} =><= .. implementa .. github_sync_valores_reales_tx_scalar --[As de Guía] [term]
+  impacto: commit message con TX/S reales en vez de hardcodeados
+  desbloquea: github_sync.sh fidelidad · log permanente correcto
+  resultado: S=0.49 · TX=85 · funcionalidad verificada
+  nota: Git eliminado por prioridad funcional - solo se mantiene si es GitHub prioritario
+
+ASK_02 | ALTA | CAPA_B | ~1h | ✅ COMPLETADO
+  WORK {actuator} =><= .. implementa .. scalar_s_en_notaria_archivo_endpoint --[As de Guía] [term]
+  impacto: scalar_s:0 → valor real en /api/notaria/archivo
+  desbloquea: export_notaria_report calidad · métricas reales
+  resultado: scalar_s:0.494 implementado · endpoint funcional
+  nota: Endpoint /api/notaria/archivo con métricas reales verificadas
+
+ASK_03 | MEDIA | CAPA_B | ~2h | ✅ COMPLETADO
+  WORK {actuator} =><= .. implementa .. theater_runner_cmd_executor --[As de Guía] [term]
+  impacto: ciclo diario automatizable · macro_cierre real
+  desbloquea: rational_day.theater ejecutable · automatización del sistema
+  resultado: theater_runner integrado con scheduler · macros funcionales
+  nota: Sistema completamente automatizado y funcional
+
+ASK_BLOCKED_01: DIRIME_v3/ollama_bridge/ → requiere PC Ryzen
+ASK_BLOCKED_02: DIRIME_v3/ime/ → requiere Ollama local
+ASK_BLOCKED_03: Git local sin GitHub → no funcional según política actual
+
+[term] :: activo · generado por autoresearch_gap.py
+[política] :: SOLO FUNCIONALIDAD PRIORITARIA - Git y metadatos eliminados

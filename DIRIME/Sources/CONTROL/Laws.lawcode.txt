@@ -1,0 +1,21 @@
+.A mayor superficie, menor tiempo para aumento de temperatura.
+.El código es Ley.
+.El Sistema es Todo.
+.Si no se ven los limites, no existen los limites.
+.Las listas siempres son salidas.
+.Las partes son el código.
+.Las unidades se indexan en listan de formato indexado por analogo, no-analogo, calcular,no-calcular y las variables del sistema.
+.Las listas son indexadas por analogo, no-analogo, calcular,no-calcular y las variables del sistema.
+.Primer directorio es Requerimientos en Axis.
+.Segundo directorio es Modos en Praxis.
+.Tercer directorio es los Metodos en Pragma.
+.Cuarto directorio es los Resultados en Synthesis.
+.Quinto directorio es los Comentarios en Comment.
+.Los ciclos forman listas e indices en los directorios.
+.Los batches de particiones grandes ocupan mas superficie y la latencia se espera.
+.Las entradas al clustering tiene movimientos, saltos y ciclos.
+.El diseño de batch aspira a records en cluster batch file y a entries al sistema de listas anidadas.
+.El formato primordial a crear el del de CICLISMO anidado o no-anidado, analogo o no-analogo,de calcular o no-calcular, o de variables terminologicas del indice y el formato.
+.El formato siguiente prioritario es el Ingles de specs de ledgers y gaps de levels.
+..Crea un modelo de Makefile de entorno de desarrollo modular con un formato que incorpore las leyes(lawcode).
+..Previene testeos con crear entorno adecuado para el desarrollo.

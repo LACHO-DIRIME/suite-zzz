@@ -1,0 +1,275 @@
+openapi: 3.0.0
+info:
+  title: SUITE SOBERANA API v2
+  description: API extendida para agentes autónomos LLM y dashboard
+  version: 2.0.0
+  contact:
+    name: SUITE SOBERANA Team
+
+servers:
+  - url: http://localhost:5000/api/v2
+    description: Local development server
+
+paths:
+  /health:
+    get:
+      summary: Health check extendido
+      description: Retorna estado de salud del sistema incluyendo cognitive state
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  health:
+                    type: object
+                  cognitive:
+                    type: object
+                  api_version:
+                    type: string
+                    example: "2.0"
+
+  /agents:
+    get:
+      summary: Lista agentes
+      description: Retorna lista de todos los agentes registrados con su estado
+      responses:
+        '200':
+          description: Lista de agentes
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  agents:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        agent_id:
+                          type: string
+                        status:
+                          type: string
+                        cycle_count:
+                          type: integer
+                  total:
+                    type: integer
+
+  /agents/{agent_id}/run:
+    post:
+      summary: Ejecutar ciclo de agente
+      parameters:
+        - name: agent_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Ciclo ejecutado
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  result:
+                    type: object
+
+  /agents/{agent_id}/history:
+    get:
+      summary: Historial del agente
+      parameters:
+        - name: agent_id
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: page
+          in: query
+          schema:
+            type: integer
+            default: 1
+        - name: per_page
+          in: query
+          schema:
+            type: integer
+            default: 20
+      responses:
+        '200':
+          description: Historial paginado
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                  page:
+                    type: integer
+                  per_page:
+                    type: integer
+                  total:
+                    type: integer
+
+  /agents/run-all:
+    post:
+      summary: Ejecutar todos los agentes
+      description: Ejecuta un ciclo de todos los agentes registrados
+      responses:
+        '200':
+          description: Resultados de ejecución
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  results:
+                    type: object
+                  total:
+                    type: integer
+
+  /agents/orchestrator/status:
+    get:
+      summary: Estado del orquestador
+      responses:
+        '200':
+          description: Estado completo del orquestador
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /agents/security/threat-level:
+    get:
+      summary: Nivel de amenaza de seguridad
+      responses:
+        '200':
+          description: Último nivel de amenaza detectado
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  threat_level:
+                    type: string
+                  threat_score:
+                    type: number
+                  active:
+                    type: boolean
+
+  /agents/insights:
+    get:
+      summary: Insights de Groq
+      description: Genera insights accionables usando LLM
+      responses:
+        '200':
+          description: Lista de insights
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  insights:
+                    type: array
+                  generated_by:
+                    type: string
+
+  /llm/status:
+    get:
+      summary: Estado de providers LLM
+      responses:
+        '200':
+          description: Lista de providers disponibles
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  providers:
+                    type: array
+                  active_provider:
+                    type: string
+
+  /llm/test:
+    post:
+      summary: Test de conectividad LLM
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                prompt:
+                  type: string
+                  default: "Hello, this is a test."
+      responses:
+        '200':
+          description: Resultado del test
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  response:
+                    type: string
+                  provider:
+                    type: string
+                  latency_ms:
+                    type: number
+
+  /metrics/memory:
+    get:
+      summary: Perfil de memoria
+      responses:
+        '200':
+          description: Métricas de memoria del sistema y proceso
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  system:
+                    type: object
+                  process:
+                    type: object
+
+  /metrics/db-sizes:
+    get:
+      summary: Tamaños de bases de datos
+      responses:
+        '200':
+          description: Tamaños de todas las DBs SQLite
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  databases:
+                    type: object
+                  total_bytes:
+                    type: integer
+
+  /metrics/gc-collect:
+    post:
+      summary: Forzar garbage collection
+      responses:
+        '200':
+          description: Estadísticas antes y después de GC
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  gc_counts_before:
+                    type: array
+                  gc_counts_after:
+                    type: array

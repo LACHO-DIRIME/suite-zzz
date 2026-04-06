@@ -1,0 +1,11 @@
+{
+  "name": "IMV_core_modules",
+  "allowed_modules": [
+    "grammar",
+    "samu",
+    "ledger",
+    "chat",
+    "main"
+  ],
+  "status": "ACTIVE"
+}

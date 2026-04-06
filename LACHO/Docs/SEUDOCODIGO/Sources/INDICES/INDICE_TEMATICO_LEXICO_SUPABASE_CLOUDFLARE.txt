@@ -1,0 +1,398 @@
+# ÍNDICE TEMÁTICO LÉXICO DE TRABAJO INTEGRADO A SUPABASE Y CLOUDFLARE
+# DSL para programación de macros sobre micro componentes de base de datos y CDN
+# Fecha: 2026-03-24
+
+## ══ ÍNDICE TEMÁTICO - SUPABASE INTEGRATION ═════════════════════════════════════════
+
+### [SUPABASE:] - INTEGRACIÓN_SUPABASE_LEXICAL
+[SUPABASE:DATABASE_CONNECTION]      // Conexión base de datos
+[SUPABASE:POSTGRESQL_INTERFACE]    // Interfaz PostgreSQL
+[SUPABASE:REALTIME_SUBSCRIPTION]   // Suscripción tiempo real
+[SUPABASE:AUTHENTICATION_SERVICE] // Servicio autenticación
+[SUPABASE:STORAGE_BUCKET]          // Bucket almacenamiento
+[SUPABASE:EDGE_FUNCTIONS]          // Funciones edge
+[SUPABASE:ROW_LEVEL_SECURITY]      // Seguridad nivel fila
+[SUPABASE:API_GENERATION]          // Generación API
+[SUPABASE:MIGRATION_MANAGEMENT]   // Gestión migraciones
+[SUPABASE:BACKUP_RESTORE]          // Backup restauración
+
+### [SUPA_DB:] - BASE_DATOS_SUPABASE
+[SUPA_DB:TABLE_CREATION]          // Creación tablas
+[SUPA_DB:SCHEMA_MANAGEMENT]       // Gestión esquema
+[SUPA_DB:INDEX_OPTIMIZATION]       // Optimización índices
+[SUPA_DB:QUERY_EXECUTION]          // Ejecución consultas
+[SUPA_DB:TRANSACTION_MANAGEMENT]   // Gestión transacciones
+[SUPA_DB:RELATIONSHIP_MAPPING]    // Mapeo relaciones
+[SUPA_DB:CONSTRAINT_VALIDATION]    // Validación restricciones
+[SUPA_DB:TRIGGER_IMPLEMENTATION]  // Implementación triggers
+[SUPA_DB:STORED_PROCEDURES]      // Procedimientos almacenados
+[SUPA_DB:VIEW_DEFINITION]          // Definición vistas
+
+### [SUPA_AUTH:] - AUTENTICACIÓN_SUPABASE
+[SUPA_AUTH:USER_REGISTRATION]       // Registro usuarios
+[SUPA_AUTH:EMAIL_VERIFICATION]      // Verificación email
+[SUPA_AUTH:PASSWORD_RESET]          // Reset contraseña
+[SUPA_AUTH:SESSION_MANAGEMENT]      // Gestión sesiones
+[SUPA_AUTH:TOKEN_GENERATION]        // Generación tokens
+[SUPA_AUTH:OAUTH_INTEGRATION]      // Integración OAuth
+[SUPA_AUTH:ROLE_BASED_ACCESS]     // Acceso basado roles
+[SUPA_AUTH:MULTI_FACTOR_AUTH]      // Autenticación multifactor
+[SUPA_AUTH:SOCIAL_LOGIN]            // Login social
+[SUPA_AUTH:SECURITY_POLICIES]      // Políticas seguridad
+
+### [SUPA_STORAGE:] - ALMACENAMIENTO_SUPABASE
+[SUPA_STORAGE:FILE_UPLOAD]           // Subida archivos
+[SUPA_STORAGE:IMAGE_PROCESSING]      // Procesamiento imágenes
+[SUPA_STORAGE:VIDEO_TRANSCODING]     // Transcodificación video
+[SUPA_STORAGE:DOCUMENT_MANAGEMENT]   // Gestión documentos
+[SUPA_STORAGE:VERSION_CONTROL]        // Control versiones
+[SUPA_STORAGE:COMPRESSION_OPTIMIZATION] // Optimización compresión
+[SUPA_STORAGE:CDN_INTEGRATION]       // Integración CDN
+[SUPA_STORAGE:BACKUP_AUTOMATION]      // Automatización backup
+[SUPA_STORAGE:RETENTION_POLICIES]    // Políticas retención
+[SUPA_STORAGE:ACCESS_PERMISSIONS]      // Permisos acceso
+
+### [SUPA_REALTIME:] - TIEMPO_REAL_SUPABASE
+[SUPA_REALTIME:WEBSOCKET_CONNECTION] // Conexión WebSocket
+[SUPA_REALTIME:EVENT_STREAMING]       // Streaming eventos
+[SUPA_REALTIME:DATA_SYNCHRONIZATION] // Sincronización datos
+[SUPA_REALTIME:COLLABORATIVE_EDITING] // Edición colaborativa
+[SUPA_REALTIME:LIVE_NOTIFICATIONS]    // Notificaciones en vivo
+[SUPA_REALTIME:PRESENCE_TRACKING]    // Seguimiento presencia
+[SUPA_REALTIME:REALTIME_VALIDATION] // Validación tiempo real
+[SUPA_REALTIME:CONFLICT_RESOLUTION]   // Resolución conflictos
+[SUPA_REALTIME:OFFLINE_SUPPORT]       // Soporte offline
+[SUPA_REALTIME:CACHING_STRATEGY]      // Estrategia caché
+
+## ══ ÍNDICE TEMÁTICO - CLOUDFLARE INTEGRATION ═════════════════════════════════════════
+
+### [CLOUDFLARE:] - INTEGRACIÓN_CLOUDFLARE_LEXICAL
+[CLOUDFLARE:CDN_DISTRIBUTION]        // Distribución CDN
+[CLOUDFLARE:DNS_MANAGEMENT]          // Gestión DNS
+[CLOUDFLARE:SSL_TERMINATION]          // Terminación SSL
+[CLOUDFLARE:CACHE_PURGING]           // Purga caché
+[CLOUDFLARE:WORKERS_SCRIPTING]       // Scripting Workers
+[CLOUDFLARE:PAGES_DEPLOYMENT]        // Despliegue Pages
+[CLOUDFLARE:STREAM_DELIVERY]          // Entrega streaming
+[CLOUDFLARE:IMAGE_OPTIMIZATION]      // Optimización imágenes
+[CLOUDFLARE:SECURITY_PROTECTION]     // Protección seguridad
+[CLOUDFLARE:ANALYTICS_TRACKING]     // Tracking analíticas
+
+### [CF_CDN:] - CDN_CLOUDFLARE
+[CF_CDN:EDGE_CACHING]             // Caché edge
+[CF_CDN:CONTENT_OPTIMIZATION]      // Optimización contenido
+[CF_CDN:BROWSER_CACHING]           // Caché navegador
+[CF_CDN:GZIP_COMPRESSION]         // Compresión Gzip
+[CF_CDN:BROTLI_COMPRESSION]        // Compresión Brotli
+[CF_CDN:MINIFICATION]             // Minificación
+[CF_CDN:BUNDLING]                  // Empaquetado
+[CF_CDN:LAZY_LOADING]              // Carga perezosa
+[CF_CDN:PRELOAD_STRATEGY]          // Estrategia preload
+[CF_CDN:CRITICAL_RENDERING]        // Renderizado crítico
+
+### [CF_DNS:] - DNS_CLOUDFLARE
+[CF_DNS:DOMAIN_MANAGEMENT]         // Gestión dominios
+[CF_DNS:SUBDOMAIN_CREATION]        // Creación subdominios
+[CF_DNS:RECORD_MANAGEMENT]         // Gestión registros
+[CF_DNS:TTL_OPTIMIZATION]          // Optimización TTL
+[CF_DNS:GEOLOCATION_ROUTING]       // Enrutamiento geolocalización
+[CF_DNS:LOAD_BALANCING]            // Balanceo carga
+[CF_DNS:FAILOVER_PROTECTION]      // Protección failover
+[CF_DNS:ANYCAST_ROUTING]           // Enrutamiento anycast
+[CF_DNS:DNSSEC_VALIDATION]         // Validación DNSSEC
+[CF_DNS:REVERSE_DNS]               // DNS reverso
+
+### [CF_WORKERS:] - WORKERS_CLOUDFLARE
+[CF_WORKERS:EDGE_COMPUTING]         // Cómputo edge
+[CF_WORKERS:SERVERLESS_FUNCTIONS]    // Funciones serverless
+[CF_WORKERS:BACKGROUND_TASKS]        // Tareas background
+[CF_WORKERS:SCHEDULED_JOBS]         // Trabajos programados
+[CF_WORKERS:EVENT_DRIVEN_LOGIC]      // Lógica impulsada eventos
+[CF_WORKERS:API_MIDDLEWARE]          // Middleware API
+[CF_WORKERS:REQUEST_ROUTING]         // Enrutamiento solicitudes
+[CF_WORKERS:RESPONSE_MANIPULATION]   // Manipulación respuestas
+[CF_WORKERS:ERROR_HANDLING]          // Manejo errores
+[CF_WORKERS:PERFORMANCE_MONITORING]  // Monitoreo rendimiento
+
+### [CF_SECURITY:] - SEGURIDAD_CLOUDFLARE
+[CF_SECURITY:DDOS_PROTECTION]        // Protección DDoS
+[CF_SECURITY:WAF_RULES]              // Reglas WAF
+[CF_SECURITY:RATE_LIMITING]            // Limitación tasa
+[CF_SECURITY:BOT_DETECTION]           // Detección bots
+[CF_SECURITY:IP_WHITELIST]           // Whitelist IPs
+[CF_SECURITY:IP_BLACKLIST]           // Blacklist IPs
+[CF_SECURITY:COUNTRY_BLOCKING]        // Bloqueo países
+[CF_SECURITY:THREAT_INTELLIGENCE]    // Inteligencia amenazas
+[CF_SECURITY:SECURE_HEADERS]         // Headers seguros
+[CF_SECURITY:SSL_CONFIGURATION]       // Configuración SSL
+
+## ══ ÍNDICE TEMÁTICO - INTEGRACIÓN SUPABASE + CLOUDFLARE ═════════════════════════════════════════
+
+### [HYBRID_INTEGRATION:] - INTEGRACIÓN_HÍBRIDA
+[HYBRID_INTEGRATION:API_GATEWAY]         // Gateway API híbrido
+[HYBRID_INTEGRATION:DATA_SYNC]            // Sincronización datos
+[HYBRID_INTEGRATION:CACHE_STRATEGY]       // Estrategia caché híbrida
+[HYBRID_INTEGRATION:SECURITY_BRIDGE]      // Puente seguridad híbrido
+[HYBRID_INTEGRATION:PERFORMANCE_OPTIMIZATION] // Optimización rendimiento híbrido
+[HYBRID_INTEGRATION:SCALABILITY_MANAGEMENT] // Gestión escalabilidad híbrida
+[HYBRID_INTEGRATION:MONITORING_UNIFIED]  // Monitoreo unificado
+[HYBRID_INTEGRATION:LOGGING_AGGREGATION] // Agregación logs
+[HYBRID_INTEGRATION:ERROR_HANDLING]       // Manejo errores unificado
+[HYBRID_INTEGRATION:BACKUP_STRATEGY]      // Estrategia backup híbrida
+
+### [DATA_FLOW:] - FLUJO_DATOS_HÍBRIDO
+[DATA_FLOW:SUPABASE_TO_CLOUDFLARE]   // Flujo Supabase → Cloudflare
+[DATA_FLOW:CLOUDFLARE_TO_SUPABASE]   // Flujo Cloudflare → Supabase
+[DATA_FLOW:BIDIRECTIONAL_SYNC]        // Sincronización bidireccional
+[DATA_FLOW:REALTIME_PROPAGATION]     // Propagación tiempo real
+[DATA_FLOW:BATCH_PROCESSING]          // Procesamiento por lotes
+[DATA_FLOW:STREAMING_DATA]           // Streaming datos
+[DATA_FLOW:CACHE_INVALIDATION]       // Invalidación caché
+[DATA_FLOW:EVENT_PROPAGATION]        // Propagación eventos
+[DATA_FLOW:STATE_SYNCHRONIZATION]    // Sincronización estados
+[DATA_FLOW:CONFLICT_RESOLUTION]       // Resolución conflictos
+
+### [PERFORMANCE:] - RENDIMIENTO_HÍBRIDO
+[PERFORMANCE:CACHE_WARMING]          // Calentamiento caché
+[PERFORMANCE:EDGE_OPTIMIZATION]       // Optimización edge
+[PERFORMANCE:DATABASE_TUNING]         // Ajuste base datos
+[PERFORMANCE:QUERY_OPTIMIZATION]      // Optimización consultas
+[PERFORMANCE:CONNECTION_POOLING]      // Pooling conexiones
+[PERFORMANCE:LAZY_LOADING]            // Carga perezosa
+[PERFORMANCE:PRECOMPUTATION]          // Precomputación
+[PERFORMANCE:COMPRESSION_STRATEGY]     // Estrategia compresión
+[PERFORMANCE:BUNDLING_OPTIMIZATION]   // Optimización empaquetado
+[PERFORMANCE:MONITORING_METRICS]      // Métricas monitoreo
+
+## ══ ÍNDICE TEMÁTICO - DESARROLLO DE APLICACIONES ═════════════════════════════════════════
+
+### [APP_DEVELOPMENT:] - DESARROLLO_APLICACIONES
+[APP_DEVELOPMENT:FRONTEND_INTEGRATION] // Integración frontend
+[APP_DEVELOPMENT:BACKEND_INTEGRATION]  // Integración backend
+[APP_DEVELOPMENT:FULL_STACK_ARCHITECTURE] // Arquitectura full stack
+[APP_DEVELOPMENT:MICROSERVICES_PATTERN] // Patrón microservicios
+[APP_DEVELOPMENT:SERVERLESS_ARCHITECTURE] // Arquitectura serverless
+[APP_DEVELOPMENT:JAMSTACK_DEPLOYMENT] // Despliegue JAMstack
+[APP_DEVELOPMENT:PROGRESSIVE_WEB_APP] // Aplicación web progresiva
+[APP_DEVELOPMENT:NATIVE_MOBILE_APP]    // Aplicación móvil nativa
+[APP_DEVELOPMENT:HYBRID_MOBILE_APP]   // Aplicación móvil híbrida
+[APP_DEVELOPMENT:DESKTOP_APPLICATION]  // Aplicación escritorio
+
+### [FRONTEND:] - DESARROLLO_FRONTEND
+[FRONTEND:REACT_INTEGRATION]        // Integración React
+[FRONTEND:VUE_INTEGRATION]          // Integración Vue
+[FRONTEND:ANGULAR_INTEGRATION]      // Integración Angular
+[FRONTEND:SVELTE_INTEGRATION]        // Integración Svelte
+[FRONTEND:NEXTJS_FRAMEWORK]         // Framework Next.js
+[FRONTEND:NUXT_FRAMEWORK]           // Framework Nuxt.js
+[FRONTEND:GATSBY_GENERATOR]        // Generador Gatsby
+[FRONTEND:WEBPACK_BUNDLER]         // Bundler Webpack
+[FRONTEND:VITE_BUILD_TOOL]          // Herramienta Vite
+[FRONTEND:TAILWIND_STYLING]        // Estilizado Tailwind
+
+### [BACKEND:] - DESARROLLO_BACKEND
+[BACKEND:NODEJS_RUNTIME]            // Runtime Node.js
+[BACKEND:PYTHON_FRAMEWORK]           // Framework Python
+[BACKEND:GOLANG_RUNTIME]            // Runtime Go
+[BACKEND:RUST_RUNTIME]              // Runtime Rust
+[BACKEND:DENGO_RUNTIME]             // Runtime Deno
+[BACKEND:BUN_RUNTIME]                // Runtime Bun
+[BACKEND:FASTAPI_FRAMEWORK]          // Framework FastAPI
+[BACKEND:EXPRESS_FRAMEWORK]          // Framework Express
+[BACKEND:DJANGO_FRAMEWORK]           // Framework Django
+[BACKEND:FLASK_FRAMEWORK]            // Framework Flask
+[BACKEND:ACTIX_WEB_FRAMEWORK]       // Framework Actix Web
+
+## ══ ÍNDICE TEMÁTICO - DESPLIEGUE Y OPERACIONES ═════════════════════════════════════════
+
+### [DEPLOYMENT:] - DESPLIEGUE_OPERACIONES
+[DEPLOYMENT:CONTINUOUS_INTEGRATION] // Integración continua
+[DEPLOYMENT:CONTINUOUS_DEPLOYMENT]  // Despliegue continuo
+[DEPLOYMENT:INFRASTRUCTURE_AS_CODE] // Infraestructura como código
+[DEPLOYMENT:TERRAFORM_PROVISIONING] // Provisionamiento Terraform
+[DEPLOYMENT:ANSIBLE_AUTOMATION]    // Automatización Ansible
+[DEPLOYMENT:DOCKER_CONTAINERIZATION] // Contenerización Docker
+[DEPLOYMENT:KUBERNETES_ORCHESTRATION] // Orquestación Kubernetes
+[DEPLOYMENT:HELM_CHART_MANAGEMENT]  // Gestión charts Helm
+[DEPLOYMENT:GITOPS_WORKFLOW]         // Workflow GitOps
+[DEPLOYMENT:BLUE_GREEN_DEPLOYMENT]   // Despliegue blue-green
+
+### [MONITORING:] - MONITOREO_OPERACIONES
+[MONITORING:APPLICATION_PERFORMANCE]   // Monitoreo rendimiento aplicación
+[MONITORING:INFRASTRUCTURE_MONITORING] // Monitoreo infraestructura
+[MONITORING:LOG_AGGREGATION]        // Agregación logs
+[MONITORING:ERROR_TRACKING]          // Seguimiento errores
+[MONITORING:USER_BEHAVIOR_ANALYTICS] // Analíticas comportamiento usuario
+[MONITORING:BUSINESS_INTELLIGENCE]  // Inteligencia negocio
+[MONITORING:SECURITY_MONITORING]     // Monitoreo seguridad
+[MONITORING:COST_OPTIMIZATION]       // Optimización costos
+[MONITORING:PERFORMANCE_BASELINING] // Línea base rendimiento
+[MONITORING:ALERT_MANAGEMENT]        // Gestión alertas
+
+### [SCALABILITY:] - ESCALABILIDAD_OPERACIONES
+[SCALABILITY:HORIZONTAL_SCALING]     // Escalamiento horizontal
+[SCALABILITY:VERTICAL_SCALING]       // Escalamiento vertical
+[SCALABILITY:AUTO_SCALING]            // Escalamiento automático
+[SCALABILITY:LOAD_BALANCING]          // Balanceo carga
+[SCALABILITY:CACHE_DISTRIBUTION]       // Distribución caché
+[SCALABILITY:DATABASE_SHARDING]       // Sharding base datos
+[SCALABILITY:CONTENT_DELIVERY_NETWORK] // Red entrega contenido
+[SCALABILITY:EDGE_COMPUTING]         // Cómputo edge
+[SCALABILITY:MICROSERVICES_SCALING] // Escalamiento microservicios
+[SCALABILITY:SERVERLESS_SCALING]    // Escalamiento serverless
+
+## ══ ÍNDICE TEMÁTICO - SEGURIDAD Y CUMPLIMIENTO ═════════════════════════════════════════
+
+### [SECURITY:] - SEGURIDAD_INTEGRACIÓN
+[SECURITY:AUTHENTICATION_FLOW]         // Flujo autenticación
+[SECURITY:AUTHORIZATION_MECHANISM]    // Mecanismo autorización
+[SECURITY:DATA_ENCRYPTION]           // Encriptación datos
+[SECURITY:TRANSPORT_SECURITY]         // Seguridad transporte
+[SECURITY:SESSION_SECURITY]          // Seguridad sesión
+[SECURITY:CORS_POLICY]               // Política CORS
+[SECURITY:CSRF_PROTECTION]          // Protección CSRF
+[SECURITY:XSS_PREVENTION]           // Prevención XSS
+[SECURITY:SQL_INJECTION_PREVENTION]  // Prevención SQL injection
+[SECURITY:RATE_LIMITING]            // Limitación tasa
+
+### [COMPLIANCE:] - CUMPLIMIENTO_INTEGRACIÓN
+[COMPLIANCE:GDPR_COMPLIANCE]        // Cumplimiento GDPR
+[COMPLIANCE:CCPA_COMPLIANCE]        // Cumplimiento CCPA
+[COMPLIANCE:HIPAA_COMPLIANCE]       // Cumplimiento HIPAA
+[COMPLIANCE:SOX_COMPLIANCE]         // Cumplimiento SOX
+[COMPLIANCE:PCI_DSS_COMPLIANCE]     // Cumplimiento PCI DSS
+[COMPLIANCE:DATA_RETENTION_POLICY]   // Política retención datos
+[COMPLIANCE:PRIVACY_POLICY]          // Política privacidad
+[COMPLIANCE:SECURITY_AUDIT]          // Auditoría seguridad
+[COMPLIANCE:RISK_ASSESSMENT]       // Evaluación riesgos
+[COMPLIANCE:INCIDENT_RESPONSE]       // Respuesta incidentes
+
+## ══ ÍNDICE TEMÁTICO - OPTIMIZACIÓN Y RENDIMIENTO ═════════════════════════════════════════
+
+### [OPTIMIZATION:] - OPTIMIZACIÓN_INTEGRACIÓN
+[OPTIMIZATION:DATABASE_QUERIES]      // Optimización consultas BD
+[OPTIMIZATION:CACHE_STRATEGIES]       // Estrategias caché
+[OPTIMIZATION:IMAGE_OPTIMIZATION]     // Optimización imágenes
+[OPTIMIZATION:CODE_MINIFICATION]       // Minificación código
+[OPTIMIZATION:BUNDLE_OPTIMIZATION]    // Optimización bundles
+[OPTIMIZATION:LAZY_LOADING_STRATEGY] // Estrategia carga perezosa
+[OPTIMIZATION:PREFETCHING_STRATEGY]  // Estrategia prefetching
+[OPTIMIZATION:COMPRESSION_TECHNIQUES] // Técnicas compresión
+[OPTIMIZATION:CDN_CONFIGURATION]     // Configuración CDN
+[OPTIMIZATION:EDGE_COMPUTING]         // Cómputo edge
+
+### [PERFORMANCE_TUNING:] - AJUSTE_RENDIMIENTO
+[PERFORMANCE_TUNING:MEMORY_OPTIMIZATION] // Optimización memoria
+[PERFORMANCE_TUNING:CPU_OPTIMIZATION]    // Optimización CPU
+[PERFORMANCE_TUNING:NETWORK_OPTIMIZATION] // Optimización red
+[PERFORMANCE_TUNING:IO_OPTIMIZATION]     // Optimización I/O
+[PERFORMANCE_TUNING:CONCURRENCY_OPTIMIZATION] // Optimización concurrencia
+[PERFORMANCE_TUNING:ASYNC_PROCESSING]    // Procesamiento asíncrono
+[PERFORMANCE_TUNING:PARALLEL_PROCESSING]   // Procesamiento paralelo
+[PERFORMANCE_TUNING:BATCH_PROCESSING]      // Procesamiento por lotes
+[PERFORMANCE_TUNING:STREAMING_OPTIMIZATION] // Optimización streaming
+
+## ══ ÍNDICE TEMÁTICO - HERRAMIENTAS Y FRAMEWORKS ═════════════════════════════════════════
+
+### [TOOLS:] - HERRAMIENTAS_INTEGRACIÓN
+[TOOLS:DEVELOPMENT_ENVIRONMENT]    // Entorno desarrollo
+[TOOLS:VERSION_CONTROL]             // Control versiones
+[TOOLS:PACKAGE_MANAGERS]           // Gestores paquetes
+[TOOLS:BUILD_TOOLS]               // Herramientas construcción
+[TOOLS:TESTING_FRAMEWORKS]        // Frameworks pruebas
+[TOOLS:LINTING_TOOLS]              // Herramientas linting
+[TOOLS:DEBUGGING_TOOLS]            // Herramientas depuración
+[TOOLS:PROFILING_TOOLS]           // Herramientas perfilado
+[TOOLS:MONITORING_TOOLS]          // Herramientas monitoreo
+[TOOLS:DEPLOYMENT_TOOLS]           // Herramientas despliegue
+
+### [FRAMEWORKS:] - FRAMEWORKS_INTEGRACIÓN
+[FRAMEWORKS:WEB_FRAMEWORKS]         // Frameworks web
+[FRAMEWORKS:MOBILE_FRAMEWORKS]      // Frameworks móviles
+[FRAMEWORKS:DESKTOP_FRAMEWORKS]     // Frameworks escritorio
+[FRAMEWORKS:SERVERLESS_FRAMEWORKS]  // Frameworks serverless
+[FRAMEWORKS:MICROSERVICES_FRAMEWORKS] // Frameworks microservicios
+[FRAMEWORKS:API_FRAMEWORKS]         // Frameworks API
+[FRAMEWORKS:DATABASE_FRAMEWORKS]    // Frameworks base datos
+[FRAMEWORKS:AUTHENTICATION_FRAMEWORKS] // Frameworks autenticación
+[FRAMEWORKS:CACHING_FRAMEWORKS]      // Frameworks caché
+
+## ══ ÍNDICE TEMÁTICO - PATRONES Y ARQUITECTURAS ═════════════════════════════════════════
+
+### [PATTERNS:] - PATRONES_INTEGRACIÓN
+[PATTERNS:REPOSITORY_PATTERN]        // Patrón repositorio
+[PATTERNS:SERVICE_PATTERN]           // Patrón servicio
+[PATTERNS:FACTORY_PATTERN]          // Patrón fábrica
+[PATTERNS:OBSERVER_PATTERN]         // Patrón observador
+[PATTERNS:STRATEGY_PATTERN]          // Patrón estrategia
+[PATTERNS:DECORATOR_PATTERN]        // Patrón decorador
+[PATTERNS:ADAPTER_PATTERN]          // Patrón adaptador
+[PATTERNS:PROXY_PATTERN]            // Patrón proxy
+[PATTERNS:SINGLETON_PATTERN]         // Patrón singleton
+
+### [ARCHITECTURES:] - ARQUITECTURAS_INTEGRACIÓN
+[ARCHITECTURES:MICROSERVICES]        // Microservicios
+[ARCHITECTURES:SERVERLESS]            // Serverless
+[ARCHITECTURES:EVENT_DRIVEN]          // Impulsado eventos
+[ARCHITECTURES:CQRS_PATTERN]          // Patrón CQRS
+[ARCHITECTURES:EVENT_SOURCING]        // Event sourcing
+[ARCHITECTURES:DOMAIN_DRIVEN_DESIGN]  // Diseño dirigido dominio
+[ARCHITECTURES:HEXA_ARCHITECTURE]     // Arquitectura hexagonal
+[ARCHITECTURES:CLEAN_ARCHITECTURE]    // Arquitectura limpia
+[ARCHITECTURES:ONION_ARCHITECTURE]    // Arquitectura cebolla
+[ARCHITECTURES:N_TIER_ARCHITECTURE]   // Arquitectura N-capas
+
+## ══ ÍNDICE TEMÁTICO - TESTING Y CALIDAD ═════════════════════════════════════════
+
+### [TESTING:] - TESTING_INTEGRACIÓN
+[TESTING:UNIT_TESTS]                 // Pruebas unitarias
+[TESTING:INTEGRATION_TESTS]          // Pruebas integración
+[TESTING:END_TO_END_TESTS]          // Pruebas E2E
+[TESTING:PERFORMANCE_TESTS]          // Pruebas rendimiento
+[TESTING:SECURITY_TESTS]            // Pruebas seguridad
+[TESTING:COMPATIBILITY_TESTS]       // Pruebas compatibilidad
+[TESTING:USABILITY_TESTS]           // Pruebas usabilidad
+[TESTING:ACCESSIBILITY_TESTS]        // Pruebas accesibilidad
+[TESTING:LOAD_TESTS]                // Pruebas carga
+[TESTING:STRESS_TESTS]              // Pruebas estrés
+
+### [QUALITY:] - CALIDAD_INTEGRACIÓN
+[QUALITY:CODE_COVERAGE]              // Cobertura código
+[QUALITY:STATIC_ANALYSIS]            // Análisis estático
+[QUALITY:DYNAMIC_ANALYSIS]           // Análisis dinámico
+[QUALITY:DEPENDENCY_ANALYSIS]        // Análisis dependencias
+[QUALITY:SECURITY_SCANNING]          // Escaneo seguridad
+[QUALITY:PERFORMANCE_PROFILING]      // Perfilado rendimiento
+[QUALITY:CODE_REVIEW_PROCESS]        // Proceso revisión código
+[QUALITY:CONTINUOUS_INTEGRATION]   // Integración continua
+[QUALITY:QUALITY_GATES]             // Puertas calidad
+
+## ══ META-COMANDOS TEMÁTICOS ═════════════════════════════════════════
+
+### [THEMATIC_META:] - META_COMANDOS_TEMÁTICOS
+[THEMATIC_META:INITIALIZE_INTEGRATION] // Inicializar integración
+[THEMATIC_META:CONFIGURE_DATABASE]     // Configurar base datos
+[THEMATIC_META:SETUP_CDN]            // Configurar CDN
+[THEMATIC_META:DEPLOY_APPLICATION]   // Desplegar aplicación
+[THEMATIC_META:MONITOR_PERFORMANCE]   // Monitorear rendimiento
+[THEMATIC_META:SECURE_CONNECTIONS]    // Asegurar conexiones
+[THEMATIC_META:OPTIMIZE_CACHE]        // Optimizar caché
+[THEMATIC_META:SCALE_RESOURCES]       // Escalar recursos
+[THEMATIC_META:BACKUP_DATA]           // Backup datos
+[THEMATIC_META:RESTORE_SYSTEM]        // Restaurar sistema
+
+### [INTEGRATION_META:] - META_COMANDOS_INTEGRACIÓN
+[INTEGRATION_META:CONNECT_SUPABASE]    // Conectar Supabase
+[INTEGRATION_META:CONFIGURE_CLOUDFLARE] // Configurar Cloudflare
+[INTEGRATION_META:SYNC_DATA]            // Sincronizar datos
+[INTEGRATION_META:SETUP_AUTHENTICATION] // Configurar autenticación
+[INTEGRATION_META:DEPLOY_EDGE_FUNCTIONS] // Desplegar funciones edge
+[INTEGRATION_META:CONFIGURE_CDN]         // Configurar CDN
+[INTEGRATION_META:SETUP_MONITORING]     // Configurar monitoreo
+[INTEGRATION_META:OPTIMIZE_PERFORMANCE] // Optimizar rendimiento
+[INTEGRATION_META:SECURE_DEPLOYMENT]    // Asegurar despliegue
+
+---
+*Índice temático léxico para trabajo integrado Supabase y Cloudflare*
+*Incluye keywords específicas para base de datos, CDN, integración híbrida*
+*Versión 1.0 - 2026-03-24*

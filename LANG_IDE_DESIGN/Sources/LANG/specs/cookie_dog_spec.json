@@ -1,0 +1,70 @@
+{
+  "lang_id": "COOKIE_DOG",
+  "version": "1.0",
+  "description": "COOKIE_DOG.SOFT security protocol language",
+  "start_rule": "AUTH_STMT",
+
+  "keywords": [
+    "COOKIE_AUTH", "DOG_PROTOCOL", "ZERO_TRUST",
+    "NEVER_TRUST", "ALWAYS_VERIFY", "LEAST_PRIVILEGE",
+    "POST", "GET", "PUT", "DELETE", "PATCH",
+    "GENERATE", "VALIDATE", "REFRESH", "REVOKE",
+    "ENCRYPT", "SIGN", "VERIFY", "ROTATE"
+  ],
+
+  "operators": ["=>", "&&", "||", "∩", "->", "::", "::="],
+  "delimiters": ["{", "}", "(", ")", "[", "]", "//", "/*", "*/"],
+
+  "security_flags": ["HttpOnly", "Secure", "SameSite", "Strict", "Lax"],
+
+  "auth_methods": [
+    "COOKIE_BASED", "JWT_TOKEN", "OAUTH2", "SAML",
+    "MFA", "BIOMETRIC", "ZERO_TRUST", "QUANTUM_RESISTANT"
+  ],
+
+  "rules": [
+    {
+      "name": "AUTH_STMT",
+      "pattern": ["METHOD", "PATH", "=>", "RESPONSE_TYPE"],
+      "optional": [],
+      "repeatable": false,
+      "description": "HTTP authentication endpoint statement"
+    },
+    {
+      "name": "ZERO_TRUST_DEF",
+      "pattern": ["ZERO_TRUST", "=", "NEVER_TRUST", "∩", "ALWAYS_VERIFY", "∩", "LEAST_PRIVILEGE"],
+      "optional": [],
+      "repeatable": false,
+      "description": "Zero trust model definition"
+    },
+    {
+      "name": "COOKIE_DEF",
+      "pattern": ["GENERATE", "(", "SESSION_ID", ")", "->", "COOKIE_FLAGS"],
+      "optional": [],
+      "repeatable": false,
+      "description": "Cookie generation with security flags"
+    },
+    {
+      "name": "DOG_VERIFY",
+      "pattern": ["VERIFY", "(", "COOKIE", ")", "&&", "VALIDATE", "(", "TOKEN", ")"],
+      "optional": [],
+      "repeatable": false,
+      "description": "DOG protocol double verification"
+    }
+  ],
+
+  "endpoints": {
+    "POST /auth/cookie/login":    { "produces": "session_cookie", "requires": ["username", "password"] },
+    "POST /auth/cookie/logout":   { "produces": "cookie_clear",   "requires": ["session_id"] },
+    "GET  /auth/cookie/validate": { "produces": "validation_bool", "requires": ["cookie"] },
+    "POST /auth/cookie/refresh":  { "produces": "new_cookie",     "requires": ["session_id"] }
+  },
+
+  "validation_rules": [
+    { "id": "C1", "desc": "Input is not empty" },
+    { "id": "C2", "desc": "No lexer errors" },
+    { "id": "C3", "desc": "HTTP method is valid (GET/POST/PUT/DELETE)" },
+    { "id": "C4", "desc": "Path starts with /" },
+    { "id": "C5", "desc": "Response type is declared" }
+  ]
+}

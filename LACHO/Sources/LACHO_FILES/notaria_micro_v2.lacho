@@ -1,0 +1,55 @@
+# notaria_micro_v2.lacho
+# NOTARIA MICRO V2 · rutinas soberanas notariales
+# Genesis: padre común · árbol SUITE SOBERANA
+# [term] :: activo
+
+[genesis]     :: SUITE SOBERANA
+[version]     :: 2.0
+[extension]   :: .lacho
+[tipo]        :: NOTARIA · micro rutinas · soluciones locales
+[padre]       :: micro_solutions.lacho
+[hexagrama]   :: H63 既濟 · Scalar S ≥ 0.90
+
+// ── NOTARIA MICRO V2 · $sun 15-03 ─────────────────────────────────────────────
+// Extensión notarial independiente de micro_solutions.lacho
+// Invoca desde: IMV/main.py endpoints /api/notaria/*
+// Threshold: Scalar S ≥ 0.90 para H63 · ≥ 0.78 para WU
+
+rutina_certifica_micro {
+  INPUT partes: [iniciante, contraparte, objeto, testigo]
+  TRUST FOUNDATION =><= .. verifica .. condiciones_partes_validas --[As de Guía] [term]
+  grammar.validate(partes) → VALID | INVALID
+  if INVALID: WORK {brake} =><= .. detiene .. acto_invalido [term]
+  if VALID: CRYPTO (spark seat) =><= .. certifica .. acto_partes_ok --[Nudo de Ocho] [term]
+  OUTPUT: {acto_id, partes_hash, timestamp, estado: "KU_CERTIFICADO"}
+}
+
+rutina_sella_micro {
+  INPUT acto_id: str · scalar_s: float
+  if scalar_s < 0.90: RED_FLAG → NORA_RATING_PARTES requiere revisión
+  CRYPTO (spark seat) =><= .. genera .. hash_sha256_acto --[Nudo de Ocho] [term]
+  timestamp =: datetime.utcnow().isoformat() + "Z"
+  STACKING UF[H63] =><= .. sella .. {acto_id, hash, timestamp} --[Nudo de Ocho] [term]
+  ledger.TX += 1 · cristal asignado: UNICODE ⊗
+  OUTPUT: {sello_hash, timestamp, nudo: "Nudo de Ocho", estado: "WU_SELLADO"}
+}
+
+rutina_inmutabiliza_micro {
+  INPUT sello_hash: str · acto_id: str
+  STACKING UF[H52] =><= .. inmutabiliza .. registro_notarial_ledger --[Nudo de Ocho] [term]
+  sovereign.db: INSERT INTO notaria_h63 (acto_id, hash, tx_id, scalar_s)
+  STACKING UF[H63] =><= .. cristaliza .. acto_h63_final --[Nudo de Ocho] [term]
+  OUTPUT: {tx_id, h63_ref: "既濟", estado: "H63_INMUTABLE", ledger_entry: tx_id}
+}
+
+rutina_verifica_micro {
+  INPUT acto_id: str
+  SAMU @ =><= .. audita .. coherencia_notarial_acto --[Ballestrinque] [term]
+  scalar_s = ledger.get_scalar(acto_id)
+  if scalar_s >= 0.90: VALID H63 · return estado H63_INMUTABLE
+  if scalar_s >= 0.78: VALID WU · return estado WU_SELLADO
+  else: INVALID · return RED_FLAG
+  OUTPUT: {acto_id, scalar_s, estado, h63_valido: bool, report_url}
+}
+
+[term] :: activo · [seal of secrecy] :: activo · 空聽數

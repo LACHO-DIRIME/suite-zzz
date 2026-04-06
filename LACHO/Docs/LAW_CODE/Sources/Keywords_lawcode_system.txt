@@ -1,0 +1,255 @@
+# KEYWORDS DEL SISTEMA LAWCODE - LEYES DEL SISTEMA 10197216LCH
+# DSL para programación de macros sobre micro componentes legales del sistema
+# Basado en Laws.lawcode.txt
+# Fecha: 2026-03-24
+
+## ══ LEYES FUNDAMENTALES DEL SISTEMA ═════════════════════════════════════════
+
+### [LAW:] - LEYES_SISTEMA
+[LAW:CODE_IS_LAW]               // El código es Ley
+[LAW:SYSTEM_IS_ALL]              // El Sistema es Todo
+[LAW:PARTS_ARE_CODE]            // Las partes son el código
+[LAW:LISTS_ALWAYS_OUTPUTS]        // Las listas siempre son salidas
+[LAW:SURFACE_TIME_INVERSE]       // A mayor superficie, menor tiempo
+[LAW:BATCH_LATENCY_SURFACE]       // Batches grandes = más superficie + latencia
+[LAW:CLUSTER_MOVEMENT_CYCLES]    // Entradas clustering = movimientos + saltos + ciclos
+
+### [PRINCIPLE:] - PRINCIPIOS_SISTEMA
+[PRINCIPLE:THERMAL_DYNAMICS]      // Principio termodinámico
+[PRINCIPLE:CODE_SUPREMACY]        // Principio de supremacía del código
+[PRINCIPLE:SYSTEM_HOLISM]          // Principio de holismo del sistema
+[PRINCIPLE:OUTPUT_DETERMINISM]    // Principio de determinismo de salida
+[PRINCIPLE:PART_INTEGRATION]       // Principio de integración de partes
+[PRINCIPLE:SURFACE_EFFICIENCY]    // Principio de eficiencia superficial
+[PRINCIPLE:BATCH_OPTIMIZATION]     // Principio de optimización de batches
+
+## ══ SISTEMA DE INDEXACIÓN ═════════════════════════════════════════
+
+### [INDEX:] - INDEXACIÓN_LISTAS
+[INDEX:ANALOGO]                  // Indexado por analogía
+[INDEX:NO_ANALOGO]               // Indexado no-análogo
+[INDEX:CALCULAR]                 // Indexado calculable
+[INDEX:NO_CALCULAR]              // Indexado no-calculable
+[INDEX:VARIABLES_SISTEMA]       // Indexado por variables del sistema
+[INDEX:CLUSTER_BATCH_FILE]        // Indexado cluster batch file
+[INDEX:NESTED_LISTS]            // Indexado listas anidadas
+[INDEX:ENTRIES_SYSTEM]            // Indexado entries al sistema
+[INDEX:CICLISM_PATTERN]          // Indexado patrón ciclismo
+[INDEX:FORMAT_PRIMORDIAL]         // Indexado formato primordial
+
+### [FORMAT:] - FORMATOS_INDEXACIÓN
+[FORMAT:ANALOGO_INDEX]           // Formato indexado análogo
+[FORMAT:NO_ANALOGO_INDEX]        // Formato indexado no-análogo
+[FORMAT:CALCULAR_INDEX]          // Formato indexado calculable
+[FORMAT:NO_CALCULAR_INDEX]       // Formato indexado no-calculable
+[FORMAT:VARIABLE_TERMINOLOGY]     // Formato terminología variable
+[FORMAT:NESTED_CICLISM]         // Formato ciclismo anidado
+[FORMAT:NON_NESTED_CICLISM]     // Formato ciclismo no-anidado
+[FORMAT:ANALOGO_CALCULATE]       // Formato análogo calculable
+[FORMAT:ANALOGO_NO_CALCULATE]   // Formato análogo no-calculable
+
+## ══ ESTRUCTURA DE DIRECTORIOS ═════════════════════════════════════════
+
+### [DIRECTORY:] - DIRECTORIOS_SISTEMA
+[DIRECTORY:REQUIREMENTS_AXIS]      // Primer directorio - Requerimientos
+[DIRECTORY:MODES_PRAXIS]          // Segundo directorio - Modos
+[DIRECTORY:METHODS_PRAGMA]         // Tercer directorio - Métodos
+[DIRECTORY:RESULTS_SYNTHESIS]       // Cuarto directorio - Resultados
+[DIRECTORY:COMMENTS_COMMENT]        // Quinto directorio - Comentarios
+
+### [AXIS:] - EJE_REQUERIMIENTOS
+[AXIS:REQUIREMENT_DEFINITION]     // Definición de requerimientos
+[AXIS:SPECIFICATION_FORMAT]       // Formato de especificación
+[AXIS:CONSTRAINT_DECLARATION]      // Declaración de restricciones
+[AXIS:DEPENDENCY_MAPPING]         // Mapeo de dependencias
+[AXIS:VALIDATION_RULES]          // Reglas de validación
+[AXIS:PERFORMANCE_METRICS]        // Métricas de rendimiento
+[AXIS:SECURITY_REQUIREMENTS]      // Requerimientos de seguridad
+[AXIS:COMPLIANCE_STANDARDS]      // Estándares de cumplimiento
+
+### [PRAXIS:] - PRAXIS_MODOS
+[PRAXIS:EXECUTION_MODE]           // Modo de ejecución
+[PRAXIS:DEVELOPMENT_MODE]         // Modo de desarrollo
+[PRAXIS:TESTING_MODE]             // Modo de prueba
+[PRAXIS:PRODUCTION_MODE]          // Modo de producción
+[PRAXIS:DEBUG_MODE]               // Modo de depuración
+[PRAXIS:MAINTENANCE_MODE]         // Modo de mantenimiento
+[PRAXIS:OPTIMIZATION_MODE]        // Modo de optimización
+[PRAXIS:MONITORING_MODE]          // Modo de monitoreo
+
+### [PRAGMA:] - PRAGMA_MÉTODOS
+[PRAGMA:IMPLEMENTATION_METHOD]      // Método de implementación
+[PRAGMA:ALGORITHM_SELECTION]        // Selección de algoritmo
+[PRAGMA:DATA_STRUCTURE_CHOICE]     // Elección de estructura de datos
+[PRAGMA:OPTIMIZATION_TECHNIQUE]   // Técnica de optimización
+[PRAGMA:ERROR_HANDLING]            // Manejo de errores
+[PRAGMA:LOGGING_STRATEGY]          // Estrategia de logging
+[PRAGMA:CACHING_MECHANISM]        // Mecanismo de caché
+[PRAGMA:SECURITY_IMPLEMENTATION]    // Implementación de seguridad
+
+### [SYNTHESIS:] - SÍNTESIS_RESULTADOS
+[SYNTHESIS:OUTPUT_GENERATION]       // Generación de salidas
+[SYNTHESIS:RESULT_FORMATTING]       // Formateo de resultados
+[SYNTHESIS:DATA_AGGREGATION]       // Agregación de datos
+[SYNTHESIS:METRIC_CALCULATION]      // Cálculo de métricas
+[SYNTHESIS:REPORT_GENERATION]        // Generación de reportes
+[SYNTHESIS:VISUALIZATION_CREATION]  // Creación de visualizaciones
+[SYNTHESIS:EXPORT_FORMATTING]        // Formateo de exportación
+[SYNTHESIS:ARCHIVAL_STORAGE]        // Almacenamiento de archivo
+
+### [COMMENT:] - COMENTARIOS_SISTEMA
+[COMMENT:SYSTEM_DOCUMENTATION]       // Documentación del sistema
+[COMMENT:CODE_ANNOTATIONS]          // Anotaciones de código
+[COMMENT:CHANGE_LOG]                // Registro de cambios
+[COMMENT:AUTHOR_NOTES]             // Notas del autor
+[COMMENT:REVIEW_COMMENTS]           // Comentarios de revisión
+[COMMENT:DEBUG_INFORMATION]          // Información de depuración
+[COMMENT:PERFORMANCE_NOTES]         // Notas de rendimiento
+[COMMENT:SECURITY_OBSERVATIONS]     // Observaciones de seguridad
+
+## ══ CICLOS Y MOVIMIENTOS ═════════════════════════════════════════
+
+### [CYCLE:] - CICLOS_SISTEMA
+[CYCLE:LIST_FORMATION]            // Formación de listas
+[CYCLE:INDEX_CREATION]            // Creación de índices
+[CYCLE:DIRECTORY_POPULATION]       // Población de directorios
+[CYCLE:CLUSTER_MOVEMENT]           // Movimiento de cluster
+[CYCLE:BATCH_PROCESSING]           // Procesamiento de batch
+[CYCLE:ENTRY_CREATION]             // Creación de entries
+[CYCLE:NESTING_OPERATION]          // Operación de anidamiento
+[CYCLE:FLATTENING_PROCESS]        // Proceso de aplanamiento
+[CYCLE:VALIDATION_CYCLE]          // Ciclo de validación
+[CYCLE:OPTIMIZATION_CYCLE]        // Ciclo de optimización
+
+### [MOVEMENT:] - MOVIMIENTOS_CLUSTERS
+[MOVEMENT:CLUSTER_ENTRY]           // Entrada al cluster
+[MOVEMENT:CLUSTER_EXIT]            // Salida del cluster
+[MOVEMENT:CLUSTER_JUMP]            // Salto en cluster
+[MOVEMENT:CLUSTER_TRANSITION]       // Transición en cluster
+[MOVEMENT:CLUSTER_MIGRATION]        // Migración en cluster
+[MOVEMENT:CLUSTER_SYNCHRONIZATION] // Sincronización en cluster
+[MOVEMENT:CLUSTER_REPLICATION]      // Replicación en cluster
+[MOVEMENT:CLUSTER_SHARDING]         // Sharding en cluster
+[MOVEMENT:CLUSTER_CONSOLIDATION]    // Consolidación en cluster
+
+## ══ BATCH Y SUPERFICIE ═════════════════════════════════════════
+
+### [BATCH:] - PROCESAMIENTO_BATCH
+[BATCH:PARTITION_SIZE]             // Tamaño de partición
+[BATCH:SURFACE_CALCULATION]        // Cálculo de superficie
+[BATCH:LATENCY_EXPECTATION]        // Expectación de latencia
+[BATCH:RECORD_CLUSTERING]         // Clustering de records
+[BATCH:NESTED_LIST_PROCESSING]    // Procesamiento listas anidadas
+[BATCH:BATCH_FILE_CREATION]        // Creación de archivo batch
+[BATCH:INDEX_GENERATION]           // Generación de índices
+[BATCH:FORMAT_APPLICATION]         // Aplicación de formato
+[BATCH:VALIDATION_EXECUTION]       // Ejecución de validación
+[BATCH:OPTIMIZATION_APPLICATION]   // Aplicación de optimización
+
+### [SURFACE:] - SUPERFICIE_SISTEMA
+[SURFACE:THERMAL_RELATIONSHIP]     // Relación térmica
+[SURFACE:TIME_INVERSE_CORRELATION] // Correlación inversa tiempo
+[SURFACE:EFFICIENCY_METRIC]       // Métrica de eficiencia
+[SURFACE:AREA_CALCULATION]         // Cálculo de área
+[SURFACE:VOLUME_ESTIMATION]        // Estimación de volumen
+[SURFACE:DENSITY_DETERMINATION]    // Determinación de densidad
+[SURFACE:PERFORMANCE_IMPACT]       // Impacto en rendimiento
+[SURFACE:RESOURCE_CONSUMPTION]      // Consumo de recursos
+
+## ══ FORMATOS Y ESPECIFICACIONES ═════════════════════════════════════════
+
+### [FORMAT_SPEC:] - ESPECIFICACIONES_FORMATO
+[FORMAT_SPEC:CICLISM_NESTED]       // Ciclismo anidado
+[FORMAT_SPEC:CICLISM_NON_NESTED]   // Ciclismo no-anidado
+[FORMAT_SPEC:ANALOGO_CALCULATE]    // Análogo calculable
+[FORMAT_SPEC:ANALOGO_NO_CALCULATE]  // Análogo no-calculable
+[FORMAT_SPEC:PRIMORDIAL_STRUCTURE]  // Estructura primordial
+[FORMAT_SPEC:LEDGER_SPECS]          // Especificaciones de ledgers
+[FORMAT_SPEC:LEVEL_GAPS]            // Gaps de niveles
+[FORMAT_SPEC:ENGLISH_SPECS]         // Especificaciones en inglés
+[FORMAT_SPEC:SYSTEM_VARIABLES]      // Variables del sistema
+[FORMAT_SPEC:TERMINOLOGY_FORMAT]    // Formato de terminología
+
+### [LEDGER:] - LEDGER_SPECS
+[LEDGER:TRANSACTION_RECORD]         // Registro de transacción
+[LEDGER:ACCOUNT_BALANCE]            // Balance de cuenta
+[LEDGER:TIMESTAMP_FORMAT]          // Formato de timestamp
+[LEDGER:SIGNATURE_VALIDATION]       // Validación de firma
+[LEDGER:HASH_CALCULATION]           // Cálculo de hash
+[LEDGER:MERKLE_TREE]               // Árbol de Merkle
+[LEDGER:CONSENSUS_MECHANISM]       // Mecanismo de consenso
+[LEDGER:DISTRIBUTION_PROTOCOL]       // Protocolo de distribución
+
+### [LEVEL:] - LEVEL_GAPS
+[LEVEL:GAP_ANALYSIS]               // Análisis de gaps
+[LEVEL:LEVEL_DEFINITION]            // Definición de nivel
+[LEVEL:HIERARCHY_STRUCTURE]        // Estructura jerárquica
+[LEVEL:PROGRESSION_PATH]           // Camino de progresión
+[LEVEL:COMPLETION_METRIC]          // Métrica de completación
+[LEVEL:ADVANCEMENT_TRACKING]        // Seguimiento de avance
+[LEVEL:SKILL_REQUIREMENT]           // Requerimiento de habilidad
+[LEVEL:ACHIEVEMENT_UNLOCK]          // Desbloqueo de logro
+
+## ══ ENTORNO DE DESARROLLO ═════════════════════════════════════════
+
+### [MAKEFILE:] - MAKEFILE_LEGCODE
+[MAKEFILE:MODULAR_ENVIRONMENT]       // Entorno modular
+[MAKEFILE:LAWCODE_INTEGRATION]       // Integración lawcode
+[MAKEFILE:DEVELOPMENT_SETUP]        // Setup de desarrollo
+[MAKEFILE:TESTING_ENVIRONMENT]      // Entorno de pruebas
+[MAKEFILE:BUILD_SYSTEM]             // Sistema de construcción
+[MAKEFILE:DEPENDENCY_MANAGEMENT]    // Gestión de dependencias
+[MAKEFILE:DEPLOYMENT_PIPELINE]      // Pipeline de despliegue
+[MAKEFILE:MONITORING_SETUP]         // Setup de monitoreo
+[MAKEFILE:DOCUMENTATION_GENERATION]  // Generación de documentación
+
+### [DEVELOPMENT:] - DESARROLLO_SISTEMA
+[DEVELOPMENT:ENVIRONMENT_CREATION]   // Creación de entorno
+[DEVELOPMENT:TESTING_PREVENTION]    // Prevención de testeos
+[DEVELOPMENT:ADEQUATE_SETUP]        // Setup adecuado
+[DEVELOPMENT:MODULAR_FORMAT]         // Formato modular
+[DEVELOPMENT:LAWCODE_COMPLIANCE]    // Cumplimiento lawcode
+[DEVELOPMENT:STRUCTURE_VALIDATION]    // Validación de estructura
+[DEVELOPMENT:FORMAT_INTEGRATION]     // Integración de formatos
+[DEVELOPMENT:SYSTEM_OPTIMIZATION]    // Optimización del sistema
+[DEVELOPMENT:PERFORMANCE_TUNING]     // Ajuste de rendimiento
+
+## ══ META-COMANDOS LAWCODE ═════════════════════════════════════════
+
+### [LAWCODE_META:] - META_COMANDOS_LEGALES
+[LAWCODE_META:VALIDATE_LAWS]          // Validar leyes del sistema
+[LAWCODE_META:APPLY_PRINCIPLES]       // Aplicar principios
+[LAWCODE_META:ENFORCE_FORMATS]        // Forzar formatos
+[LAWCODE_META:MAINTAIN_INDEXATION]     // Mantener indexación
+[LAWCODE_META:OPTIMIZE_CYCLES]        // Optimizar ciclos
+[LAWCODE_META:MANAGE_BATCHES]         // Gestionar batches
+[LAWCODE_META:CONTROL_SURFACE]         // Controlar superficie
+[LAWCODE_META:SYNCHRONIZE_CLUSTERS]  // Sincronizar clusters
+[LAWCODE_META:GENERATE_OUTPUTS]        // Generar salidas
+
+### [SYSTEM_META:] - META_COMANDOS_SISTEMA
+[SYSTEM_META:INITIALIZE_DIRECTORIES]  // Inicializar directorios
+[SYSTEM_META:POPULATE_INDEXES]        // Poblar índices
+[SYSTEM_META:CREATE_BATCHES]           // Crear batches
+[SYSTEM_META:PROCESS_CYCLES]         // Procesar ciclos
+[SYSTEM_META:VALIDATE_STRUCTURES]      // Validar estructuras
+[SYSTEM_META:OPTIMIZE_PERFORMANCE]    // Optimizar rendimiento
+[SYSTEM_META:GENERATE_REPORTS]        // Generar reportes
+[SYSTEM_META:MAINTAIN_COMPLIANCE]     // Mantener cumplimiento
+[SYSTEM_META:MONITOR_OPERATIONS]      // Monitorear operaciones
+
+### [DEVELOPMENT_META:] - META_COMANDOS_DESARROLLO
+[DEVELOPMENT_META:CREATE_MAKEFILE]     // Crear Makefile
+[DEVELOPMENT_META:SETUP_ENVIRONMENT]  // Configurar entorno
+[DEVELOPMENT_META:PREVENT_TESTS]       // Prevenir testeos
+[DEVELOPMENT_META:VALIDATE_SETUP]      // Validar setup
+[DEVELOPMENT_META:INTEGRATE_LAWCODE]  // Integrar lawcode
+[DEVELOPMENT_META:BUILD_SYSTEM]        // Construir sistema
+[DEVELOPMENT_META:TEST_COMPLIANCE]     // Probar cumplimiento
+[DEVELOPMENT_META:DEPLOY_APPLICATION]  // Desplegar aplicación
+[DEVELOPMENT_META:MONITOR_DEVELOPMENT] // Monitorear desarrollo
+
+---
+*Keywords del sistema Lawcode - Leyes del Sistema 10197216LCH*
+*Basado en Laws.lawcode.txt con 21 leyes fundamentales*
+*Versión 1.0 - 2026-03-24*

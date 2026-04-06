@@ -1,0 +1,365 @@
+# KEYWORDS IME INTERVENTION MIME AGENTES AI COMO ENTORNOS DE DESARROLLO MODULAR
+# DSL para programación de macros sobre micro componentes de intervención AI
+# Fecha: 2026-03-24
+
+## ══ IME INTERVENTION - AGENTES AI ═══════════════════════════════════════════
+
+### [IME:] - INTERVENCIÓN_MIME_IME
+[IME:INPUT_METHOD_EDITOR]         // Editor método de entrada
+[IME:MIME_INTERVENTION]            // Intervención MIME
+[IME:AI_POWERED_AGENT]             // Agente con IA
+[IME:MODULAR_ENVIRONMENT]          // Entorno modular
+[IME:INTELLIGENT_INTERVENTION]     // Intervención inteligente
+[IME:DYNAMIC_CONTEXT]              // Contexto dinámico
+[IME:ADAPTIVE_INTERFACE]           // Interfaz adaptativa
+[IME:MULTILINGUAL_SUPPORT]         // Soporte multiidioma
+[IME:CHARACTER_ENCODING]           // Codificación caracteres
+[IME:INPUT_PREDICTION]            // Predicción de entrada
+[IME:SEMANTIC_UNDERSTANDING]      // Comprensión semántica
+
+### [AGENT:] - AGENTE_AI_INTERVENCIÓN
+[AGENT:INTELLIGENCE_CORE]         // Núcleo inteligencia
+[AGENT:CONTEXT_AWARE]              // Consciente del contexto
+[AGENT:LEARNING_ALGORITHM]        // Algoritmo aprendizaje
+[AGENT:PATTERN_RECOGNITION]       // Reconocimiento patrones
+[AGENT:NATURAL_LANGUAGE_PROCESSOR] // Procesador lenguaje natural
+[AGENT:DECISION_ENGINE]            // Motor de decisiones
+[AGENT:BEHAVIOR_ANALYZER]          // Analizador comportamiento
+[AGENT:INTENTION_DETECTOR]         // Detector intenciones
+[AGENT:PREFERENCE_LEARNER]         // Aprendiz de preferencias
+[AGENT:ADAPTIVE_OPTIMIZER]         // Optimizador adaptativo
+
+## ══ TOKENS DE INTERVENCIÓN IME ═══════════════════════════════════════════
+
+### [TOKEN:] - TOKEN_INTERVENCIÓN
+[TOKEN:INPUT_TOKEN]                // Token de entrada
+[TOKEN:CHARACTER_TOKEN]            // Token carácter
+[TOKEN:WORD_TOKEN]                 // Token palabra
+[TOKEN:PHRASE_TOKEN]               // Token frase
+[TOKEN:SENTENCE_TOKEN]             // Token oración
+[TOKEN:SEMANTIC_TOKEN]             // Token semántico
+[TOKEN:CONTEXT_TOKEN]              // Token contexto
+[TOKEN:PREDICTION_TOKEN]           // Token predicción
+[TOKEN:CORRECTION_TOKEN]           // Token corrección
+[TOKEN:COMPLETION_TOKEN]           // Token completado
+
+### [MIME_TOKEN:] - TOKEN_MIME
+[MIME_TOKEN:TEXT_PLAIN]             // text/plain
+[MIME_TOKEN:TEXT_HTML]              // text/html
+[MIME_TOKEN:APPLICATION_JSON]       // application/json
+[MIME_TOKEN:APPLICATION_XML]        // application/xml
+[MIME_TOKEN:APPLICATION_JAVASCRIPT] // application/javascript
+[MIME_TOKEN:APPLICATION_X_YAML]    // application/x-yaml
+[MIME_TOKEN:APPLICATION_X_TOML]    // application/toml
+[MIME_TOKEN:APPLICATION_X_MARKDOWN] // text/markdown
+[MIME_TOKEN:APPLICATION_X_LATEX]    // application/x-latex
+[MIME_TOKEN:APPLICATION_X_TEX]     // application/x-tex
+
+### [ENCODING_TOKEN:] - TOKEN_CODIFICACIÓN
+[ENCODING_TOKEN:UTF8]              // UTF-8
+[ENCODING_TOKEN:UTF16]             // UTF-16
+[ENCODING_TOKEN:UTF32]             // UTF-32
+[ENCODING_TOKEN:ASCII]             // ASCII
+[ENCODING_TOKEN:LATIN1]            // Latin-1
+[ENCODING_TOKEN:CP1252]            // CP1252
+[ENCODING_TOKEN:ISO8859]           // ISO-8859
+[ENCODING_TOKEN:BIG5]              // Big5
+[ENCODING_TOKEN:GB2312]            // GB2312
+[ENCODING_TOKEN:SHIFT_JIS]         // Shift-JIS
+
+## ══ PALABRAS RESERVADAS IME AI ═══════════════════════════════════════════
+
+### [RESERVED:] - PALABRAS_RESERVADAS_IME
+[RESERVED:INPUT]                    // Entrada reservada
+[RESERVED:OUTPUT]                   // Salida reservada
+[RESERVED:PROCESS]                  // Proceso reservado
+[RESERVED:PREDICT]                  // Predicción reservada
+[RESERVED:LEARN]                    // Aprendizaje reservado
+[RESERVED:ADAPT]                    // Adaptación reservada
+[RESERVED:INTERVENE]                // Intervención reservada
+[RESERVED:ANALYZE]                  // Análisis reservado
+[RESERVED:OPTIMIZE]                 // Optimización reservada
+[RESERVED:VALIDATE]                 // Validación reservada
+
+### [AI_RESERVED:] - RESERVADAS_AI
+[AI_RESERVED:NEURAL_NETWORK]        // Red neuronal
+[AI_RESERVED:MACHINE_LEARNING]     // Aprendizaje automático
+[AI_RESERVED:DEEP_LEARNING]         // Aprendizaje profundo
+[AI_RESERVED:REINFORCEMENT]         // Refuerzo
+[AI_RESERVED:SUPERVISED]            // Supervisado
+[AI_RESERVED:UNSUPERVISED]          // No supervisado
+[AI_RESERVED:TRANSFORMER]           // Transformador
+[AI_RESERVED:ATTENTION]            // Atención
+[AI_RESERVED:EMBEDDING]             // Embedding
+[AI_RESERVED:TOKENIZATION]          // Tokenización
+
+### [IME_RESERVED:] - RESERVADAS_IME
+[IME_RESERVED:CANDIDATE]             // Candidato
+[IME_RESERVED:COMPOSITION]          // Composición
+[IME_RESERVED:CONVERSION]           // Conversión
+[IME_RESERVED:DICTIONARY]           // Diccionario
+[IME_RESERVED:ROMANIZATION]         // Romanización
+[IME_RESERVED:FURIGANA]             // Furigana
+[IME_RESERVED:KANJI]                // Kanji
+[IME_RESERVED:HIRAGANA]             // Hiragana
+[IME_RESERVED:KATAKANA]             // Katakana
+[IME_RESERVED:HANGUL]               // Hangul
+
+## ══ ENTORNOS DE DESARROLLO MODULAR ═══════════════════════════════════════════
+
+### [ENV:] - ENTORNO_DESARROLLO
+[ENV:MODULAR_DESIGN]               // Diseño modular
+[ENV:PLUGIN_ARCHITECTURE]          // Arquitectura de plugins
+[ENV:EXTENSION_SYSTEM]             // Sistema de extensiones
+[ENV:COMPONENT_BASED]              // Basado en componentes
+[ENV:SERVICE_ORIENTED]             // Orientado a servicios
+[ENV:MICROSERVICES]                // Microservicios
+[ENV:CONTAINER_BASED]              // Basado en contenedores
+[ENV:CLOUD_NATIVE]                 // Nativo nube
+[ENV:DISTRIBUTED_SYSTEM]           // Sistema distribuido
+[ENV:SCALABLE_ARCHITECTURE]        // Arquitectura escalable
+
+### [MODULE:] - MÓDULO_DESARROLLO
+[MODULE:INPUT_PROCESSOR]           // Procesador entrada
+[MODULE:OUTPUT_GENERATOR]          // Generador salida
+[MODULE:CONTEXT_MANAGER]          // Gestor contexto
+[MODULE:DICTIONARY_MANAGER]        // Gestor diccionario
+[MODULE:PREDICTION_ENGINE]         // Motor predicción
+[MODULE:LEARNING_MODULE]           // Módulo aprendizaje
+[MODULE:ADAPTATION_MODULE]         // Módulo adaptación
+[MODULE:VALIDATION_MODULE]         // Módulo validación
+[MODULE:OPTIMIZATION_MODULE]       // Módulo optimización
+[MODULE:INTERFACE_MODULE]          // Módulo interfaz
+
+### [COMPONENT:] - COMPONENTE_DESARROLLO
+[COMPONENT:CHARACTER_ENGINE]       // Motor caracteres
+[COMPONENT:WORD_ENGINE]            // Motor palabras
+[COMPONENT:PHRASE_ENGINE]          // Motor frases
+[COMPONENT:SENTENCE_ENGINE]       // Motor oraciones
+[COMPONENT:SEMANTIC_ENGINE]        // Motor semántico
+[COMPONENT:SYNTAX_ENGINE]          // Motor sintaxis
+[COMPONENT:LEXICON_ENGINE]         // Motor léxico
+[COMPONENT:GRAMMAR_ENGINE]         // Motor gramática
+[COMPONENT:STYLE_ENGINE]           // Motor estilo
+[COMPONENT:FORMAT_ENGINE]          // Motor formato
+
+## ══ INTERVENCIÓN INTELIGENTE ══════════════════════════════════════════════
+
+### [INTERVENTION:] - INTERVENCIÓN_INTELIGENTE
+[INTERVENTION:REAL_TIME]            // Tiempo real
+[INTERVENTION:PREDICTIVE]           // Predictiva
+[INTERVENTION:CORRECTIVE]           // Correctiva
+[INTERVENTION:ADAPTIVE]             // Adaptativa
+[INTERVENTION:CONTEXTUAL]           // Contextual
+[INTERVENTION:PERSONALIZED]         // Personalizada
+[INTERVENTION:COLLABORATIVE]        // Colaborativa
+[INTERVENTION:AUTOMATED]            // Automatizada
+[INTERVENTION:ASSISTED]             // Asistida
+[INTERVENTION:ENHANCED]             // Mejorada
+
+### [AI_INTERVENTION:] - INTERVENCIÓN_AI
+[AI_INTERVENTION:MACHINE_LEARNING]  // Aprendizaje automático
+[AI_INTERVENTION:DEEP_NEURAL]       // Red neuronal profunda
+[AI_INTERVENTION:TRANSFORMER_MODEL] // Modelo transformador
+[AI_INTERVENTION:ATTENTION_MECHANISM] // Mecanismo atención
+[AI_INTERVENTION:EMBEDDING_VECTOR]  // Vector embedding
+[AI_INTERVENTION:LANGUAGE_MODEL]    // Modelo lenguaje
+[AI_INTERVENTION:SEQUENCE_MODEL]    // Modelo secuencia
+[AI_INTERVENTION:GENERATIVE_MODEL] // Modelo generativo
+[AI_INTERVENTION:DISCRIMINATIVE_MODEL] // Modelo discriminativo
+
+### [INTELLIGENCE:] - INTELIGENCIA_INTERVENCIÓN
+[INTELLIGENCE:ARTIFICIAL]           // Inteligencia artificial
+[INTELLIGENCE:NATURAL]              // Inteligencia natural
+[INTELLIGENCE:COLLECTIVE]          // Inteligencia colectiva
+[INTELLIGENCE:DISTRIBUTED]         // Inteligencia distribuida
+[INTELLIGENCE:EMERGENT]             // Inteligencia emergente
+[INTELLIGENCE:HYBRID]               // Inteligencia híbrida
+[INTELLIGENCE:AUGMENTED]            // Inteligencia aumentada
+[INTELLIGENCE:COLLABORATIVE]       // Inteligencia colaborativa
+[INTELLIGENCE:CONTEXTUAL]          // Inteligencia contextual
+[INTELLIGENCE:ADAPTIVE]             // Inteligencia adaptativa
+
+## ══ PROCESAMIENTO MIME INTELIGENTE ═══════════════════════════════════════════
+
+### [MIME_PROCESS:] - PROCESAMIENTO_MIME
+[MIME_PROCESS:TYPE_DETECTION]       // Detección tipo
+[MIME_PROCESS:CONTENT_ANALYSIS]    // Análisis contenido
+[MIME_PROCESS:STRUCTURE_PARSING]    // Parseo estructura
+[MIME_PROCESS:SEMANTIC_EXTRACTION]  // Extracción semántica
+[MIME_PROCESS:FORMAT_CONVERSION]    // Conversión formato
+[MIME_PROCESS:ENCODING_DETECTION]   // Detección codificación
+[MIME_PROCESS:CHARACTER_RECOGNITION] // Reconocimiento caracteres
+[MIME_PROCESS:LANGUAGE_IDENTIFICATION] // Identificación idioma
+[MIME_PROCESS:CONTENT_VALIDATION]   // Validación contenido
+[MIME_PROCESS:METADATA_EXTRACTION]  // Extracción metadatos
+
+### [INTELLIGENT_MIME:] - MIME_INTELIGENTE
+[INTELLIGENT_MIME:AI_POWERED]       // Potenciado por IA
+[INTELLIGENT_MIME:CONTEXT_AWARE]    // Consciente contexto
+[INTELLIGENT_MIME:ADAPTIVE_PROCESSING] // Procesamiento adaptativo
+[INTELLIGENT_MIME:PREDICTIVE_ANALYSIS] // Análisis predictivo
+[INTELLIGENT_MIME:AUTOMATIC_CLASSIFICATION] // Clasificación automática
+[INTELLIGENT_MIME:SMART_CONVERSION]  // Conversión inteligente
+[INTELLIGENT_MIME:ENHANCED_SECURITY] // Seguridad mejorada
+[INTELLIGENT_MIME:OPTIMIZED_PERFORMANCE] // Rendimiento optimizado
+[INTELLIGENT_MIME:USER_ADAPTIVE]     // Adaptativo usuario
+[INTELLIGENT_MIME:LEARNING_CAPABLE]  // Capaz aprendizaje
+
+## ══ AGENTES ESPECIALIZADOS IME ═══════════════════════════════════════════
+
+### [SPECIALIST_AGENT:] - AGENTE_ESPECIALIZADO
+[SPECIALIST_AGENT:TEXT_PROCESSOR]   // Procesador texto
+[SPECIALIST_AGENT:CHARACTER_ANALYZER] // Analizador caracteres
+[SPECIALIST_AGENT:WORD_PREDICTOR]   // Predictor palabras
+[SPECIALIST_AGENT:PHRASE_COMPLETER]  // Completador frases
+[SPECIALIST_AGENT:SENTENCE_OPTIMIZER] // Optimizador oraciones
+[SPECIALIST_AGENT:SEMANTIC_UNDERSTANDER] // Entendedor semántico
+[SPECIALIST_AGENT:CONTEXT_MANAGER]   // Gestor contexto
+[SPECIALIST_AGENT:LEARNING_AGENT]     // Agente aprendizaje
+[SPECIALIST_AGENT:ADAPTATION_AGENT]   // Agente adaptación
+[SPECIALIST_AGENT:OPTIMIZATION_AGENT] // Agente optimización
+
+### [LANGUAGE_AGENT:] - AGENTE_LENGUAJE
+[LANGUAGE_AGENT:CHINESE_PROCESSOR]   // Procesador chino
+[LANGUAGE_AGENT:JAPANESE_PROCESSOR]  // Procesador japonés
+[LANGUAGE_AGENT:KOREAN_PROCESSOR]    // Procesador coreano
+[LANGUAGE_AGENT:ENGLISH_PROCESSOR]   // Procesador inglés
+[LANGUAGE_AGENT:SPANISH_PROCESSOR]   // Procesador español
+[LANGUAGE_AGENT:FRENCH_PROCESSOR]    // Procesador francés
+[LANGUAGE_AGENT:GERMAN_PROCESSOR]    // Procesador alemán
+[LANGUAGE_AGENT:RUSSIAN_PROCESSOR]   // Procesador ruso
+[LANGUAGE_AGENT:ARABIC_PROCESSOR]    // Procesador árabe
+[LANGUAGE_AGENT:MULTILINGUAL]         // Multiidioma
+
+### [DOMAIN_AGENT:] - AGENTE_DOMINIO
+[DOMAIN_AGENT:TECHNICAL_WRITING]    // Escritura técnica
+[DOMAIN_AGENT:CREATIVE_WRITING]      // Escritura creativa
+[DOMAIN_AGENT:BUSINESS_COMMUNICATION] // Comunicación negocios
+[DOMAIN_AGENT:ACADEMIC_WRITING]      // Escritura académica
+[DOMAIN_AGENT:LEGAL_DOCUMENTS]        // Documentos legales
+[DOMAIN_AGENT:MEDICAL_DOCUMENTS]     // Documentos médicos
+[DOMAIN_AGENT:SCIENTIFIC_PAPERS]     // Papers científicos
+[DOMAIN_AGENT:PROGRAMMING_CODE]      // Código programación
+[DOMAIN_AGENT:WEB_CONTENT]           // Contenido web
+[DOMAIN_AGENT:SOCIAL_MEDIA]          // Redes sociales
+
+## ══ TOKENS ESPECIALIZADOS IME ═══════════════════════════════════════════
+
+### [SPECIALIZED_TOKEN:] - TOKEN_ESPECIALIZADO
+[SPECIALIZED_TOKEN:IDEOGRAPHIC]       // Ideográfico
+[SPECIALIZED_TOKEN:PHONETIC]          // Fonético
+[SPECIALIZED_TOKEN:SYLLABIC]          // Silábico
+[SPECIALIZED_TOKEN:ALPHABETIC]        // Alfabético
+[SPECIALIZED_TOKEN:LOGOGRAPHIC]       // Logográfico
+[SPECIALIZED_TOKEN:MORPHOLOGICAL]     // Morfológico
+[SPECIALIZED_TOKEN:SYNTACTIC]         // Sintáctico
+[SPECIALIZED_TOKEN:SEMANTIC]          // Semántico
+[SPECIALIZED_TOKEN:PRAGMATIC]         // Pragmático
+[SPECIALIZED_TOKEN:DISCOURSE]         // Discurso
+
+### [CHINESE_TOKEN:] - TOKEN_CHINO
+[CHINESE_TOKEN:HANZI]                 // Hanzi
+[CHINESE_TOKEN:PINYIN]                // Pinyin
+[CHINESE_TOKEN:ZHUYIN]                // Zhuyin
+[CHINESE_TOKEN:WUBI]                  // Wubi
+[CHINESE_TOKEN:CANGJIE]               // Cangjie
+[CHINESE_TOKEN:STROKE]                // Trazo
+[CHINESE_TOKEN:RADICAL]               // Radical
+[CHINESE_TOKEN:COMPONENT]            // Componente
+[CHINESE_TOKEN:CHARACTER]             // Carácter
+[CHINESE_TOKEN:WORD]                  // Palabra
+
+### [JAPANESE_TOKEN:] - TOKEN_JAPONÉS
+[JAPANESE_TOKEN:KANJI]                // Kanji
+[JAPANESE_TOKEN:HIRAGANA]             // Hiragana
+[JAPANESE_TOKEN:KATAKANA]             // Katakana
+[JAPANESE_TOKEN:ROMAJI]               // Romaji
+[JAPANESE_TOKEN:FURIGANA]             // Furigana
+[JAPANESE_TOKEN:OKURIGANA]            // Okurigana
+[JAPANESE_TOKEN:KANJI_COMPOUND]       // Compuesto kanji
+[JAPANESE_TOKEN:WORD]                 // Palabra
+[JAPANESE_TOKEN:PHRASE]               // Frase
+[JAPANESE_TOKEN:SENTENCE]             // Oración
+
+## ══ PALABRAS CLAVE DE CONTROL ═══════════════════════════════════════════
+
+### [CONTROL:] - CONTROL_INTERVENCIÓN
+[CONTROL:START_INTERVENTION]         // Iniciar intervención
+[CONTROL:STOP_INTERVENTION]          // Detener intervención
+[CONTROL:PAUSE_INTERVENTION]         // Pausar intervención
+[CONTROL:RESUME_INTERVENTION]        // Reanudar intervención
+[CONTROL:RESET_INTERVENTION]         // Resetear intervención
+[CONTROL:CONFIGURE_INTERVENTION]     // Configurar intervención
+[CONTROL:VALIDATE_INTERVENTION]      // Validar intervención
+[CONTROL:OPTIMIZE_INTERVENTION]      // Optimizar intervención
+[CONTROL:MONITOR_INTERVENTION]       // Monitorear intervención
+[CONTROL:LOG_INTERVENTION]           // Log intervención
+
+### [STATE:] - ESTADO_INTERVENCIÓN
+[STATE:ACTIVE]                       // Activo
+[STATE:INACTIVE]                     // Inactivo
+[STATE:PAUSED]                       // Pausado
+[STATE:SUSPENDED]                    // Suspendido
+[STATE:ERROR]                        // Error
+[STATE:RECOVERY]                     // Recuperación
+[STATE:LEARNING]                     // Aprendizaje
+[STATE:ADAPTING]                     // Adaptando
+[STATE:OPTIMIZING]                   // Optimizando
+[STATE:VALIDATING]                   // Validando
+
+### [MODE:] - MODO_INTERVENCIÓN
+[MODE:REAL_TIME]                     // Tiempo real
+[MODE:BATCH_PROCESSING]              // Procesamiento lote
+[MODE:INTERACTIVE]                   // Interactivo
+[MODE:AUTOMATIC]                     // Automático
+[MODE:MANUAL]                        // Manual
+[MODE:ASSISTED]                      // Asistido
+[MODE:ENHANCED]                      // Mejorado
+[MODE:LEARNING]                      // Aprendizaje
+[MODE:PREDICTIVE]                    // Predictivo
+[MODE:ADAPTIVE]                      // Adaptativo
+
+## ══ META-COMANDOS IME AI ══════════════════════════════════════════════
+
+### [IME_META:] - META_COMANDOS_IME
+[IME_META:INITIALIZE_AGENT]           // Inicializar agente
+[IME_META:TRAIN_MODEL]               // Entrenar modelo
+[IME_META:DEPLOY_AGENT]              // Desplegar agente
+[IME_META:UPDATE_DICTIONARY]         // Actualizar diccionario
+[IME_META:OPTIMIZE_PERFORMANCE]      // Optimizar rendimiento
+[IME_META:VALIDATE_ACCURACY]         // Validar precisión
+[IME_META:MONITOR_BEHAVIOR]          // Monitorear comportamiento
+[IME_META:ADAPT_STRATEGY]            // Adaptar estrategia
+[IME_META:LEARN_PATTERN]             // Aprender patrón
+[IME_META:ENHANCE_CAPABILITY]        // Mejorar capacidad
+[IME_META:SECURE_SYSTEM]             // Asegurar sistema
+
+### [AI_META:] - META_COMANDOS_AI
+[AI_META:TRAIN_NEURAL_NETWORK]       // Entrenar red neuronal
+[AI_META:FINE_TUNE_MODEL]            // Ajustar fino modelo
+[AI_META:VALIDATE_MODEL]             // Validar modelo
+[AI_META:DEPLOY_MODEL]               // Desplegar modelo
+[AI_META:MONITOR_PERFORMANCE]        // Monitorear rendimiento
+[AI_META:UPDATE_WEIGHTS]             // Actualizar pesos
+[AI_META:OPTIMIZE_HYPERPARAMETERS]  // Optimizar hiperparámetros
+[AI_META:EVALUATE_METRICS]           // Evaluar métricas
+[AI_META:CROSS_VALIDATE]             // Validación cruzada
+[AI_META:ENSEMBLE_MODELS]            // Ensamblar modelos
+
+### [DEVELOPMENT_META:] - META_DESARROLLO
+[DEVELOPMENT_META:BUILD_MODULE]       // Construir módulo
+[DEVELOPMENT_META:TEST_COMPONENT]     // Probar componente
+[DEVELOPMENT_META:INTEGRATE_SYSTEM]   // Integrar sistema
+[DEVELOPMENT_META:DEPLOY_ENVIRONMENT] // Desplegar entorno
+[DEVELOPMENT_META:MONITOR_SYSTEM]     // Monitorear sistema
+[DEVELOPMENT_META:UPDATE_DEPENDENCIES] // Actualizar dependencias
+[DEVELOPMENT_META:SECURE_DEPLOYMENT]  // Asegurar despliegue
+[DEVELOPMENT_META:SCALE_RESOURCES]    // Escalar recursos
+[DEVELOPMENT_META:OPTIMIZE_WORKFLOW]  // Optimizar workflow
+[DEVELOPMENT_META:AUTOMATE_PROCESSES] // Automatizar procesos
+
+---
+*Keywords DSL para IME intervention MIME agents AI como entornos de desarrollo modular*
+*Incluye tokens, palabras reservadas y agentes especializados*
+*Versión 1.0 - 2026-03-24*

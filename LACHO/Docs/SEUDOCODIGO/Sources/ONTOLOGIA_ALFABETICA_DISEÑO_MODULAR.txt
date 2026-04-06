@@ -1,0 +1,504 @@
+# ONTOLOGÍA ALFABÉTICA DE DISEÑO DE DESARROLLO MODULAR DE SISTEMAS OPERATIVOS IME
+# DSL para programación de macros sobre micro componentes de sistemas operativos
+# Fecha: 2026-03-24
+
+## ══ ONTOLOGÍA ALFABÉTICA - A ═══════════════════════════════════════════
+
+### [A:]
+[ABSTRACTION]                   // Capa abstracción de hardware
+[ACCESS_CONTROL]               // Control de acceso modular
+[ACTIVATION_RECORD]             // Registro de activación
+[ADDRESS_SPACE]                 // Espacio de direcciones virtual
+[ADAPTER_PATTERN]              // Patrón adaptador跨OS
+[ADMIN_INTERFACE]               // Interfaz administrativa
+[ALLOCATOR]                    // Asignador de memoria
+[API_GATEWAY]                   // Gateway de API modular
+[APPLICATION_LAYER]             // Capa aplicación
+[ARCHITECTURE]                  // Arquitectura del sistema
+[ARRAY_TYPE]                    // Tipo array en sistemas
+[ASSEMBLY]                      // Ensamblado de módulos
+[ASYNCHRONOUS_IO]               // I/O asíncrono
+[ATOMIC_OPERATION]             // Operación atómica
+[AUTHENTICATION]                // Autenticación modular
+[AUTHORIZATION]                 // Autorización de recursos
+[AUTO_LOADER]                   // Cargador automático
+[AUTOMATIC_MEMORY_MANAGEMENT]   // Gestión automática de memoria
+
+## ══ ONTOLOGÍA ALFABÉTICA - B ═══════════════════════════════════════════
+
+### [B:]
+[BACKUP_MANAGER]                // Gestor de backups
+[BATCH_PROCESSING]              // Procesamiento por lotes
+[BINARY_INTERFACE]              // Interfaz binaria
+[BINDING]                       // Binding de módulos
+[BITMAP]                        // Mapa de bits
+[BLOCK_DEVICE]                  // Dispositivo de bloque
+[BOOTLOADER]                    // Gestor de arranque
+[BOOTSTRAP]                     // Bootstrap del sistema
+[BOUNDARY_CHECK]                // Verificación de límites
+[BRIDGE_PATTERN]                // Patrón puente
+[BUFFER_MANAGER]                // Gestor de buffers
+[BUILD_SYSTEM]                   // Sistema de construcción
+[BUS_CONTROLLER]                // Controlador de bus
+[BYTE_ORDER]                    // Orden de bytes
+[BYTECODE_INTERPRETER]          // Intérprete de bytecode
+
+## ══ ONTOLOGÍA ALFABÉTICA - C ═══════════════════════════════════════════
+
+### [C:]
+[CACHE_COHERENCY]               // Coherencia de caché
+[CACHE_CONTROLLER]              // Controlador de caché
+[CALL_STACK]                    // Pila de llamadas
+[CALLBACK_HANDLER]              // Gestor de callbacks
+[CAPABILITY]                    // Capability de seguridad
+[CHAR_DEVICE]                   // Dispositivo de caracteres
+[CHECKPOINT_RESTART]            // Checkpoint y restart
+[CLASS_LOADER]                  // Cargador de clases
+[CLIENT_SERVER]                 // Modelo cliente-servidor
+[CLOCK_MANAGER]                 // Gestor de reloj
+[CLOSURE]                       // Cierre léxico
+[CLOUD_NATIVE]                  // Nativo de nube
+[CLONE_OPERATION]               // Operación de clonación
+[CODE_GENERATOR]                // Generador de código
+[COLLECTOR]                     // Colector de basura
+[COMMAND_PATTERN]               // Patrón comando
+[COMPATIBILITY_LAYER]           // Capa de compatibilidad
+[COMPILE_TIME]                  // Tiempo de compilación
+[COMPONENT_REGISTRY]            // Registro de componentes
+[COMPOSITE_PATTERN]             // Patrón compuesto
+[CONCURRENCY_CONTROL]           // Control de concurrencia
+[CONFIGURATION_MANAGER]         // Gestor de configuración
+[CONNECTION_POOL]               // Pool de conexiones
+[CONSTANT_POOL]                 // Pool de constantes
+[CONTEXT_SWITCH]               // Cambio de contexto
+[CONTAINER_RUNTIME]             // Runtime de contenedores
+[CONTINUATION]                  // Continuación
+[CONTROL_FLOW]                  // Flujo de control
+[COPY_ON_WRITE]                 // Copy-on-write
+[COROUTINE]                     // Corrutina
+[CRITICAL_SECTION]              // Sección crítica
+[CRYPTOGRAPHIC_MODULE]          // Módulo criptográfico
+[CUSTOM_EXCEPTION]              // Excepción personalizada
+
+## ══ ONTOLOGÍA ALFABÉTICA - D ═══════════════════════════════════════════
+
+### [D:]
+[DATA_ABSTRACTION]              // Abstracción de datos
+[DATA_STRUCTURE]                // Estructura de datos
+[DEBUGGER]                      // Depurador modular
+[DECORATOR_PATTERN]             // Patrón decorador
+[DEEP_COPY]                     // Copia profunda
+[DEFERRED_EXECUTION]            // Ejecución diferida
+[DELEGATE_PATTERN]              // Patrón delegado
+[DEPENDENCY_INJECTION]          // Inyección de dependencias
+[DEPLOYMENT_UNIT]               // Unidad de despliegue
+[DEVICE_DRIVER]                 // Driver de dispositivo
+[DICTIONARY_TYPE]                // Tipo diccionario
+[DIRECT_MEMORY_ACCESS]          // Acceso directo a memoria
+[DIRECTORY_SERVICE]             // Servicio de directorio
+[DISPATCHER]                    // Despachador de eventos
+[DISTRIBUTED_SYSTEM]            // Sistema distribuido
+[DYNAMIC_LINKING]               // Enlace dinámico
+[DYNAMIC_LOADING]               // Carga dinámica
+[DYNAMIC_TYPE_CHECKING]          // Verificación dinámica de tipos
+
+## ══ ONTOLOGÍA ALFABÉTICA - E ═══════════════════════════════════════════
+
+### [E:]
+[EVENT_DRIVEN]                   // Impulsado por eventos
+[EVENT_HANDLER]                 // Gestor de eventos
+[EVENT_LOOP]                    // Loop de eventos
+[EXCEPTION_HANDLER]             // Gestor de excepciones
+[EXECUTION_CONTEXT]             // Contexto de ejecución
+[EXPORT_TABLE]                   // Tabla de exportación
+[EXTENSION_POINT]               // Punto de extensión
+[EXTERNAL_INTERFACE]            // Interfaz externa
+
+## ══ ONTOLOGÍA ALFABÉTICA - F ═══════════════════════════════════════════
+
+### [F:]
+[FACTORY_PATTERN]               // Patrón fábrica
+[FAILURE_DETECTION]             // Detección de fallos
+[FIBER]                         // Fibra ligera
+[FILE_DESCRIPTOR]               // Descriptor de archivo
+[FILE_SYSTEM]                   // Sistema de archivos
+[FILTER_PATTERN]                // Patrón filtro
+[FIREWALL]                      // Cortafuegos modular
+[FLAT_MEMORY_MODEL]             // Modelo de memoria plano
+[FLUSH_OPERATION]               // Operación de flush
+[FOREGROUND_BACKGROUND]         // Primer plano/fondo
+[FORWARD_PROXY]                 // Proxy forward
+[FREE_LIST]                     // Lista libre
+[FULL_DUPLEX]                   // Dúplex completo
+[FUNCTION_POINTER]              // Puntero a función
+[FUNCTIONAL_INTERFACE]          // Interfaz funcional
+
+## ══ ONTOLOGÍA ALFABÉTICA - G ═══════════════════════════════════════════
+
+### [G:]
+[GARBAGE_COLLECTOR]              // Colector de basura
+[GATEWAY_PATTERN]               // Patrón gateway
+[GENERICS]                      // Genéricos
+[GLOBAL_VARIABLE]               // Variable global
+[GRAPHICS_SUBSYSTEM]            // Subsistema gráfico
+[GREEN_THREAD]                  // Hilo verde
+[GUARD_PAGE]                    // Página guardia
+[GUEST_OPERATING_SYSTEM]        // Sistema operativo invitado
+
+## ══ ONTOLOGÍA ALFABÉTICA - H ═══════════════════════════════════════════
+
+### [H:]
+[HAL]                            // Capa de abstracción de hardware
+[HANDLE]                        // Manejador de recurso
+[HARDWARE_ABSTRACTION]          // Abstracción de hardware
+[HEAP_MANAGER]                  // Gestor de heap
+[HEAVYWEIGHT_PROCESS]           // Proceso pesado
+[HIERARCHICAL_STORAGE]          // Almacenamiento jerárquico
+[HIGH_AVAILABILITY]             // Alta disponibilidad
+[HOOK_MECHANISM]                // Mecanismo de hooks
+[HOST_CONTROLLER]               // Controlador host
+[HOST_OPERATING_SYSTEM]         // Sistema operativo anfitrión
+[HOT_SWAP]                      // Intercambio en caliente
+[HYPERVISOR]                    // Hipervisor
+[HYPERVISOR_CALL]               // Llamada al hipervisor
+
+## ══ ONTOLOGÍA ALFABÉTICA - I ═══════════════════════════════════════════
+
+### [I:]
+[IDENTIFIER]                    // Identificador único
+[IMAGE_LOADER]                  // Cargador de imágenes
+[IMPORT_TABLE]                  // Tabla de importación
+[INHERITANCE]                   // Herencia
+[INITIALIZATION_ROUTINE]        // Rutina de inicialización
+[INPUT_DEVICE]                  // Dispositivo de entrada
+[INSTANCE_METHOD]               // Método de instancia
+[INSTRUCTION_POINTER]           // Puntero de instrucción
+[INTEGRATION_TEST]              // Prueba de integración
+[INTERFACE_DEFINITION]          // Definición de interfaz
+[INTERPROCESS_COMMUNICATION]    // Comunicación interproceso
+[INTERRUPT_HANDLER]             // Gestor de interrupciones
+[INTERRUPT_REQUEST]             // Solicitud de interrupción
+[INVARIANT_CHECK]               // Verificación de invariante
+[IO_MULTIPLEXING]               // Multiplexado de I/O
+[ITERATOR_PATTERN]              // Patrón iterador
+
+## ══ ONTOLOGÍA ALFABÉTICA - J ═══════════════════════════════════════════
+
+### [J:]
+[JIT_COMPILER]                  // Compilador Just-In-Time
+[JOB_CONTROL]                   // Control de trabajos
+[JOURNALING_FILESYSTEM]         // Sistema de archivos con journaling
+[JUST_IN_TIME_LOADING]          // Carga Just-In-Time
+
+## ══ ONTOLOGÍA ALFABÉTICA - K ═══════════════════════════════════════════
+
+### [K:]
+[KERNEL_MODULE]                 // Módulo del kernel
+[KERNEL_SPACE]                  // Espacio del kernel
+[KEY_VALUE_STORE]               // Almacenamiento clave-valor
+[KEYBOARD_DRIVER]               // Driver de teclado
+[KEYRING]                       // Anillo de claves
+
+## ══ ONTOLOGÍA ALFABÉTICA - L ═══════════════════════════════════════════
+
+### [L:]
+[LAZY_EVALUATION]               // Evaluación perezosa
+[LAZY_LOADING]                  // Carga perezosa
+[LEAK_DETECTION]                // Detección de fugas
+[LIBRARY_LOADER]                // Cargador de bibliotecas
+[LIFETIME_MANAGEMENT]           // Gestión de vida útil
+[LINKED_LIST]                   // Lista enlazada
+[LINKER]                        // Enlazador
+[LINUX_MODULE]                  // Módulo Linux
+[LIVE_MIGRATION]                // Migración en vivo
+[LOAD_BALANCER]                 // Balanceador de carga
+[LOADER_PATTERN]                // Patrón cargador
+[LOCK_MANAGER]                  // Gestor de bloqueos
+[LOGGING_SYSTEM]                // Sistema de registro
+[LOOP_DEVICE]                   // Dispositivo loop
+
+## ══ ONTOLOGÍA ALFABÉTICA - M ═══════════════════════════════════════════
+
+### [M:]
+[MAILBOX_SYSTEM]                // Sistema de buzones
+[MANAGER_PATTERN]               // Patrón manager
+[MAPPING_TABLE]                 // Tabla de mapeo
+[MARSHALLING]                   // Serialización de datos
+[MEMORY_ALLOCATION]             // Asignación de memoria
+[MEMORY_BOUNDARY]               // Límite de memoria
+[MEMORY_CONTROLLER]             // Controlador de memoria
+[MEMORY_MAPPED_FILE]            // Archivo mapeado en memoria
+[MEMORY_PROTECTION]             // Protección de memoria
+[MEMORY_SEGMENT]                // Segmento de memoria
+[MEMORY_UNIT]                   // Unidad de memoria
+[METACLASS]                     // Metaclase
+[METADATA]                      // Metadatos
+[METAPROGRAMMING]               // Metaprogramación
+[MICROKERNEL]                   // Microkernel
+[MICROSERVICES]                 // Microservicios
+[MIDDLEWARE]                    // Middleware
+[MIRROR_PATTERN]                // Patrón espejo
+[MOCK_OBJECT]                   // Objeto mock
+[MODULE_DEPENDENCY]             // Dependencia de módulos
+[MODULE_INTERFACE]              // Interfaz de módulo
+[MONITOR_PATTERN]               // Patrón monitor
+[MUTEX]                         // Mutex
+[MUTUAL_EXCLUSION]              // Exclusión mutua
+
+## ══ ONTOLOGÍA ALFABÉTICA - N ═══════════════════════════════════════════
+
+### [N:]
+[NAME_RESOLUTION]               // Resolución de nombres
+[NAMESPACE]                    // Espacio de nombres
+[NATIVE_INTERFACE]             // Interfaz nativa
+[NESTED_CLASS]                 // Clase anidada
+[NETWORK_ADAPTER]               // Adaptador de red
+[NETWORK_DRIVER]               // Driver de red
+[NETWORK_PROTOCOL]              // Protocolo de red
+[NEUTRAL_ARCHITECTURE]          // Arquitectura neutral
+[NON_BLOCKING_IO]               // I/O no bloqueante
+[NON_VOLATILE_STORAGE]          // Almacenamiento no volátil
+[NULL_POINTER]                  // Puntero nulo
+[NUMERICAL_TYPE]                // Tipo numérico
+
+## ══ ONTOLOGÍA ALFABÉTICA - O ═══════════════════════════════════════════
+
+### [O:]
+[OBJECT_POOL]                   // Pool de objetos
+[OBSERVER_PATTERN]              // Patrón observador
+[ON_DEMAND_LOADING]             // Carga bajo demanda
+[OPEN_CLOSED_PRINCIPLE]         // Principio abierto-cerrado
+[OPERATING_SYSTEM]              // Sistema operativo
+[OPTIMIZATION_PASS]             // Pase de optimización
+[OPTIONAL_TYPE]                 // Tipo opcional
+[ORCHESTRATION]                 // Orquestación
+[OVERLOAD_RESOLUTION]           // Resolución de sobrecarga
+[OVERLAY_FILESYSTEM]            // Sistema de archivos overlay
+[OWNER_PATTERN]                 // Patrón owner
+
+## ══ ONTOLOGÍA ALFABÉTICA - P ═══════════════════════════════════════════
+
+### [P:]
+[PAGE_FAULT]                    // Fallo de página
+[PAGE_REPLACEMENT]              // Reemplazo de páginas
+[PARALLEL_PROCESSING]          // Procesamiento paralelo
+[PARAMETER_PASSING]             // Paso de parámetros
+[PARENT_PROCESS]                // Proceso padre
+[PARSER]                        // Analizador sintáctico
+[PATTERN_MATCHING]              // Matching de patrones
+[PEER_TO_PEER]                  // P2P
+[PERSISTENCE_LAYER]             // Capa de persistencia
+[PIPE]                          // Pipe
+[PIPELINE_PATTERN]              // Patrón pipeline
+[PLUGIN_ARCHITECTURE]           // Arquitectura de plugins
+[POOL_PATTERN]                  // Patrón pool
+[PORTABILITY_LAYER]             // Capa de portabilidad
+[PRIVILEGE_LEVEL]               // Nivel de privilegio
+[PROCEDURE_CALL]                // Llamada a procedimiento
+[PROCESS_CONTROL_BLOCK]         // Bloque de control de proceso
+[PROCESS_CREATION]              // Creación de procesos
+[PROCESS_SCHEDULER]             // Planificador de procesos
+[PROCESS_SYNCHRONIZATION]      // Sincronización de procesos
+[PRODUCTION_SYSTEM]              // Sistema de producción
+[PROFILER]                      // Analizador de rendimiento
+[PROGRAM_COUNTER]               // Contador de programa
+[PROTOCOL_STACK]                // Stack de protocolos
+[PROTOTYPE_PATTERN]             // Patrón prototipo
+[PROXY_PATTERN]                 // Patrón proxy
+[PUBLISHER_SUBSCRIBER]          // Publicador-suscriptor
+
+## ══ ONTOLOGÍA ALFABÉTICA - Q ═══════════════════════════════════════════
+
+### [Q:]
+[QUALIFIED_NAME]                // Nombre calificado
+[QUEUE]                         // Cola
+[QUICK_SORT]                    // Ordenación rápida
+[QUOTA_MANAGEMENT]              // Gestión de cuotas
+
+## ══ ONTOLOGÍA ALFABÉTICA - R ═══════════════════════════════════════════
+
+### [R:]
+[RACE_CONDITION]                // Condición de carrera
+[READ_WRITE_LOCK]               // Bloqueo lectura-escritura
+[REAL_TIME_SYSTEM]              // Sistema en tiempo real
+[RECURSIVE_FUNCTION]            // Función recursiva
+[REFERENCE_COUNTING]            // Conteo de referencias
+[REFLECTION]                    // Reflexión
+[REFRESH_RATE]                  // Tasa de refresco
+[REGISTRY_PATTERN]              // Patrón registro
+[REMOTE_PROCEDURE_CALL]         // Llamada a procedimiento remoto
+[RESOURCE_ALLOCATION]          // Asignación de recursos
+[RESOURCE_MANAGER]              // Gestor de recursos
+[RESOURCE_POOL]                 // Pool de recursos
+[RESPONSIBILITY_CHAIN]          // Cadena de responsabilidad
+[REVERSE_PROXY]                 // Proxy inverso
+[ROUND_ROBIN]                   // Round robin
+[ROUTING_TABLE]                 // Tabla de enrutamiento
+[RUNTIME_ENVIRONMENT]           // Entorno de ejecución
+[RUNTIME_LIBRARY]               // Biblioteca runtime
+
+## ══ ONTOLOGÍA ALFABÉTICA - S ═══════════════════════════════════════════
+
+### [S:]
+[SANDBOX]                       // Sandbox de seguridad
+[SCALABILITY]                   // Escalabilidad
+[SCANNER]                       // Escáner léxico
+[SCHEDULER]                     // Planificador
+[SCOPED_LOCK]                   // Bloqueo con ámbito
+[SECURITY_CONTEXT]              // Contexto de seguridad
+[SEGMENTATION_FAULT]             // Fallo de segmentación
+[SEMANTIC_ANALYSIS]              // Análisis semántico
+[SEMAPHORE]                     // Semáforo
+[SERIAL_PORT]                   // Puerto serie
+[SERVER_ARCHITECTURE]           // Arquitectura de servidor
+[SERVICE_DISCOVERY]             // Descubrimiento de servicios
+[SERVICE_ORIENTED_ARCHITECTURE] // Arquitectura orientada a servicios
+[SESSION_MANAGEMENT]            // Gestión de sesiones
+[SHARED_LIBRARY]                // Biblioteca compartida
+[SHARED_MEMORY]                 // Memoria compartida
+[SHELL]                         // Shell del sistema
+[SHORT_CIRCUIT_EVALUATION]      // Evaluación de cortocircuito
+[SIGNAL_HANDLER]                // Gestor de señales
+[SINGLETON_PATTERN]             // Patrón singleton
+[SLICING]                       // Slicing de datos
+[SOCKET]                        // Socket
+[SOFTWARE_INTERRUPT]            // Interrupción de software
+[SPARSE_ARRAY]                  // Array disperso
+[SPECIFICATION_PATTERN]         // Patrón especificación
+[STACK_FRAME]                   // Marco de pila
+[STACK_POINTER]                 // Puntero de pila
+[STATIC_ANALYSIS]               // Análisis estático
+[STATIC_LINKING]                // Enlace estático
+[STATE_MACHINE]                 // Máquina de estados
+[STATE_PATTERN]                 // Patrón estado
+[STRATEGY_PATTERN]              // Patrón estrategia
+[STREAM_PROCESSING]             // Procesamiento de streams
+[STRING_TYPE]                   // Tipo string
+[STRUCT_TYPE]                   // Tipo estructura
+[SUBCLASS]                      // Subclase
+[SUBSYSTEM]                     // Subsistema
+[SYMBOL_TABLE]                  // Tabla de símbolos
+[SYNCHRONIZATION_PRIMITIVE]     // Primitiva de sincronización
+[SYNTAX_TREE]                   // Árbol sintáctico
+[SYSTEM_CALL]                   // Llamada al sistema
+[SYSTEM_CLOCK]                  // Reloj del sistema
+[SYSTEM_SERVICE]                // Servicio del sistema
+
+## ══ ONTOLOGÍA ALFABÉTICA - T ═══════════════════════════════════════════
+
+### [T:]
+[TASK_SCHEDULER]                // Planificador de tareas
+[TEMPLATE_ENGINE]               // Motor de plantillas
+[TEMPLATE_METHOD]               // Método plantilla
+[TEMPORARY_FILE]                // Archivo temporal
+[TEST_DRIVEN_DEVELOPMENT]       // Desarrollo guiado por pruebas
+[THREAD_LOCAL_STORAGE]          // Almacenamiento local de hilos
+[THREAD_POOL]                   // Pool de hilos
+[THREAD_SAFE]                   // Seguro para hilos
+[THUNK]                         // Thunk de evaluación
+[TIMER_INTERRUPT]               // Interrupción de temporizador
+[TOKEN_BUCKET]                  // Cubeta de tokens
+[TOOLCHAIN]                     // Cadena de herramientas
+[TRACEBACK]                     // Traza inversa
+[TRANSACTION]                   // Transacción
+[TRANSACTION_LOG]               // Log de transacciones
+[TRANSLATION_LOOKASIDE_BUFFER]   // Buffer de traducción
+[TRANSPARENT_PROXY]             // Proxy transparente
+[TRAP_HANDLER]                  // Gestor de trampas
+[TREE_STRUCTURE]                // Estructura de árbol
+[TRUSTED_COMPUTING_BASE]        // Base de computación confiable
+[TUPLE_TYPE]                    // Tipo tupla
+[TYPE_CHECKER]                  // Verificador de tipos
+[TYPE_COERCION]                 // Coerción de tipos
+[TYPE_ERASURE]                  // Borrado de tipos
+[TYPE_INFERENCE]                // Inferencia de tipos
+
+## ══ ONTOLOGÍA ALFABÉTICA - U ═══════════════════════════════════════════
+
+### [U:]
+[UNIFIED_MEMORY]                // Memoria unificada
+[UNIFIED_VIRTUAL_ADDRESS]       // Dirección virtual unificada
+[UNIT_TEST]                     // Prueba unitaria
+[UNIX_DOMAIN_SOCKET]            // Socket de dominio Unix
+[USER_INTERFACE]                // Interfaz de usuario
+[USER_MODE]                     // Modo usuario
+[USER_SPACE]                    // Espacio de usuario
+[UTILITY_FUNCTION]              // Función utilitaria
+
+## ══ ONTOLOGÍA ALFABÉTICA - V ═══════════════════════════════════════════
+
+### [V:]
+[VALIDATION]                    // Validación
+[VALUE_TYPE]                    // Tipo valor
+[VERSION_CONTROL]               // Control de versiones
+[VERSION_MANAGER]               // Gestor de versiones
+[VIRTUAL_FILESYSTEM]            // Sistema de archivos virtual
+[VIRTUAL_FUNCTION]              // Función virtual
+[VIRTUAL_MACHINE]               // Máquina virtual
+[VIRTUAL_MEMORY]                // Memoria virtual
+[VIRTUALIZATION]                // Virtualización
+[VISITOR_PATTERN]               // Patrón visitante
+[VOLATILE_STORAGE]              // Almacenamiento volátil
+
+## ══ ONTOLOGÍA ALFABÉTICA - W ═══════════════════════════════════════════
+
+### [W:]
+[WATCHDOG]                      // Watchdog del sistema
+[WEAK_REFERENCE]                // Referencia débil
+[WEB_SOCKET]                    // WebSocket
+[WINDOW_MANAGER]                // Gestor de ventanas
+[WORK_QUEUE]                    // Cola de trabajo
+[WORKER_THREAD]                 // Hilo trabajador
+[WRITE_AHEAD_LOGGING]           // Escritura anticipada de log
+
+## ══ ONTOLOGÍA ALFABÉTICA - X ═══════════════════════════════════════════
+
+### [X:]
+[X86_ARCHITECTURE]              // Arquitectura x86
+[X86_64_ARCHITECTURE]           // Arquitectura x86-64
+[X11_PROTOCOL]                 // Protocolo X11
+[XEN_HYPERVISOR]                // Hipervisor Xen
+[XML_PARSER]                    // Parser XML
+
+## ══ ONTOLOGÍA ALFABÉTICA - Y ═══════════════════════════════════════════
+
+### [Y:]
+[YIELD_POINT]                   // Punto de yield
+[YAML_PARSER]                   // Parser YAML
+
+## ══ ONTOLOGÍA ALFABÉTICA - Z ═══════════════════════════════════════════
+
+### [Z:]
+[ZERO_COPY]                     // Copia cero
+[ZERO_PAGE]                     // Página cero
+[ZOMBIE_PROCESS]                // Proceso zombie
+[ZONE_MEMORY]                   // Memoria por zonas
+[ZIP_FILE]                      // Archivo ZIP
+[ZLIB_COMPRESSION]              // Compresión Zlib
+
+## ══ META-COMANDOS ONTOLÓGICOS ═══════════════════════════════════════════
+
+### [ONTO:] - META_ONTOLOGÍA
+[ONTO:CLASS_HIERARCHY]          // Jerarquía de clases
+[ONTO:TYPE_SYSTEM]               // Sistema de tipos
+[ONTO:INTERFACE_DEFINITION]      // Definición de interfaces
+[ONTO:RELATIONSHIP_MAPPING]      // Mapeo de relaciones
+[ONTO:SEMANTIC_WEB]              // Web semántica
+
+### [TAXON:] - TAXONOMÍA
+[TAXON:CATEGORICAL]              // Categorización
+[TAXON:HIERARCHICAL]            // Jerarquización
+[TAXON:FUNCTIONAL]               // Funcionalidad
+[TAXON:STRUCTURAL]              // Estructura
+[TAXON:BEHAVIORAL]              // Comportamiento
+
+### [MERGE:] - FUSIÓN_ONTOLÓGICA
+[MERGE:CONCEPTUAL]               // Fusión conceptual
+[MERGE:TECHNICAL]                // Fusión técnica
+[MERGE:OPERATIONAL]              // Fusión operacional
+[MERGE:SEMANTIC]                 // Fusión semántica
+[MERGE:SYNTACTIC]                // Fusión sintáctica
+
+---
+*Ontología alfabética de diseño modular para sistemas operativos IME*
+*Versión 1.0 - 2026-03-24*

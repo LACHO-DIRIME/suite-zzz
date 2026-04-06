@@ -1,0 +1,127 @@
+# KEYWORDS DE ENTORNOS DE DESARROLLO MODULAR DE SISTEMAS
+# DSL para programación de macros sobre micro componentes
+# Fecha: 2026-03-24
+
+## ══ ENTORNOS DE DESARROLLO MODULAR ══════════════════════════════════
+
+### [ENV:] - ENTORNO_BASE
+[ENV:KERNEL_MODULE]      // Módulo kernel para desarrollo de bajo nivel
+[ENV:USER_SPACE]         // Espacio usuario para aplicaciones
+[ENV:HARDWARE_ABSTRACTION] // Capa de abstracción de hardware
+[ENV:SYSTEM_CALLS]       // Interface de llamadas al sistema
+[ENV:DRIVER_FRAMEWORK]   // Framework para desarrollo de drivers
+
+### [MOD:] - MODULO_COMPONENTE
+[MOD:CORE_ENGINE]        // Motor central del sistema
+[MOD:MEMORY_MANAGER]     // Gestor de memoria modular
+[MOD:PROCESS_SCHEDULER]  // Planificador de procesos
+[MOD:FILE_SYSTEM]        // Sistema de archivos modular
+[MOD:NETWORK_STACK]      // Stack de red modular
+
+### [INT:] - INTERFAZ_MODULAR
+[INT:API_GATEWAY]        // Gateway de API para módulos
+[INT:MESSAGE_BUS]        // Bus de mensajes inter-módulo
+[INT:EVENT_DISPATCHER]   // Despachador de eventos
+[INT:SERVICE_REGISTRY]    // Registro de servicios
+[INT:CONFIG_MANAGER]     // Gestor de configuración
+
+### [DEP:] - DEPENDENCIA_MODULAR
+[DEP:RUNTIME_LINKER]     // Enlazador en tiempo de ejecución
+[DEP:SHARED_LIBRARY]     // Biblioteca compartida
+[DEP:DYNAMIC_LOADER]     // Cargador dinámico
+[DEP:VERSION_MANAGER]    // Gestor de versiones
+[DEP:COMPATIBILITY_LAYER] // Capa de compatibilidad
+
+### [CFG:] - CONFIGURACION_MODULAR
+[CFG:BOOT_CONFIG]        // Configuración de arranque
+[CFG:SYSTEM_PROFILE]     // Perfil del sistema
+[CFG:MODULE_REGISTRY]    // Registro de módulos
+[CFG:PARAMETER_STORE]    // Almacén de parámetros
+[CFG:POLICY_ENGINE]      // Motor de políticas
+
+### [DBG:] - DEBUG_MODULAR
+[DBG:MODULE_TRACER]      // Traza de módulos
+[DBG:PROFILER]           // Analizador de rendimiento
+[DBG:MEMORY_ANALYZER]    // Analizador de memoria
+[DBG:CALL_TRACKER]       // Seguimiento de llamadas
+[DBG:ERROR_LOGGER]       // Registro de errores
+
+### [TEST:] - PRUEBAS_MODULARES
+[TEST:UNIT_SUITE]        // Suite de pruebas unitarias
+[TEST:INTEGRATION_TEST]  // Pruebas de integración
+[TEST:STRESS_TEST]       // Pruebas de estrés
+[TEST:REGRESSION_TEST]   // Pruebas de regresión
+[TEST:PERFORMANCE_TEST]  // Pruebas de rendimiento
+
+### [BUILD:] - CONSTRUCCION_MODULAR
+[BUILD:MODULE_COMPILER]  // Compilador de módulos
+[BUILD:LINKER_CHAIN]     // Cadena de enlazado
+[BUILD:PACKAGE_MANAGER]  // Gestor de paquetes
+[BUILD:DEPENDENCY_RESOLVER] // Resolvedor de dependencias
+[BUILD:DEPLOYMENT_ENGINE] // Motor de despliegue
+
+### [RUN:] - EJECUCION_MODULAR
+[RUN:MODULE_LOADER]      // Cargador de módulos
+[RUN:LIFECYCLE_MANAGER]  // Gestor de ciclo de vida
+[RUN:RESOURCE_ALLOCATOR] // Asignador de recursos
+[RUN:MONITORING_SERVICE] // Servicio de monitoreo
+[RUN:HEALTH_CHECKER]     // Verificador de salud
+
+### [SEC:] - SEGURIDAD_MODULAR
+[SEC:ACCESS_CONTROL]     // Control de acceso
+[SEC:ENCRYPTION_MODULE]  // Módulo de encriptación
+[SEC:AUTHENTICATION]     // Autenticación
+[SEC:AUDIT_LOGGER]       // Registro de auditoría
+[SEC:SECURITY_POLICY]    // Política de seguridad
+
+## ══ PATRONES DE DISEÑO MODULAR ══════════════════════════════════
+
+### [PAT:] - PATRON_MODULAR
+[PAT:OBSERVER]           // Patrón observador
+[PAT:SINGLETON]          // Patrón singleton
+[PAT:FACTORY]            // Patrón fábrica
+[PAT:STRATEGY]           // Patrón estrategia
+[PAT:DECORATOR]          // Patrón decorador
+
+### [ARCH:] - ARQUITECTURA_MODULAR
+[ARCH:MICROKERNEL]       // Arquitectura microkernel
+[ARCH:LAYERED]           // Arquitectura por capas
+[ARCH:PLUGIN]            // Arquitectura de plugins
+[ARCH:SERVICE_ORIENTED]  // Arquitectura orientada a servicios
+[ARCH:EVENT_DRIVEN]      // Arquitectura impulsada por eventos
+
+## ══ HERRAMIENTAS DE DESARROLLO ══════════════════════════════════
+
+### [TOOL:] - HERRAMIENTA_MODULAR
+[TOOL:IDE_PLUGIN]        // Plugin para IDE
+[TOOL:CODE_GENERATOR]    // Generador de código
+[TOOL:REFACTORING_ENGINE] // Motor de refactorización
+[TOOL:STATIC_ANALYZER]   // Analizador estático
+[TOOL:DEBUGGER]          // Depurador
+
+### [DOC:] - DOCUMENTACION_MODULAR
+[DOC:API_SPEC]           // Especificación de API
+[DOC:MODULE_GUIDE]       // Guía de módulos
+[DOC:TUTORIAL]           // Tutorial
+[DOC:REFERENCE]         // Referencia
+[DOC:EXAMPLES]           // Ejemplos
+
+## ══ META-COMANDOS DSL ═══════════════════════════════════════════
+
+### [META:] - META_OPERACION
+[META:COMPILE]           // Compilar módulo
+[META:LINK]              // Enlazar módulos
+[META:DEPLOY]            // Desplegar módulo
+[META:TEST]              // Ejecutar pruebas
+[META:DEBUG]             // Iniciar depuración
+
+### [FLOW:] - FLUJO_DESARROLLO
+[FLOW:INIT]              // Inicializar entorno
+[FLOW:BUILD]             // Construir proyecto
+[FLOW:VALIDATE]          // Validar módulos
+[FLOW:INTEGRATE]         // Integrar componentes
+[FLOW:RELEASE]           // Liberar versión
+
+---
+*Keywords DSL para desarrollo modular de sistemas*
+*Versión 1.0 - 2026-03-24*

@@ -1,0 +1,33 @@
+/* LACHO sample — lacho.lang
+   Canonical sentences for validation testing
+   Lang Design IDE v0.1.0 */
+
+/* --- SENTENCE FORM 1: TRUST library --- */
+TRUST FOUNDATION =><= verifica [scope] --[As de Guía] [term]
+TRUST FOUNDATION =><= establece [management] --[Ballestrinque] [term]
+TRUST [scope] =><= declara [foundation] --[⊗] [term]
+
+/* --- SENTENCE FORM 2: STACKING library --- */
+STACKING UF[H63] =><= cristaliza [crystal] --[⊗] [term]
+STACKING UF[H48] =><= ancla [pillar] --[As de Guía] [term]
+
+/* --- SENTENCE FORM 3: CRYPTO library --- */
+CRYPTO (spark seat) =><= certifica [document] --[Ballestrinque] [term]
+CRYPTO (key seat) =><= firma [contract] --[Corredizo] [term]
+
+/* --- SENTENCE FORM 4: GATE library --- */
+GATE UF[H06] =><= bloquea [access] --[⊗] [term]
+!! Abort !! -- -- H06
+
+/* --- SENTENCE FORM 5: SAMU library --- */
+SAMU @ =><= dirime [coherence] --[As de Guía] [term]
+
+/* --- CONV notation examples --- */
+CONV_DEF ::= (A ∩ B) ⟷ # | ≡
+TRUST_1_FOUNDATION => scalar >= 0.92
+CRYPTO_1_SEAT      => scalar >= 0.88
+STACKING_1_UF      => scalar >= 0.85
+
+/* --- CJK extensions --- */
+信任 FOUNDATION =><= verifica [scope] --[As de Guía] [term]
+验证 (key seat) =><= certifica [contract] --[Ballestrinque] [term]

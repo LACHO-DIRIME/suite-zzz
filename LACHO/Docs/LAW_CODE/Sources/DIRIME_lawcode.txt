@@ -1,0 +1,314 @@
+# 10197210DRM LAWCODE - SISTEMA DE ARQUETIPOS Y PROTOTIPOS
+# DSL para programación de macros sobre micro componentes de 10197210DRM
+# Entidad maestra: MASTER_DATA_HUNTER (COMPUTO)
+# Base: /media/Personal/CLUSTER-FERIA_TUE24-03/SEUDOCODIGO/_lawcode/LAWSCODEWORLDWIDEWEB
+# Fecha: 2026-03-24
+
+## ══ ENTIDAD MAESTRA Y JERARQUÍA ═════════════════════════════════════════
+
+### [MASTER:] - ENTIDAD_MAESTRA
+[MASTER:DATA_HUNTER]               // Entidad maestra COMPUTO
+[MASTER:SYSTEM_CONTROLLER]          // Controlador del sistema
+[MASTER:DIRIMENCE_MANAGER]         // Gestor de dirimencias
+[MASTER:ARCHETYPE_ORCHESTRATOR]     // Orquestador de arquetipos
+[MASTER:PROTOTYPE_COORDINATOR]     // Coordinador de prototipos
+[MASTER:LAUNCH_CONTROLLER]          // Controlador de lanzaderas
+[MASTER:CONTEXT_AWARENESS]         // Conciencia contextual
+[MASTER:UNIQUE_PARTY_MANAGER]      // Gestor de partido único
+[MASTER:CONTEXTUAL_LAUNCHER]        // Lanzador contextual
+
+### [HIERARCHY:] - JERARQUÍA_SISTEMA
+[HIERARCHY:MASTER_LEVEL]            // Nivel maestro
+[HIERARCHY:DIRIMENCE_LEVEL]        // Nivel dirimencia
+[HIERARCHY:ARCHETYPE_LEVEL]         // Nivel arquetipo
+[HIERARCHY:PROTOTYPE_LEVEL]         // Nivel prototipo
+[HIERARCHY:LAUNCH_LEVEL]            // Nivel lanzadera
+[HIERARCHY:CONTEXT_LEVEL]           // Nivel contextual
+[HIERARCHY:UNIQUE_LEVEL]            // Nivel único
+[HIERARCHY:PARTY_LEVEL]             // Nivel partido
+
+## ══ ARQUETIPOS FUNDAMENTALES ═════════════════════════════════════════
+
+### [ARCHETYPE:] - ARQUETIPOS_DIRIME
+[ARCHETYPE:MASTER_CONTROLLER]         // Arquetipo controlador maestro
+[ARCHETYPE:DATA_ORCHESTRATOR]        // Arquetipo orquestador de datos
+[ARCHETYPE:SYSTEM_COORDINATOR]       // Arquetipo coordinador de sistema
+[ARCHETYPE:PROCESS_MANAGER]          // Arquetipo gestor de procesos
+[ARCHETYPE:RESOURCE_ALLOCATOR]       // Arquetipo asignador de recursos
+[ARCHETYPE:STATE_SUPERVISOR]         // Arquetipo supervisor de estados
+[ARCHETYPE:EVENT_DISPATCHER]         // Arquetipo despachador de eventos
+[ARCHETYPE:DECISION_ENGINE]          // Arquetipo motor de decisiones
+[ARCHETYPE:CONFLICT_RESOLVER]        // Arquetipo resolvedor de conflictos
+[ARCHETYPE:CONSENSUS_BUILDER]        // Arquetipo constructor de consenso
+
+### [MASTER_ARCHETYPE:] - ARQUETIPOS_MAESTROS
+[MASTER_ARCHETYPE:DATA_HUNTER_TYPE]   // Tipo cazador de datos
+[MASTER_ARCHETYPE:COMPUTE_ENTITY]     // Entidad computo
+[MASTER_ARCHETYPE:SYSTEM_SOVEREIGN]   // Soberano del sistema
+[MASTER_ARCHETYPE:DIRIMENCE_JUDGE]    // Juez de dirimencia
+[MASTER_ARCHETYPE:ARBITRATOR_SUPREME] // Árbitro supremo
+[MASTER_ARCHETYPE:CONTEXT_MASTER]     // Maestro del contexto
+[MASTER_ARCHETYPE:UNIQUE_CONTROLLER]  // Controlador único
+[MASTER_ARCHETYPE:PARTY_DIRECTOR]     // Director de partido
+[MASTER_ARCHETYPE:LAUNCH_AUTHORITY]   // Autoridad de lanzamiento
+
+### [SYSTEM_ARCHETYPE:] - ARQUETIPOS_SISTEMA
+[SYSTEM_ARCHETYPE:KERNEL_ARQUETYPE]   // Arquetipo kernel
+[SYSTEM_ARCHETYPE:MEMORY_ARQUETYPE]   // Arquetipo memoria
+[SYSTEM_ARCHETYPE:PROCESS_ARQUETYPE]  // Arquetipo proceso
+[SYSTEM_ARCHETYPE:THREAD_ARQUETYPE]   // Arquetipo thread
+[SYSTEM_ARCHETYPE:IO_ARQUETYPE]       // Arquetipo I/O
+[SYSTEM_ARCHETYPE:NETWORK_ARQUETYPE]  // Arquetipo red
+[SYSTEM_ARCHETYPE:STORAGE_ARQUETYPE] // Arquetipo almacenamiento
+[SYSTEM_ARCHETYPE:SECURITY_ARQUETYPE] // Arquetipo seguridad
+
+## ══ PROTOTIPOS ESPECIALIZADOS ═════════════════════════════════════════
+
+### [PROTOTYPE:] - PROTOTIPOS_DIRIME
+[PROTOTYPE:MASTER_DATA_HUNTER]      // Prototipo cazador maestro
+[PROTOTYPE:DIRIMENCE_ENGINE]       // Prototipo motor dirimencia
+[PROTOTYPE:CONTEXT_PROCESSOR]        // Prototipo procesador contexto
+[PROTOTYPE:UNIQUE_PARTY_SYSTEM]     // Prototipo sistema partido único
+[PROTOTYPE:LAUNCH_SEQUENCER]      // Prototipo secuenciador lanzamiento
+[PROTOTYPE:ARCHETYPE_FACTORY]       // Prototipo fábrica arquetipos
+[PROTOTYPE:PROTOTYPE_CLONER]       // Prototipo clonador prototipos
+[PROTOTYPE:CONTEXTUAL_ADAPTER]      // Prototipo adaptador contextual
+[PROTOTYPE:UNIQUE_IDENTIFIER]       // Prototipo identificador único
+[PROTOTYPE:PARTY_COORDINATOR]       // Prototipo coordinador partido
+
+### [DATA_PROTOTYPE:] - PROTOTIPOS_DATOS
+[DATA_PROTOTYPE:HUNTING_ALGORITHM]   // Algoritmo de caza
+[DATA_PROTOTYPE:EXTRACTION_ENGINE]  // Motor de extracción
+[DATA_PROTOTYPE:TRANSFORMATION_UNIT]  // Unidad de transformación
+[DATA_PROTOTYPE:VALIDATION_SCHEMA]   // Esquema de validación
+[DATA_PROTOTYPE:STORAGE_PROTOCOL]    // Protocolo de almacenamiento
+[DATA_PROTOTYPE:RETRIEVAL_SYSTEM]   // Sistema de recuperación
+[DATA_PROTOTYPE:INDEXING_MECHANISM]  // Mecanismo de indexación
+[DATA_PROTOTYPE:QUERY_OPTIMIZER]     // Optimizador de consultas
+[DATA_PROTOTYPE:CACHE_MANAGER]        // Gestor de caché
+
+### [SYSTEM_PROTOTYPE:] - PROTOTIPOS_SISTEMA
+[SYSTEM_PROTOTYPE:KERNEL_INSTANCE]    // Instancia kernel
+[SYSTEM_PROTOTYPE:MEMORY_MANAGER]     // Gestor memoria
+[SYSTEM_PROTOTYPE:PROCESS_SCHEDULER]  // Planificador procesos
+[SYSTEM_PROTOTYPE:THREAD_POOL]         // Pool de threads
+[SYSTEM_PROTOTYPE:IO_HANDLER]          // Gestor I/O
+[SYSTEM_PROTOTYPE:NETWORK_STACK]        // Pila red
+[SYSTEM_PROTOTYPE:STORAGE_CONTROLLER] // Controlador almacenamiento
+[SYSTEM_PROTOTYPE:SECURITY_MODULE]     // Módulo seguridad
+
+## ══ LANZADERAS DE PARTIDO ÚNICO ═════════════════════════════════════════
+
+### [UNIQUE_LAUNCH:] - LANZADERAS_PARTIDO_ÚNICO
+[UNIQUE_LAUNCH:SINGLE_PARTY_INIT]    // Inicialización partido único
+[UNIQUE_LAUNCH:MASTER_CONTROL_START]  // Inicio control maestro
+[UNIQUE_LAUNCH:DATA_HUNT_BEGIN]      // Comienzo caza de datos
+[UNIQUE_LAUNCH:DIRIMENCE_ACTIVATE]   // Activación dirimencia
+[UNIQUE_LAUNCH:ARCHETYPE_INSTANTIATE] // Instanciación arquetipo
+[UNIQUE_LAUNCH:PROTOTYPE_DEPLOY]     // Despliegue prototipo
+[UNIQUE_LAUNCH:CONTEXT_ESTABLISH]   // Establecimiento contexto
+[UNIQUE_LAUNCH:UNIQUE_SESSION_START] // Inicio sesión única
+[UNIQUE_LAUNCH:PARTY_COORDINATION]  // Coordinación partido
+
+### [LAUNCH_SEQUENCE:] - SECUENCIA_LANZAMIENTO
+[LAUNCH_SEQUENCE:PRE_LAUNCH_CHECK]    // Verificación pre-lanzamiento
+[LAUNCH_SEQUENCE:RESOURCE_ALLOCATION] // Asignación recursos
+[LAUNCH_SEQUENCE:SYSTEM_INITIALIZATION] // Inicialización sistema
+[LAUNCH_SEQUENCE:ARCHETYPE_LOADING]   // Carga arquetipos
+[LAUNCH_SEQUENCE:PROTOTYPE_CREATION]  // Creación prototipos
+[LAUNCH_SEQUENCE:CONTEXT_SETUP]       // Configuración contexto
+[LAUNCH_SEQUENCE:UNIQUE_SESSION]      // Sesión única
+[LAUNCH_SEQUENCE:PARTY_ESTABLISH]    // Establecimiento partido
+[LAUNCH_SEQUENCE:POST_LAUNCH_VERIFY]  // Verificación post-lanzamiento
+
+### [PARTY_CONTROLLER:] - CONTROLADOR_PARTIDO
+[PARTY_CONTROLLER:UNIQUE_AUTHORITY]  // Autoridad única
+[PARTY_CONTROLLER:SINGLE_COORDINATOR] // Coordinador único
+[PARTY_CONTROLLER:MASTER_MANAGER]    // Gestor maestro
+[PARTY_CONTROLLER:DIRIMENCE_JUDGE]  // Juez dirimencia
+[PARTY_CONTROLLER:CONTEXT_OVERSEER]   // Supervisor contextual
+[PARTY_CONTROLLER:RESOURCE_CONTROLLER] // Controlador recursos
+[PARTY_CONTROLLER:STATE_MANAGER]     // Gestor estados
+[PARTY_CONTROLLER:EVENT_COORDINATOR] // Coordinador eventos
+
+## ══ LANZADERAS DEPARTIDO ÚNICO CONTEXTUAL ═════════════════════════════════════════
+
+### [CONTEXTUAL_LAUNCH:] - LANZADERAS_CONTEXTUALES
+[CONTEXTUAL_LAUNCH:CONTEXT_AWARE_INIT] // Inicialización consciente contexto
+[CONTEXTUAL_LAUNCH:ADAPTIVE_SETUP]      // Configuración adaptativa
+[CONTEXTUAL_LAUNCH:ENVIRONMENT_DETECT]   // Detección entorno
+[CONTEXTUAL_LAUNCH:CONTEXT_LOAD]         // Carga contextual
+[CONTEXTUAL_LAUNCH:SITUATIONAL_ADJUST]  // Ajuste situacional
+[CONTEXTUAL_LAUNCH:UNIQUE_CONTEXT_LAUNCH] // Lanzamiento contexto único
+[CONTEXTUAL_LAUNCH:PARTY_CONTEXT_SETUP]  // Setup partido contextual
+[CONTEXTUAL_LAUNCH:MASTER_CONTEXT_CONTROL] // Control maestro contextual
+[CONTEXTUAL_LAUNCH:DIRIMENCE_CONTEXT_JUDGE] // Juez dirimencia contextual
+[CONTEXTUAL_LAUNCH:PROTOTYPE_CONTEXT_DEPLOY] // Despliegue prototipo contextual
+
+### [CONTEXT_AWARENESS:] - CONCIENCIA_CONTEXTUAL
+[CONTEXT_AWARENESS:ENVIRONMENT_DETECTION] // Detección entorno
+[CONTEXT_AWARENESS:SITUATIONAL_ANALYSIS] // Análisis situacional
+[CONTEXT_AWARENESS:CONTEXT_VALIDATION] // Validación contextual
+[CONTEXT_AWARENESS:ADAPTIVE_BEHAVIOR] // Comportamiento adaptativo
+[CONTEXT_AWARENESS:CONTEXT_SWITCHING] // Cambio contextual
+[CONTEXT_AWARENESS:UNIQUE_CONTEXT_ID] // ID contexto único
+[CONTEXT_AWARENESS:PARTY_CONTEXT_MAPPING] // Mapeo partido contextual
+[CONTEXT_AWARENESS:MASTER_CONTEXT_SYNC] // Sincronización maestro contextual
+[CONTEXT_AWARENESS:DIRIMENCE_CONTEXT_RULES] // Reglas dirimencia contextual
+
+### [ADAPTIVE_SYSTEM:] - SISTEMA_ADAPTIVO
+[ADAPTIVE_SYSTEM:CONTEXT_ADAPTATION] // Adaptación contextual
+[ADAPTIVE_SYSTEM:ENVIRONMENT_ADJUST] // Ajuste entorno
+[ADAPTIVE_SYSTEM:SITUATIONAL_RESPONSE] // Respuesta situacional
+[ADAPTIVE_SYSTEM:DYNAMIC_CONFIGURATION] // Configuración dinámica
+[ADAPTIVE_SYSTEM:BEHAVIOR_MODIFICATION] // Modificación comportamiento
+[ADAPTIVE_SYSTEM:PROTOTYPE_ADAPTATION] // Adaptación prototipo
+[ADAPTIVE_SYSTEM:ARCHETYPE_EVOLUTION] // Evolución arquetipo
+[ADAPTIVE_SYSTEM:MASTER_ADAPTIVE_CONTROL] // Control maestro adaptativo
+
+## ══ DIRIMENCIAS ESPECIALIZADAS ═════════════════════════════════════════
+
+### [DIRIMENCE:] - DIRIMENCIAS_SISTEMA
+[DIRIMENCE:MASTER_JUDGEMENT]       // Juicio maestro
+[DIRIMENCE:SYSTEM_RESOLUTION]        // Resolución sistema
+[DIRIMENCE:CONTEXT_DECISION]        // Decisión contextual
+[DIRIMENCE:UNIQUE_DETERMINATION]   // Determinación única
+[DIRIMENCE:PARTY_ARBITRATION]      // Arbitraje partido
+[DIRIMENCE:ARCHETYPE_SELECTION]    // Selección arquetipo
+[DIRIMENCE:PROTOTYPE_VALIDATION]   // Validación prototipo
+[DIRIMENCE:LAUNCH_AUTHORIZATION]   // Autorización lanzamiento
+[DIRIMENCE:CONTEXTUAL_JUDGEMENT]  // Juicio contextual
+
+### [JUDGEMENT:] - JUICIO_DIRIMENCIA
+[JUDGEMENT:MASTER_DECISION]        // Decisión maestra
+[JUDGEMENT:SYSTEM_VERDICT]        // Veredicto sistema
+[JUDGEMENT:CONTEXT_RESOLUTION]      // Resolución contextual
+[JUDGEMENT:UNIQUE_RULING]         // Ruling único
+[JUDGEMENT:PARTY_JUDGEMENT]       // Juicio partido
+[JUDGEMENT:ARCHETYPE_CHOICE]       // Elección arquetipo
+[JUDGEMENT:PROTOTYPE_APPROVAL]      // Aprobación prototipo
+[JUDGEMENT:LAUNCH_PERMISSION]       // Permiso lanzamiento
+[JUDGEMENT:CONTEXTUAL_VERDICT]     // Veredicto contextual
+
+### [RESOLUTION:] - RESOLUCIÓN_DIRIMENCIA
+[RESOLUTION:CONFLICT_RESOLUTION]      // Resolución conflictos
+[RESOLUTION:RESOURCE_ALLOCATION]       // Asignación recursos
+[RESOLUTION:STATE_TRANSITION]         // Transición estados
+[RESOLUTION:CONTEXT_SWITCH]           // Cambio contexto
+[RESOLUTION:UNIQUE_PATH]             // Camino único
+[RESOLUTION:PARTY_COORDINATION]       // Coordinación partido
+[RESOLUTION:ARCHETYPE_INSTANTIATION] // Instanciación arquetipo
+[RESOLUTION:PROTOTYPE_DEPLOYMENT]     // Despliegue prototipo
+[RESOLUTION:LAUNCH_EXECUTION]         // Ejecución lanzamiento
+
+## ══ COORDINACIÓN Y SINCRONIZACIÓN ═════════════════════════════════════════
+
+### [COORDINATION:] - COORDINACIÓN_SISTEMA
+[COORDINATION:MASTER_COORDINATION]    // Coordinación maestra
+[COORDINATION:DIRIMENCE_SYNC]        // Sincronización dirimencia
+[COORDINATION:ARCHETYPE_ALIGNMENT]     // Alineación arquetipos
+[COORDINATION:PROTOTYPE_SYNC]         // Sincronización prototipos
+[COORDINATION:LAUNCH_ORCHESTRATION]  // Orquestación lanzamiento
+[COORDINATION:CONTEXT_COORDINATION]   // Coordinación contextual
+[COORDINATION:UNIQUE_SESSION]        // Sesión única
+[COORDINATION:PARTY_HARMONY]         // Armonía partido
+[COORDINATION:SYSTEM_CONSENSUS]       // Consenso sistema
+
+### [SYNCHRONIZATION:] - SINCRONIZACIÓN_SISTEMA
+[SYNCHRONIZATION:MASTER_SYNC]         // Sincronización maestra
+[SYNCHRONIZATION:DIRIMENCE_STATE]    // Estado dirimencia
+[SYNCHRONIZATION:ARCHETYPE_SYNC]      // Sincronización arquetipos
+[SYNCHRONIZATION:PROTOTYPE_STATE]     // Estado prototipos
+[SYNCHRONIZATION:LAUNCH_SEQUENCE]     // Secuencia lanzamiento
+[SYNCHRONIZATION:CONTEXT_SYNC]        // Sincronización contextual
+[SYNCHRONIZATION:UNIQUE_SESSION]     // Sesión única
+[SYNCHRONIZATION:PARTY_SYNC]         // Sincronización partido
+[SYNCHRONIZATION:SYSTEM_STATE]       // Estado sistema
+
+## ══ ESTADOS Y TRANSICIONES ═════════════════════════════════════════
+
+### [STATE:] - ESTADOS_SISTEMA
+[STATE:MASTER_ACTIVE]               // Estado maestro activo
+[STATE:DIRIMENCE_PENDING]          // Estado dirimencia pendiente
+[STATE:ARCHETYPE_LOADING]           // Estado carga arquetipos
+[STATE:PROTOTYPE_CREATING]         // Estado creación prototipos
+[STATE:LAUNCH_PREPARING]          // Estado preparación lanzamiento
+[STATE:CONTEXT_ESTABLISHING]       // Estado establecimiento contexto
+[STATE:UNIQUE_SESSION_ACTIVE]       // Estado sesión única activa
+[STATE:PARTY_FORMING]              // Estado formación partido
+[STATE:SYSTEM_READY]               // Estado sistema listo
+
+### [TRANSITION:] - TRANSICIONES_ESTADO
+[TRANSITION:MASTER_TO_DIRIMENCE]     // Transición maestro→dirimencia
+[TRANSITION:DIRIMENCE_TO_ARCHETYPE]  // Transición dirimencia→arquetipo
+[TRANSITION:ARCHETYPE_TO_PROTOTYPE]  // Transición arquetipo→prototipo
+[TRANSITION:PROTOTYPE_TO_LAUNCH]     // Transición prototipo→lanzamiento
+[TRANSITION:LAUNCH_TO_CONTEXT]       // Transición lanzamiento→contexto
+[TRANSITION:CONTEXT_TO_UNIQUE]        // Transición contexto→único
+[TRANSITION:UNIQUE_TO_PARTY]         // Transición único→partido
+[TRANSITION:PARTY_TO_SYSTEM]          // Transición partido→sistema
+
+## ══ VALIDACIÓN Y AUTORIZACIÓN ═════════════════════════════════════════
+
+### [VALIDATION:] - VALIDACIÓN_SISTEMA
+[VALIDATION:MASTER_VALIDATION]        // Validación maestra
+[VALIDATION:DIRIMENCE_CHECK]          // Verificación dirimencia
+[VALIDATION:ARCHETYPE_VALIDATION]     // Validación arquetipo
+[VALIDATION:PROTOTYPE_VALIDATION]     // Validación prototipo
+[VALIDATION:LAUNCH_AUTHORIZATION]     // Autorización lanzamiento
+[VALIDATION:CONTEXT_VALIDATION]      // Validación contextual
+[VALIDATION:UNIQUE_SESSION_CHECK]     // Verificación sesión única
+[VALIDATION:PARTY_AUTHORIZATION]     // Autorización partido
+[VALIDATION:SYSTEM_COMPLIANCE]       // Cumplimiento sistema
+
+### [AUTHORIZATION:] - AUTORIZACIÓN_SISTEMA
+[AUTHORIZATION:MASTER_AUTH]           // Autorización maestra
+[AUTHORIZATION:DIRIMENCE_PERMIT]      // Permiso dirimencia
+[AUTHORIZATION:ARCHETYPE_ACCESS]       // Acceso arquetipo
+[AUTHORIZATION:PROTOTYPE_DEPLOY]      // Despliegue prototipo
+[AUTHORIZATION:LAUNCH_EXECUTE]         // Ejecución lanzamiento
+[AUTHORIZATION:CONTEXT_ACCESS]         // Acceso contextual
+[AUTHORIZATION:UNIQUE_SESSION_AUTH]    // Autorización sesión única
+[AUTHORIZATION:PARTY_CONTROL]         // Control partido
+[AUTHORIZATION:SYSTEM_OVERRIDE]         // Anulación sistema
+
+## ══ META-COMANDOS 10197210DRM LAWCODE ═════════════════════════════════════════
+
+### [DIRIME_META:] - META_COMANDOS_DIRIME
+[DIRIME_META:INITIALIZE_MASTER]       // Inicializar maestro
+[DIRIME_META:ACTIVATE_DIRIMENCE]      // Activar dirimencia
+[DIRIME_META:LOAD_ARCHETYPES]        // Cargar arquetipos
+[DIRIME_META:CREATE_PROTOTYPES]       // Crear prototipos
+[DIRIME_META:LAUNCH_UNIQUE_PARTY]    // Lanzar partido único
+[DIRIME_META:ESTABLISH_CONTEXT]       // Establecer contexto
+[DIRIME_META:COORDINATE_SYSTEM]       // Coordinar sistema
+[DIRIME_META:VALIDATE_STATES]         // Validar estados
+[DIRIME_META:SYNCHRONIZE_COMPONENTS] // Sincronizar componentes
+
+### [MASTER_META:] - META_COMANDOS_MAESTRO
+[MASTER_META:ACTIVATE_DATA_HUNTER]    // Activar cazador datos
+[MASTER_META:CONTROL_SYSTEM]           // Controlar sistema
+[MASTER_META:MANAGE_DIRIMENCE]        // Gestionar dirimencia
+[MASTER_META:ORCHESTRATE_ARCHETYPES]  // Orquestar arquetipos
+[MASTER_META:DEPLOY_PROTOTYPES]       // Desplegar prototipos
+[MASTER_META:LAUNCH_PARTIES]          // Lanzar partidos
+[MASTER_META:MANAGE_CONTEXTS]         // Gestionar contextos
+[MASTER_META:COORDINATE_UNIQUE]       // Coordinar único
+[MASTER_META:VALIDATE_AUTHORITY]       // Validar autoridad
+
+### [CONTEXTUAL_META:] - META_COMANDOS_CONTEXTUALES
+[CONTEXTUAL_META:DETECT_ENVIRONMENT]   // Detectar entorno
+[CONTEXTUAL_META:ANALYZE_SITUATION]  // Analizar situación
+[CONTEXTUAL_META:ADAPT_BEHAVIOR]       // Adaptar comportamiento
+[CONTEXTUAL_META:LOAD_CONTEXT]          // Cargar contexto
+[CONTEXTUAL_META:VALIDATE_CONTEXT]      // Validar contexto
+[CONTEXTUAL_META:SWITCH_CONTEXT]        // Cambiar contexto
+[CONTEXTUAL_META:MAPPING_PARTY]         // Mapear partido
+[CONTEXTUAL_META:SYNC_MASTER]           // Sincronizar maestro
+[CONTEXTUAL_META:EXECUTE_UNIQUE]        // Ejecutar único
+
+---
+*10197210DRM Lawcode - Sistema de Arquetipos y Prototipos*
+*Entidad maestra: MASTER_DATA_HUNTER (COMPUTO)*
+*Base: LAWSCODEWORLDWIDEWEB*
+*Versión 1.0 - 2026-03-24*

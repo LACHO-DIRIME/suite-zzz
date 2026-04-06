@@ -1,0 +1,260 @@
+# KEYWORDS DE LAS AXIS LEXOGRÁFICAS DE GAPS TÉCNICOS A RESOLVER EN SOFTWARE MULTI-OS
+# DSL para programación de macros sobre micro componentes de gaps técnicos
+# Fecha: 2026-03-24
+
+## ══ AXIS LEXOGRÁFICAS - GAPS TÉCNICOS MULTI-OS ══════════════════════════════════
+
+### [GAP:] - GAP_TÉCNICO_FUNDAMENTAL
+[GAP:MEMORY_MANAGEMENT]         // Gestión de memoria跨OS
+[GAP:FILE_SYSTEM_COMPATIBILITY] // Compatibilidad sistemas archivos
+[GAP:NETWORK_PROTOCOL_BRIDGE]    // Puente protocolos red
+[GAP:THREAD_SYNCHRONIZATION]    // Sincronización hilos跨OS
+[GAP:PROCESS_COMMUNICATION]      // Comunicación procesos跨OS
+
+### [AXIS:] - AXIS_LEXOGRÁFICO
+[AXIS:SEMANTIC_GAP]             // Gap semántico
+[AXIS:SYNTACTIC_GAP]            // Gap sintáctico
+[AXIS:PRAGMATIC_GAP]            // Gap pragmático
+[AXIS:CULTURAL_GAP]             // Gap cultural
+[AXIS:TECHNICAL_GAP]            // Gap técnico
+
+### [LEX:] - LEXEMA_GAP
+[LEX:TERMINOLOGY_MISMATCH]       // Desajuste terminológico
+[LEX:CONCEPTUAL_DRIFT]          // Deriva conceptual
+[LEX:DOMAIN_SPECIFIC]           // Específico de dominio
+[LEX:PLATFORM_SPECIFIC]         // Específico de plataforma
+[LEX:LANGUAGE_SPECIFIC]         // Específico de lenguaje
+
+## ══ GAPS DE COMPATIBILIDAD MULTI-OS ══════════════════════════════════
+
+### [COMPAT:] - COMPATIBILIDAD_GAP
+[COMPAT:WINDOWS_LINUX]           // Gap Windows-Linux
+[COMPAT:MACOS_UNIX]              // Gap macOS-Unix
+[COMPAT:FREEBSD_LINUX]          // Gap FreeBSD-Linux
+[COMPAT:ANDROID_IOS]             // Gap Android-iOS
+[COMPAT:EMBEDDED_DESKTOP]       // Gap Embebido-Escritorio
+
+### [API:] - API_COMPATIBILITY_GAP
+[API:WIN32_POSIX]               // Gap Win32-POSIX
+[API:COCOA_GTK]                 // Gap Cocoa-GTK
+[API:DOTNET_JAVA]               // Gap .NET-Java
+[API:SWIFT_OBJC]                // Gap Swift-ObjC
+[API:RUST_CPP]                  // Rust-CPP
+
+### [SYSTEM_CALL:] - SYSTEM_CALL_GAP
+[SYSTEM_CALL:WINDOWS_UNIX]      // Gap Windows-Unix
+[SYSTEM_CALL:MACOS_LINUX]       // Gap macOS-Linux
+[SYSTEM_CALL:FREEBSD_OPENBSD]   // Gap FreeBSD-OpenBSD
+[SYSTEM_CALL:ANDROID_IOS]       // Gap Android-iOS
+[SYSTEM_CALL:EMBEDDED_POSIX]    // Gap Embebido-POSIX
+
+## ══ GAPS DE LENGUAJES Y COMPILADORES ══════════════════════════════════
+
+### [LANG_GAP:] - LENGUAJE_GAP
+[LANG_GAP:C_RUST]                // Gap C-Rust
+[LANG_GAP:CPP_GO]               // Gap C++-Go
+[LANG_GAP:PYTHON_RUST]          // Gap Python-Rust
+[LANG_GAP:JAVA_KOTLIN]          // Gap Java-Kotlin
+[LANG_GAP:JS_TYPESCRIPT]        // Gap JS-TypeScript
+
+### [COMPILER:] - COMPILER_GAP
+[COMPILER:GCC_CLANG]            // Gap GCC-Clang
+[COMPILER:MSVC_GCC]             // Gap MSVC-GCC
+[COMPILER:RUSTC_GCC]            // Gap Rustc-GCC
+[COMPILER:GOCC_GCC]             // Gap GoCC-GCC
+[COMPILER:JAVAC_GCC]            // Gap Javac-GCC
+
+### [STDLIB:] - STDLIB_GAP
+[STDLIB:CSTL_CPPSTL]            // Gap C STL-C++ STL
+[STDLIB:RUST_STD_CPP]           // Gap Rust Std-C++
+[STDLIB:GO_STD_CPP]             // Gap Go Std-C++
+[STDLIB:PYTHON_STDLIB_CPP]      // Gap Python StdLib-C++
+[STDLIB:JAVA_STDLIB_CPP]        // Gap Java StdLib-C++
+
+## ══ GAPS DE ARQUITECTURA ══════════════════════════════════════════════
+
+### [ARCH:] - ARQUITECTURA_GAP
+[ARCH:X86_ARM]                  // Gap x86-ARM
+[ARCH:LITTLE_BIG_ENDIAN]        // Gap Little-Big Endian
+[ARCH:32BIT_64BIT]              // Gap 32-64 bit
+[ARCH:RISC_CISC]                // Gap RISC-CISC
+[ARCH:HETEROGENEOUS]            // Gap heterogéneo
+
+### [ENDIAN:] - ENDIANNESS_GAP
+[ENDIAN:CONVERSION_NEEDED]       // Conversión necesaria
+[ENDIAN:NETWORK_ORDER]          // Orden de red
+[ENDIAN:FILE_FORMAT]            // Formato archivo
+[ENDIAN:PROTOCOL_FORMAT]        // Formato protocolo
+[ENDIAN:MEMORY_LAYOUT]          // Layout memoria
+
+### [ALIGNMENT:] - ALINEAMIENTO_GAP
+[ALIGNMENT:MEMORY_BOUNDARY]      // Límite memoria
+[ALIGNMENT:STRUCT_PADDING]       // Padding estructura
+[ALIGNMENT:CACHE_LINE]           // Línea caché
+[ALIGNMENT:PAGE_SIZE]            // Tamaño página
+[ALIGNMENT:DMA_BOUNDARY]         // Límite DMA
+
+## ══ GAPS DE RED Y COMUNICACIÓN ═══════════════════════════════════════════
+
+### [NET:] - RED_GAP
+[NET:TCP_UDP]                   // Gap TCP-UDP
+[NET:IPv4_IPv6]                 // Gap IPv4-IPv6
+[NET:HTTP_HTTPS]                // Gap HTTP-HTTPS
+[NET:WEBSOCKET_SSE]             // Gap WebSocket-SSE
+[NET:GRPC_REST]                 // Gap gRPC-REST
+
+### [PROTOCOL:] - PROTOCOLO_GAP
+[PROTOCOL:HTTP1_HTTP2]          // Gap HTTP1-HTTP2
+[PROTOCOL:HTTP2_HTTP3]          // Gap HTTP2-HTTP3
+[PROTOCOL:TLS_SSL]              // Gap TLS-SSL
+[PROTOCOL:SSH_TELNET]           // Gap SSH-Telnet
+[PROTOCOL:FTP_SFTP]             // Gap FTP-SFTP
+
+### [SERIAL:] - SERIALIZACIÓN_GAP
+[SERIAL:JSON_XML]               // Gap JSON-XML
+[SERIAL:YAML_TOML]              // Gap YAML-TOML
+[SERIAL:PROTOBUF_AVRO]          // Gap Protobuf-Avro
+[SERIAL:MSGPACK_CBOR]           // Gap MessagePack-CBOR
+[SERIAL:BINARY_TEXT]            // Gap binario-texto
+
+## ══ GAPS DE SEGURIDAD ═══════════════════════════════════════════════
+
+### [SEC:] - SEGURIDAD_GAP
+[SEC:PERMISSION_MODEL]           // Modelo permisos
+[SEC:ENCRYPTION_STANDARD]       // Estándar encriptación
+[SEC:AUTHENTICATION_PROTOCOL]    // Protocolo autenticación
+[SEC:ACCESS_CONTROL]            // Control acceso
+[SEC:SANDBOX_MODEL]             // Modelo sandbox
+
+### [CRYPTO:] - CRIPTOGRAFÍA_GAP
+[CRYPTO:AES_RSA]                 // Gap AES-RSA
+[CRYPTO:SHA_MD5]                // Gap SHA-MD5
+[CRYPTO:ECDSA_RSA]              // Gap ECDSA-RSA
+[CRYPTO:CURVE25519_SECP256]     // Gap Curve25519-SECP256
+[CRYPTO:QUANTUM_CLASSIC]        // Gap cuántico-clásico
+
+### [CERT:] - CERTIFICADO_GAP
+[CERT:X509_OPENPGP]             // Gap X.509-OpenPGP
+[CERT:PEM_DER]                  // Gap PEM-DER
+[CERT:SELF_SIGNED_CA]           // Gap autofirmado-CA
+[CERT:WILDCARD_SAN]             // Gap wildcard-SAN
+[CERT:EV_OV]                    // Gap EV-OV
+
+## ══ GAPS DE INTERFAZ DE USUARIO ═══════════════════════════════════════════
+
+### [UI:] - UI_GAP
+[UI:WIN32_COCOA]                // Gap Win32-Cocoa
+[UI:GTK_QT]                     // Gap GTK-Qt
+[UI:WINFORMS_WPF]               // Gap WinForms-WPF
+[UI:SWIFTUI_JETPACK]            // Gap SwiftUI-Jetpack
+[UI:ELECTRON_NATIVE]            // Gap Electron-Native
+
+### [GRAPHICS:] - GRÁFICOS_GAP
+[GRAPHICS:OPENGL_DIRECTX]        // Gap OpenGL-DirectX
+[GRAPHICS:VULKAN_METAL]         // Gap Vulkan-Metal
+[GRAPHICS:SVG_CANVAS]           // Gap SVG-Canvas
+[GRAPHICS:RASTER_VECTOR]        // Gap ráster-vector
+[GRAPHICS:2D_3D]                // Gap 2D-3D
+
+### [INPUT:] - ENTRADA_GAP
+[INPUT:MOUSE_TOUCH]              // Gap mouse-touch
+[INPUT:KEYBOARD_VOICE]           // Gap teclado-voz
+[INPUT:GESTURE_KEYBOARD]         // Gap gesto-teclado
+[INPUT:PEN_MOUSE]               // Gap lápiz-mouse
+[INPUT:MOTION_TOUCH]             // Gap movimiento-touch
+
+## ══ GAPS DE ALMACENAMIENTO ══════════════════════════════════════════════
+
+### [STORAGE:] - ALMACENAMIENTO_GAP
+[STORAGE:LOCAL_CLOUD]            // Gap local-nube
+[STORAGE:SSD_HDD]                // Gap SSD-HDD
+[STORAGE:BLOCK_OBJECT]          // Gap bloque-objeto
+[STORAGE:FILE_DATABASE]         // Gap archivo-base datos
+[STORAGE:MEMORY_DISK]           // Gap memoria-disco
+
+### [DATABASE:] - BASE_DATOS_GAP
+[DATABASE:SQL_NOSQL]             // Gap SQL-NoSQL
+[DATABASE:RELATIONAL_DOCUMENT]  // Gap relacional-documento
+[DATABASE:GRAPH_KEYVALUE]       // Gap grafo-valor clave
+[DATABASE:TIMESERIES_RELATIONAL] // Gap series temporales-relacional
+[DATABASE:IN_MEMORY_PERSISTENT]  // Gap en memoria-persistente
+
+### [FILESYSTEM:] - SISTEMA_ARCHIVOS_GAP
+[FILESYSTEM:EXT4_NTFS]           // Gap ext4-NTFS
+[FILESYSTEM:APFS_EXT4]           // Gap APFS-ext4
+[FILESYSTEM:ZFS_BTRFS]          // Gap ZFS-Btrfs
+[FILESYSTEM:FAT32_EXFAT]        // Gap FAT32-exFAT
+[FILESYSTEM:LOCAL_DISTRIBUTED]   // Gap local-distribuido
+
+## ══ GAPS DE RENDIMIENTO ══════════════════════════════════════════════
+
+### [PERF:] - RENDIMIENTO_GAP
+[PERF:CPU_GPU]                  // Gap CPU-GPU
+[PERF:SEQUENTIAL_PARALLEL]      // Gap secuencial-paralelo
+[PERF:SYNCHRONOUS_ASYNCHRONOUS] // Gap síncrono-asíncrono
+[PERF:BLOCKING_NONBLOCKING]     // Gap bloqueante-no bloqueante
+[PERF:SINGLE_MULTI_THREAD]       // Gap single-multi thread
+
+### [CACHE:] - CACHÉ_GAP
+[CACHE:MEMORY_DISK]             // Gap memoria-disco
+[CACHE:CPU_MEMORY]              // Gap CPU-memoria
+[CACHE:NETWORK_LOCAL]           // Gap red-local
+[CACHE:BROWSER_SERVER]          // Gap navegador-servidor
+[CACHE:APPLICATION_OS]          // Gap aplicación-SO
+
+### [LATENCY:] - LATENCIA_GAP
+[LATENCY:NETWORK_DISK]          // Latencia red-disco
+[LATENCY:MEMORY_CPU]            // Latencia memoria-CPU
+[LATENCY:USER_KERNEL]           // Latencia usuario-kernel
+[LATENCY:LOCAL_REMOTE]          // Latencia local-remota
+[LATENCY:HARDWARE_SOFTWARE]     // Latencia hardware-software
+
+## ══ GAPS DE DESARROLLO Y DEPLOY ═══════════════════════════════════════════
+
+### [DEV:] - DESARROLLO_GAP
+[DEV:IDE_CLI]                   // Gap IDE-CLI
+[DEV:DEBUG_RELEASE]            // Gap debug-release
+[DEV:STATIC_DYNAMIC]           // Gap estático-dinámico
+[DEV:NATIVE_CROSS_PLATFORM]     // Gap nativo-cross-platform
+[DEV:MANUAL_AUTOMATED]          // Gap manual-automatizado
+
+### [DEPLOY:] - DEPLOY_GAP
+[DEPLOY:ON_PREMISE_CLOUD]       // Gap on-premise-nube
+[DEPLOY:MONOLITH_MICROSERVICE]  // Gap monolítico-microservicio
+[DEPLOY:CONTAINER_VM]           // Gap contenedor-VM
+[DEPLOY:SERVERLESS_FUNCTION]    // Gap serverless-function
+[DEPLOY:BLUE_GREEN_CANARY]      // Gap blue-green-canary
+
+### [TEST:] - PRUEBAS_GAP
+[TEST:UNIT_INTEGRATION]        // Gap unitario-integración
+[TEST:MANUAL_AUTOMATED]         // Gap manual-automatizado
+[TEST:WHITE_BLACK]              // Gap white-black box
+[TEST:FUNCTIONAL_PERFORMANCE]   // Gap funcional-rendimiento
+[TEST:REGRESSION_NEW]           // Gap regresión-nuevo
+
+## ══ META-COMANDOS DE RESOLUCIÓN DE GAPS ══════════════════════════════════
+
+### [BRIDGE:] - PUENTE_GAP
+[BRIDGE:ABSTRACTION_LAYER]      // Capa abstracción
+[BRIDGE:ADAPTER_PATTERN]        // Patrón adaptador
+[BRIDGE:FACADE_PATTERN]         // Patrón fachada
+[BRIDGE:PROXY_PATTERN]          // Patrón proxy
+[BRIDGE:MEDIATOR_PATTERN]       // Patrón mediador
+
+### [RESOLVE:] - RESOLVER_GAP
+[RESOLVE:COMPATIBILITY_LAYER]   // Capa compatibilidad
+[RESOLVE:EMULATION_LAYER]       // Capa emulación
+[RESOLVE:TRANSLATION_LAYER]      // Capa traducción
+[RESOLVE:INTEROPERABILITY_LAYER] // Capa interoperabilidad
+[RESOLVE:MIGRATION_TOOL]         // Herramienta migración
+
+### [UNIFY:] - UNIFICAR_GAP
+[UNIFY:STANDARD_INTERFACE]      // Interfaz estándar
+[UNIFY:COMMON_PROTOCOL]         // Protocolo común
+[UNIFY:SHARED_LIBRARY]          // Biblioteca compartida
+[UNIFY:UNIFIED_API]              // API unificada
+[UNIFY:STANDARD_FORMAT]         // Formato estándar
+
+---
+*Keywords DSL para axis lexicográficas de gaps técnicos multi-OS*
+*Versión 1.0 - 2026-03-24*

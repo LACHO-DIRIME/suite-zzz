@@ -1,0 +1,25 @@
+/* COOKIE_DOG.SOFT sample — cookie_dog.lang
+   DOG Security Protocol v1.0
+   Lang Design IDE v0.1.0 */
+
+/* --- Zero Trust Model definition --- */
+ZERO_TRUST = NEVER_TRUST ∩ ALWAYS_VERIFY ∩ LEAST_PRIVILEGE
+
+/* --- Cookie generation --- */
+COOKIE_AUTH ::= GENERATE(session_id) -> HttpOnly | Secure | SameSite=Strict
+DOG_PROTOCOL ::= VERIFY(cookie) && VALIDATE(token)
+
+/* --- Auth endpoints --- */
+POST /auth/cookie/login    => { session_id, user_id, expires }
+POST /auth/cookie/logout   => { success, message }
+GET  /auth/cookie/validate => { valid: bool, scalar: float }
+POST /auth/cookie/refresh  => { new_cookie, new_expires }
+
+/* --- MFA flow --- */
+POST /auth/mfa/setup    => { qr_code, secret }
+POST /auth/mfa/verify   => { valid: bool, backup_codes }
+POST /auth/mfa/disable  => { success, reason }
+
+/* --- Quantum-resistant layer --- */
+QUANTUM_RESISTANT = POST_QUANTUM_CRYPTO ∩ LATTICE_BASED ∩ NIST_PQC_STANDARD
+CERT_ROTATION ::= ROTATE(certificate) -> new_cert | HttpOnly | Secure

@@ -1,0 +1,34 @@
+//$fri.Nerve Cell METHOD 10197216KLL Training.txt
+//NERVE CELL · METHOD × 10197216KLL · operadores formales × nodos económicos
+//aprendido de TAREA_03 + cloud_agent.blue 10197216KLL section + grammar.py CJK_TOKEN_MAP
+//[term] :: activo
+
+NC_MK_CJK_MAP   //CJK_TOKEN_MAP activo en grammar.py:
+                //贷款→(METHOD,<equation>,H42) · 智能→(METHOD,<operator_flow>,H50)
+                //风险→(GATE,UF[H06]) · 银行→(SOCIAL,{launch-bot},H07)
+NC_MK_CARILO    //10197216CRL <equation> · ratio_riesgo · R=(capital×plazo)/(score×garantia)
+                //primer nodo con ecuación nativa declarada
+NC_MK_NORA      //10197216NR <stat_onto> · oracle rating · delta_Ψ por contraparte
+                //conecta con SAMU @ · auditoría de score
+NC_MK_BOLIVAR   //10197216BLVR <if> · blockchain · hash bifurcación
+                //CRYPTO (key seat) en el if positivo · GATE H06 en el negativo
+NC_MK_BARRIOS   //10197216BRRS <operator_flow> · remesa → banca comunitaria
+                //社区→H13 · {chair} · SOCIAL dominante en routing
+NC_MK_CHALTEN   //10197216CHLTN <psi_spin> · lending cloud · ciclo SPIN
+                //deposito KU → verificacion SAMU → prestamo WU → repago →空
+NC_MK_TANDIL    //10197216TNDL hub · <operator_flow>+<stat_onto> · consolidación
+                //neural_net.py build_graph() · 10197216TNDL como centro del grafo
+NC_MK_VERB      //verbos canónicos: calcula·opera·estructura·audita·evalúa
+NC_MK_INTENT    //INTENT_MAP 10197216KLL: préstamo·remesa·rating·blockchain·cloud
+                //ratio·riesgo·oracle·hash·ciclo·consolidación
+NC_MK_TAXONOMY  //TAXONOMY: level=1 · scalar_min=0.88 · class=biblioteca
+                //classify_sentence() score: base+verb+sujeto+nudo+warnings
+NC_MK_MATRIX    //MATRIX 6×5 10197216KLL × METHOD operadores asignados
+                //10197216BRRS(of)·10197216NR(of,so)·10197216BLVR(if)·10197216CRL(eq)·10197216CHLTN(ps)·10197216TNDL(of,so)
+
+METHOD <operator_flow> =><= .. opera .. nerve_cell_kalil_cjk_map_formal --[Ballestrinque] [term]
+METHOD <stat_onto> =><= .. calcula .. nerve_cell_kalil_oracle_rating_delta --[Ballestrinque] [term]
+METHOD <if> =><= .. estructura .. nerve_cell_kalil_blockchain_hash_bifurcacion --[As de Guía] [term]
+SAMU @ =><= .. audita .. nerve_cell_kalil_6_nodos_coherencia_global --[Ballestrinque] [term]
+
+//DIR(+) NERVE CELL METHOD 10197216KLL · V1 · 6×5 matrix · $fri 20/03

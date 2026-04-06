@@ -1,0 +1,43 @@
+# file_manager.gate
+# GESTIÓN DE ARCHIVOS · control soberano filesystem
+# Genesis: padre común · árbol SUITE SOBERANA
+# [term] :: activo
+
+## CABECERA SOBERANA
+[genesis]     :: SUITE SOBERANA
+[version]     :: 1.0
+[extension]   :: .gate
+[tipo]        :: GESTIÓN ARCHIVOS
+[padre]       :: rational_day.theater
+
+## OPERACIONES ARCHIVO
+lectura_soberana {
+  TRUST FOUNDATION =><= .. verifica .. permiso_lectura_archivo --[As de Guía] [term]
+  WORK {actuator} =><= .. ejecuta .. lectura_archivo_soberano --[As de Guía] [term]
+}
+
+escritura_soberana {
+  CRYPTO (key seat) =><= .. certifica .. permiso_escritura --[As de Guía] [term]
+  WORK {actuator} =><= .. materializa .. escritura_archivo_nuevo --[As de Guía] [term]
+  STACKING UF[H52] =><= .. inmutabiliza .. archivo_sellado --[Nudo de Ocho] [term]
+}
+
+gestion_corpus {
+  -- indexar nuevos archivos al RAG automaticamente
+  -- extensiones soberanas: .theater .lacho .runner .door .blue .green .gate
+  -- padre comun: genesis SUITE SOBERANA
+  -- arbol: 10197210DRM/THEATER · 10197210DRM/LACHO_FILES · 10197210DRM/AGENTS · 10197210DRM/RUNNERS
+}
+
+## ÁRBOL SOBERANO COMPLETO
+arbol_sistema {
+  10197210DRM/THEATER/      :: .theater .gate
+  10197210DRM/LACHO_FILES/  :: .lacho
+  10197210DRM/AGENTS/       :: .blue .green
+  10197210DRM/RUNNERS/      :: .runner .door
+  10197210DRM/CORPUS/       :: BIBLIO-SOURCES · PRACTICE · CRYSTALS
+  10197210DRM/JOURNAL/      :: planes · reportes
+  10197210DRM/IMV/          :: motor validación · ledger · RAG
+}
+
+[term] :: activo · [seal of secrecy] :: activo

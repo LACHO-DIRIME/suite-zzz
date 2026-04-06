@@ -1,0 +1,182 @@
+# KEYWORDS DE CONTEXTOS OPERATIVOS MODULARES DE LENGUAJES EN OS
+# DSL para programación de macros sobre micro componentes de lenguajes
+# Fecha: 2026-03-24
+
+## ══ CONTEXTOS OPERATIVOS MODULARES ══════════════════════════════════
+
+### [OS:] - CONTEXTO_SISTEMA_OPERATIVO
+[OS:KERNEL_CONTEXT]      // Contexto del kernel
+[OS:USER_CONTEXT]        // Contexto de usuario
+[OS:SYSTEM_CONTEXT]       // Contexto del sistema
+[OS:SECURITY_CONTEXT]     // Contexto de seguridad
+[OS:NETWORK_CONTEXT]      // Contexto de red
+
+### [LANG:] - CONTEXTO_LENGUAJE_MODULAR
+[LANG:COMPILER_CONTEXT]   // Contexto del compilador
+[LANG:RUNTIME_CONTEXT]    // Contexto de ejecución
+[LANG:DEBUG_CONTEXT]      // Contexto de depuración
+[LANG:OPTIMIZATION_CONTEXT] // Contexto de optimización
+[LANG:LINKER_CONTEXT]      // Contexto de enlazador
+
+### [PROC:] - CONTEXTO_PROCESO_MODULAR
+[PROC:PROCESS_CONTEXT]    // Contexto de proceso
+[PROC:THREAD_CONTEXT]     // Contexto de hilo
+[PROC:FIBER_CONTEXT]      // Contexto de fibra
+[PROC:TASK_CONTEXT]        // Contexto de tarea
+[PROC:COROUTINE_CONTEXT]   // Contexto de corrutina
+
+### [MEM:] - CONTEXTO_MEMORIA_MODULAR
+[MEM:HEAP_CONTEXT]         // Contexto de heap
+[MEM:STACK_CONTEXT]        // Contexto de stack
+[MEM:POOL_CONTEXT]         // Contexto de pool
+[MEM:BUFFER_CONTEXT]       // Contexto de buffer
+[MEM:CACHE_CONTEXT]        // Contexto de caché
+
+### [IO:] - CONTEXTO_ENTRADA_SALIDA
+[IO:FILE_CONTEXT]          // Contexto de archivo
+[IO:SOCKET_CONTEXT]        // Contexto de socket
+[IO:PIPE_CONTEXT]          // Contexto de pipe
+[IO:DEVICE_CONTEXT]        // Contexto de dispositivo
+[IO:STREAM_CONTEXT]        // Contexto de stream
+
+## ══ LENGUAJES Y SUS CONTEXTOS MODULARES ══════════════════════════════════
+
+### [C_LANG:] - CONTEXTO LENGUAJE C
+[C_LANG:STDLIB_CONTEXT]    // Contexto biblioteca estándar
+[C_LANG:POSIX_CONTEXT]     // Contexto POSIX
+[C_LANG:KERNEL_MODULE_CONTEXT] // Contexto módulo kernel
+[C_LANG:EMBEDDED_CONTEXT]  // Contexto embebido
+[C_LANG:SYSTEM_CONTEXT]    // Contexto sistema
+
+### [CPP_LANG:] - CONTEXTO LENGUAJE C++
+[CPP_LANG:STL_CONTEXT]      // Contexto STL
+[CPP_LANG:TEMPLATE_CONTEXT] // Contexto templates
+[CPP_LANG:RAII_CONTEXT]     // Contexto RAII
+[CPP_LANG:EXCEPTION_CONTEXT] // Contexto excepciones
+[CPP_LANG:OOP_CONTEXT]      // Contexto POO
+
+### [RUST_LANG:] - CONTEXTO LENGUAJE RUST
+[RUST_LANG:OWNERSHIP_CONTEXT] // Contexto ownership
+[RUST_LANG:BORROW_CONTEXT]   // Contexto borrowing
+[RUST_LANG:LIFETIME_CONTEXT] // Contexto lifetimes
+[RUST_LANG:TRAIT_CONTEXT]    // Contexto traits
+[RUST_LANG:ASYNC_CONTEXT]    // Contexto async
+
+### [GO_LANG:] - CONTEXTO LENGUAJE GO
+[GO_LANG:GOROUTINE_CONTEXT] // Contexto goroutines
+[GO_LANG:CHANNEL_CONTEXT]    // Contexto channels
+[GO_LANG:INTERFACE_CONTEXT]  // Contexto interfaces
+[GO_LANG:PACKAGE_CONTEXT]    // Contexto packages
+[GO_LANG:GC_CONTEXT]          // Contexto garbage collector
+
+### [PYTHON_LANG:] - CONTEXTO LENGUAJE PYTHON
+[PYTHON_LANG:MODULE_CONTEXT]  // Contexto módulos
+[PYTHON_LANG:CLASS_CONTEXT]   // Contexto clases
+[PYTHON_LANG:GIL_CONTEXT]     // Contexto GIL
+[PYTHON_LANG:BYTECODE_CONTEXT] // Contexto bytecode
+[PYTHON_LANG:IMPORT_CONTEXT]  // Contexto importación
+
+### [JAVA_LANG:] - CONTEXTO LENGUAJE JAVA
+[JAVA_LANG:JVM_CONTEXT]       // Contexto JVM
+[JAVA_LANG:CLASSLOADER_CONTEXT] // Contexto classloader
+[JAVA_LANG:GARBAGE_CONTEXT]   // Contexto garbage collector
+[JAVA_LANG:THREAD_CONTEXT]     // Contexto threads
+[JAVA_LANG:PACKAGE_CONTEXT]    // Contexto packages
+
+### [JS_LANG:] - CONTEXTO LENGUAJE JAVASCRIPT
+[JS_LANG:EVENT_LOOP_CONTEXT]  // Contexto event loop
+[JS_LANG:CALLBACK_CONTEXT]    // Contexto callbacks
+[JS_LANG:PROMISE_CONTEXT]     // Contexto promises
+[JS_LANG:MODULE_CONTEXT]      // Contexto módulos
+[JS_LANG:DOM_CONTEXT]         // Contexto DOM
+
+## ══ CONTEXTOS DE EJECUCIÓN MULTI-OS ══════════════════════════════════
+
+### [LINUX:] - CONTEXTO LINUX
+[LINUX:SYSTEMD_CONTEXT]       // Contexto systemd
+[LINUX:PROC_CONTEXT]           // Contexto proc filesystem
+[LINUX:SYSFS_CONTEXT]          // Contexto sysfs
+[LINUX:SECCOMP_CONTEXT]        // Contexto seccomp
+[LINUX:CGROUPS_CONTEXT]        // Contexto cgroups
+
+### [WINDOWS:] - CONTEXTO WINDOWS
+[WINDOWS:WIN32_CONTEXT]       // Contexto Win32 API
+[WINDOWS:DOTNET_CONTEXT]       // Contexto .NET
+[WINDOWS:REGISTRY_CONTEXT]    // Contexto registro
+[WINDOWS:SERVICE_CONTEXT]      // Contexto servicios
+[WINDOWS:WMI_CONTEXT]          // Contexto WMI
+
+### [MACOS:] - CONTEXTO MACOS
+[MACOS:COCOA_CONTEXT]          // Contexto Cocoa
+[MACOS:SWIFT_CONTEXT]          // Contexto Swift
+[MACOS:GRAND_CENTRAL_CONTEXT]  // Contexto Grand Central
+[MACOS:SPOTLIGHT_CONTEXT]      // Contexto Spotlight
+[MACOS:LAUNCHD_CONTEXT]        // Contexto launchd
+
+### [FREEBSD:] - CONTEXTO FREEBSD
+[FREEBSD:JAIL_CONTEXT]         // Contexto jails
+[FREEBSD:PORTS_CONTEXT]         // Contexto ports
+[FREEBSD:ZFS_CONTEXT]           // Contexto ZFS
+[FREEBSD:DEVFS_CONTEXT]         // Contexto devfs
+[FREEBSD:RC_CONTEXT]            // Contexto rc scripts
+
+## ══ CONTEXTOS DE VIRTUALIZACIÓN Y CONTAINERS ══════════════════════════════════
+
+### [VM:] - CONTEXDO MÁQUINA VIRTUAL
+[VM:HYPERVISOR_CONTEXT]        // Contexto hipervisor
+[VM:GUEST_CONTEXT]             // Contexto guest
+[VM:HOST_CONTEXT]              // Contexto host
+[VM:DEVICE_CONTEXT]            // Contexto dispositivos virtuales
+[VM:NETWORK_CONTEXT]           // Contexto red virtual
+
+### [CONTAINER:] - CONTEXDO CONTAINER
+[CONTAINER:DOCKER_CONTEXT]      // Contexto Docker
+[CONTAINER:POD_CONTEXT]         // Contexto Pod
+[CONTAINER:NAMESPACE_CONTEXT]   // Contexto namespaces
+[CONTAINER:CGROUP_CONTEXT]      // Contexto cgroups
+[CONTAINER:IMAGE_CONTEXT]       // Contexto imágenes
+
+## ══ CONTEXTOS DE RED Y COMUNICACIÓN ══════════════════════════════════
+
+### [NET:] - CONTEXDO RED
+[NET:TCP_CONTEXT]               // Contexto TCP
+[NET:UDP_CONTEXT]               // Contexto UDP
+[NET:HTTP_CONTEXT]              // Contexto HTTP
+[NET:WEBSOCKET_CONTEXT]        // Contexto WebSocket
+[NET:TLS_CONTEXT]               // Contexto TLS
+
+### [IPC:] - CONTEXDO COMUNICACIÓN INTER-PROCESO
+[IPC:SHM_CONTEXT]               // Contexto memoria compartida
+[IPC:MESSAGE_QUEUE_CONTEXT]     // Contexto colas de mensajes
+[IPC:SEMAPHORE_CONTEXT]        // Contexto semáforos
+[IPC:SOCKET_PAIR_CONTEXT]      // Contexto socket pairs
+[IPC:PIPE_CONTEXT]              // Contexto pipes
+
+## ══ CONTEXTOS DE SEGURIDAD ═══════════════════════════════════════════
+
+### [SEC:] - CONTEXDO SEGURIDAD
+[SEC:CAPABILITY_CONTEXT]        // Contexto capabilities
+[SEC:SELINUX_CONTEXT]           // Contexto SELinux
+[SEC:APPARMOR_CONTEXT]          // Contexto AppArmor
+[SEC:SANDBOX_CONTEXT]           // Contexto sandbox
+[SEC:ENCRYPTION_CONTEXT]        // Contexto encriptación
+
+## ══ META-COMANDOS DE CONTEXTO ═══════════════════════════════════════════
+
+### [SWITCH:] - CAMBIO_CONTEXTO
+[SWITCH:USER_MODE]              // Cambiar a modo usuario
+[SWITCH:KERNEL_MODE]            // Cambiar a modo kernel
+[SWITCH:PRIVILEGED_MODE]        // Cambiar a modo privilegiado
+[SWITCH:SECURE_MODE]            // Cambiar a modo seguro
+[SWITCH:DEBUG_MODE]             // Cambiar a modo depuración
+
+### [QUERY:] - CONSULTA_CONTEXTO
+[QUERY:CURRENT_CONTEXT]         // Consultar contexto actual
+[QUERY:AVAILABLE_CONTEXTS]      // Consultar contextos disponibles
+[QUERY:CONTEXT_PERMISSIONS]     // Consultar permisos contexto
+[QUERY:CONTEXT_RESOURCES]       // Consultar recursos contexto
+[QUERY:CONTEXT_STATE]            // Consultar estado contexto
+
+---
+*Keywords DSL para contextos operativos modulares*
+*Versión 1.0 - 2026-03-24*

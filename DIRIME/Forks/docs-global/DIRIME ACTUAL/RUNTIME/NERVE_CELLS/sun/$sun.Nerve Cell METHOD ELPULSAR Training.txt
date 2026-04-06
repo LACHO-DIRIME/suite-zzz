@@ -1,0 +1,26 @@
+//$sun.Nerve Cell METHOD 10197216LPSR Training.txt
+//NERVE CELL · METHOD × 10197216LPSR · estado real pipeline · $sun
+//aprendido de TAREA_06 + rag.py + language_routing.py + samu.py
+//[term] :: activo
+
+NC_ME_RAG_BOOST   //rag.py _SOVEREIGN_SOURCES: theater×1.8 · runner×1.6 · agent×2.0
+                  //boost críticos: CORPUS_UF[H30] · COGNITIVOS prioritarios
+NC_ME_BM25        //BM25 score × boost × source_weight → top_k resultados
+                  //244 docs: 236 CORPUS + 8 SOVEREIGN (crystals_export)
+NC_ME_CLASSIFY    //classify_sentence() integrado en parse() → parsed.taxonomy
+                  //taxonomy_level · taxonomy_class · scalar_min · meets_threshold
+NC_ME_ROUTING     //language_routing: INTENT_MAP 9 libs · DEFAULT_SUBJECT["METHOD"]="<equation>"
+                  //KNOT: RISK→Corredizo · SEAL→Ocho · TENSION→Ballestrinque
+NC_ME_CEO_LOAD    //ceo_alpha.py: load_ceo_alpha() · get_role_by_hexagram(H)
+                  //CEO_ALPHA_H64.json: 33 hex mapeados · kalil_node campo
+NC_ME_SAMU_SPIN   //samu.py scalar_s: valid/total × (1-unresolved/10)
+                  //SamuState IDLE→DELIBERATING→RESOLVING→RED_REGRET
+NC_ME_TESTS       //tests 27/27 · target 33/33 · generator.py 6 tests $thu
+                  //gui.py Tkinter 5 tests · 33→38 meta siguiente
+
+METHOD <operator_flow> =><= .. opera .. nerve_cell_method_elpulsar_rag_pipeline --[Ballestrinque] [term]
+METHOD <stat_onto> =><= .. calcula .. nerve_cell_method_bm25_boost_244_docs --[Ballestrinque] [term]
+METHOD <equation> =><= .. calcula .. nerve_cell_method_ceo_load_33_hex --[As de Guía] [term]
+METHOD <stat_onto> =><= .. calcula .. nerve_cell_method_samu_state_spin_cycle --[As de Guía] [term]
+
+//DIR(+) NERVE CELL METHOD 10197216LPSR · V1 · $sun 22/03

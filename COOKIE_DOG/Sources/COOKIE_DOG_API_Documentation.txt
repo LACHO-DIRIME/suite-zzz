@@ -1,0 +1,592 @@
+# 10197216CKKDG API DOCUMENTATION - DOCUMENTACIÓN DE API DE 10197216CKKDG
+
+## COMPREHENSIVE API REFERENCE FOR 10197216CKKDG.SOFT
+
+### 1. API OVERVIEW - VISIÓN GENERAL DE API
+
+#### 1.1 API Architecture - Arquitectura de API
+- **RESTFUL_API_DESIGN** - Diseño de API RESTful
+- **GRAPHQL_API_IMPLEMENTATION** - Implementación de API GraphQL
+- **WEBSOCKET_API_SUPPORT** - Soporte de API WebSocket
+- **API_VERSIONING_STRATEGY** - Estrategia de versionado de API
+- **API_GATEWAY_INTEGRATION** - Integración con API gateway
+- **API_RATE_LIMITING** - Rate limiting de API
+- **API_AUTHENTICATION** - Autenticación de API
+- **API_AUTHORIZATION** - Autorización de API
+- **API_MONITORING** - Monitoreo de API
+- **API_DOCUMENTATION** - Documentación de API
+
+#### 1.2 API Standards - Estándares de API
+- **OPENAPI_SPECIFICATION** - Especificación OpenAPI
+- **JSON_API_FORMAT** - Formato JSON API
+- **HAL_HYPERMEDIA** - Hypermedia HAL
+- **JSON_SCHEMA_VALIDATION** - Validación JSON Schema
+- **HTTP_STATUS_CODES** - Códigos de estado HTTP
+- **HTTP_METHODS** - Métodos HTTP
+- **HTTP_HEADERS** - Headers HTTP
+- **CONTENT_TYPES** - Tipos de contenido
+- **ENCODING_STANDARDS** - Estándares de codificación
+- **SECURITY_STANDARDS** - Estándares de seguridad
+
+#### 1.3 API Lifecycle Management - Gestión del Ciclo de Vida de API
+- **API_DESIGN_PHASE** - Fase de diseño de API
+- **API_DEVELOPMENT_PHASE** - Fase de desarrollo de API
+- **API_TESTING_PHASE** - Fase de pruebas de API
+- **API_DEPLOYMENT_PHASE** - Fase de despliegue de API
+- **API_MAINTENANCE_PHASE** - Fase de mantenimiento de API
+- **API_VERSION_MANAGEMENT** - Gestión de versiones de API
+- **API_DEPRECATION_POLICY** - Política de deprecación de API
+- **API_RETIREMENT_POLICY** - Política de retiro de API
+- **API_EVOLUTION_STRATEGY** - Estrategia de evolución de API
+- **API_GOVERNANCE** - Gobernanza de API
+
+### 2. AUTHENTICATION API - API DE AUTENTICACIÓN
+
+#### 2.1 Cookie Authentication Endpoints - Endpoints de Autenticación con Cookies
+- **POST /auth/cookie/login** - Login con cookie
+  - **Description**: Autenticación de usuario con generación de cookie
+  - **Request Body**: `{ "username": "string", "password": "string", "remember_me": "boolean" }`
+  - **Response**: `{ "success": "boolean", "user_id": "string", "session_id": "string" }`
+  - **Headers**: `Set-Cookie: session_id=xxx; HttpOnly; Secure; SameSite=Strict`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/cookie/logout** - Logout con cookie
+  - **Description**: Cierre de sesión con eliminación de cookie
+  - **Request Body**: `{ "session_id": "string" }`
+  - **Response**: `{ "success": "boolean", "message": "string" }`
+  - **Headers**: `Set-Cookie: session_id=; Expires=Thu, 01 Jan 1970 00:00:00 GMT`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **GET /auth/cookie/validate** - Validación de cookie
+  - **Description**: Validación de sesión actual con cookie
+  - **Headers**: `Cookie: session_id=xxx`
+  - **Response**: `{ "valid": "boolean", "user_id": "string", "expires_at": "datetime" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/cookie/refresh** - Refresh de cookie
+  - **Description**: Renovación de cookie de sesión
+  - **Request Body**: `{ "session_id": "string" }`
+  - **Response**: `{ "success": "boolean", "new_session_id": "string" }`
+  - **Headers**: `Set-Cookie: session_id=yyy; HttpOnly; Secure; SameSite=Strict`
+  - **Status Codes**: 200, 400, 401, 500
+
+#### 2.2 JWT Token Endpoints - Endpoints de Token JWT
+- **POST /auth/jwt/login** - Login con token JWT
+  - **Description**: Autenticación con generación de token JWT
+  - **Request Body**: `{ "username": "string", "password": "string" }`
+  - **Response**: `{ "access_token": "string", "refresh_token": "string", "expires_in": "number" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/jwt/refresh** - Refresh de token JWT
+  - **Description**: Renovación de token de acceso
+  - **Request Body**: `{ "refresh_token": "string" }`
+  - **Response**: `{ "access_token": "string", "expires_in": "number" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/jwt/validate** - Validación de token JWT
+  - **Description**: Validación de token JWT
+  - **Headers**: `Authorization: Bearer xxx`
+  - **Response**: `{ "valid": "boolean", "user_id": "string", "expires_at": "datetime" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/jwt/revoke** - Revocación de token JWT
+  - **Description**: Revocación de token JWT
+  - **Request Body**: `{ "token": "string" }`
+  - **Response**: `{ "success": "boolean", "message": "string" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+#### 2.3 Multi-Factor Authentication Endpoints - Endpoints de Autenticación Multifactor
+- **POST /auth/mfa/setup** - Configuración MFA
+  - **Description**: Configuración de autenticación multifactor
+  - **Request Body**: `{ "user_id": "string", "mfa_type": "totp|sms|email" }`
+  - **Response**: `{ "setup_token": "string", "qr_code": "string", "backup_codes": "array" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/mfa/verify** - Verificación MFA
+  - **Description**: Verificación de código MFA
+  - **Request Body**: `{ "user_id": "string", "mfa_code": "string", "setup_token": "string" }`
+  - **Response**: `{ "success": "boolean", "verified": "boolean" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /auth/mfa/challenge** - Desafío MFA
+  - **Description**: Desafío de autenticación multifactor
+  - **Request Body**: `{ "user_id": "string", "challenge_type": "totp|sms|email" }`
+  - **Response**: `{ "challenge_id": "string", "challenge_data": "object" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+### 3. USER MANAGEMENT API - API DE GESTIÓN DE USUARIOS
+
+#### 3.1 User Registration Endpoints - Endpoints de Registro de Usuarios
+- **POST /users/register** - Registro de usuario
+  - **Description**: Creación de nueva cuenta de usuario
+  - **Request Body**: `{ "username": "string", "email": "string", "password": "string", "profile": "object" }`
+  - **Response**: `{ "user_id": "string", "status": "pending|active|suspended", "created_at": "datetime" }`
+  - **Status Codes**: 201, 400, 409, 500
+
+- **POST /users/verify-email** - Verificación de email
+  - **Description**: Verificación de dirección de email
+  - **Request Body**: `{ "user_id": "string", "verification_token": "string" }`
+  - **Response**: `{ "success": "boolean", "message": "string" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+- **POST /users/resend-verification** - Reenvío de verificación
+  - **Description**: Reenvío de email de verificación
+  - **Request Body**: `{ "email": "string" }`
+  - **Response**: `{ "success": "boolean", "message": "string" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+#### 3.2 User Profile Endpoints - Endpoints de Perfil de Usuario
+- **GET /users/{user_id}/profile** - Obtener perfil de usuario
+  - **Description**: Recuperación de información de perfil de usuario
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Response**: `{ "user_id": "string", "username": "string", "email": "string", "profile": "object" }`
+  - **Status Codes**: 200, 404, 500
+
+- **PUT /users/{user_id}/profile** - Actualizar perfil de usuario
+  - **Description**: Actualización de información de perfil
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Request Body**: `{ "username": "string", "email": "string", "profile": "object" }`
+  - **Response**: `{ "success": "boolean", "updated_fields": "array" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+- **POST /users/{user_id}/avatar** - Subir avatar de usuario
+  - **Description**: Subida de imagen de avatar
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Request Body**: `multipart/form-data` con archivo de imagen
+  - **Response**: `{ "success": "boolean", "avatar_url": "string" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+#### 3.3 User Preferences Endpoints - Endpoints de Preferencias de Usuario
+- **GET /users/{user_id}/preferences** - Obtener preferencias
+  - **Description**: Recuperación de preferencias de usuario
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Response**: `{ "theme": "string", "language": "string", "notifications": "object" }`
+  - **Status Codes**: 200, 404, 500
+
+- **PUT /users/{user_id}/preferences** - Actualizar preferencias
+  - **Description**: Actualización de preferencias de usuario
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Request Body**: `{ "theme": "string", "language": "string", "notifications": "object" }`
+  - **Response**: `{ "success": "boolean", "updated_preferences": "object" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+### 4. SECURITY API - API DE SEGURIDAD
+
+#### 4.1 DOG Protocol Endpoints - Endpoints del Protocolo DOG
+- **POST /security/dog/authenticate** - Autenticación DOG
+  - **Description**: Autenticación mediante protocolo DOG
+  - **Request Body**: `{ "credentials": "object", "context": "object", "risk_factors": "array" }`
+  - **Response**: `{ "authenticated": "boolean", "dog_token": "string", "risk_score": "number" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+- **POST /security/dog/authorize** - Autorización DOG
+  - **Description**: Autorización mediante protocolo DOG
+  - **Request Body**: `{ "dog_token": "string", "resource": "string", "action": "string" }`
+  - **Response**: `{ "authorized": "boolean", "permissions": "array", "expires_at": "datetime" }`
+  - **Status Codes**: 200, 400, 401, 403, 500
+
+- **POST /security/dog/validate** - Validación DOG
+  - **Description**: Validación de token DOG
+  - **Request Body**: `{ "dog_token": "string", "validation_context": "object" }`
+  - **Response**: `{ "valid": "boolean", "user_id": "string", "permissions": "array" }`
+  - **Status Codes**: 200, 400, 401, 500
+
+#### 4.2 Security Monitoring Endpoints - Endpoints de Monitoreo de Seguridad
+- **GET /security/monitoring/events** - Obtener eventos de seguridad
+  - **Description**: Recuperación de eventos de seguridad
+  - **Query Parameters**: `start_date`, `end_date`, `event_type`, `severity`
+  - **Response**: `{ "events": "array", "total": "number", "page": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **POST /security/monitoring/alerts** - Crear alerta de seguridad
+  - **Description**: Creación de alerta de seguridad
+  - **Request Body**: `{ "alert_type": "string", "severity": "string", "description": "string", "metadata": "object" }`
+  - **Response**: `{ "alert_id": "string", "created_at": "datetime", "status": "active|resolved" }`
+  - **Status Codes**: 201, 400, 500
+
+- **GET /security/monitoring/threats** - Obtener amenazas
+  - **Description**: Recuperación de amenazas detectadas
+  - **Query Parameters**: `threat_type`, `severity`, `status`
+  - **Response**: `{ "threats": "array", "total": "number", "risk_level": "string" }`
+  - **Status Codes**: 200, 400, 500
+
+#### 4.3 Security Audit Endpoints - Endpoints de Auditoría de Seguridad
+- **GET /security/audit/logs** - Obtener logs de auditoría
+  - **Description**: Recuperación de logs de auditoría de seguridad
+  - **Query Parameters**: `start_date`, `end_date`, `user_id`, `action_type`
+  - **Response**: `{ "logs": "array", "total": "number", "page": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **POST /security/audit/track** - Registrar acción de auditoría
+  - **Description**: Registro de acción para auditoría
+  - **Request Body**: `{ "user_id": "string", "action": "string", "resource": "string", "metadata": "object" }`
+  - **Response**: `{ "audit_id": "string", "timestamp": "datetime", "status": "recorded" }`
+  - **Status Codes**: 201, 400, 500
+
+### 5. ADMINISTRATION API - API DE ADMINISTRACIÓN
+
+#### 5.1 User Administration Endpoints - Endpoints de Administración de Usuarios
+- **GET /admin/users** - Listar usuarios
+  - **Description**: Listado de usuarios con paginación
+  - **Query Parameters**: `page`, `limit`, `search`, `status`, `role`
+  - **Response**: `{ "users": "array", "total": "number", "page": "number", "limit": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **PUT /admin/users/{user_id}/status** - Actualizar estado de usuario
+  - **Description**: Cambio de estado de usuario (activo/suspendido)
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Request Body**: `{ "status": "active|suspended|deleted", "reason": "string" }`
+  - **Response**: `{ "success": "boolean", "previous_status": "string", "new_status": "string" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+- **POST /admin/users/{user_id}/reset-password** - Reset de contraseña
+  - **Description**: Reset de contraseña de usuario
+  - **Parameters**: `user_id` (path) - ID de usuario
+  - **Request Body**: `{ "temporary_password": "string", "force_change": "boolean" }`
+  - **Response**: `{ "success": "boolean", "reset_token": "string", "expires_at": "datetime" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+#### 5.2 Role Management Endpoints - Endpoints de Gestión de Roles
+- **GET /admin/roles** - Listar roles
+  - **Description**: Listado de roles del sistema
+  - **Response**: `{ "roles": "array", "total": "number" }`
+  - **Status Codes**: 200, 500
+
+- **POST /admin/roles** - Crear rol
+  - **Description**: Creación de nuevo rol
+  - **Request Body**: `{ "name": "string", "description": "string", "permissions": "array" }`
+  - **Response**: `{ "role_id": "string", "name": "string", "created_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **PUT /admin/roles/{role_id}/permissions** - Actualizar permisos de rol
+  - **Description**: Actualización de permisos de rol
+  - **Parameters**: `role_id` (path) - ID de rol
+  - **Request Body**: `{ "permissions": "array", "operation": "add|remove|replace" }`
+  - **Response**: `{ "success": "boolean", "updated_permissions": "array" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+#### 5.3 System Configuration Endpoints - Endpoints de Configuración del Sistema
+- **GET /admin/config** - Obtener configuración del sistema
+  - **Description**: Recuperación de configuración del sistema
+  - **Response**: `{ "config": "object", "last_updated": "datetime" }`
+  - **Status Codes**: 200, 500
+
+- **PUT /admin/config** - Actualizar configuración del sistema
+  - **Description**: Actualización de configuración del sistema
+  - **Request Body**: `{ "config": "object", "reason": "string" }`
+  - **Response**: `{ "success": "boolean", "updated_config": "object" }`
+  - **Status Codes**: 200, 400, 500
+
+- **POST /admin/config/backup** - Backup de configuración
+  - **Description**: Creación de backup de configuración
+  - **Request Body**: `{ "backup_name": "string", "include_sensitive": "boolean" }`
+  - **Response**: `{ "backup_id": "string", "created_at": "datetime", "size": "number" }`
+  - **Status Codes**: 201, 400, 500
+
+### 6. ANALYTICS API - API DE ANALÍTICA
+
+#### 6.1 User Analytics Endpoints - Endpoints de Analítica de Usuarios
+- **GET /analytics/users/overview** - Vista general de usuarios
+  - **Description**: Estadísticas generales de usuarios
+  - **Query Parameters**: `start_date`, `end_date`, `granularity`
+  - **Response**: `{ "total_users": "number", "active_users": "number", "new_users": "number", "retention_rate": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /analytics/users/engagement** - Engagement de usuarios
+  - **Description**: Métricas de engagement de usuarios
+  - **Query Parameters**: `start_date`, `end_date`, `user_segment`
+  - **Response**: `{ "daily_active_users": "array", "session_duration": "number", "page_views": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /analytics/users/retention** - Retención de usuarios
+  - **Description**: Análisis de retención de usuarios
+  - **Query Parameters**: `cohort_date`, `retention_period`
+  - **Response**: `{ "cohort_analysis": "array", "retention_rates": "array", "churn_rate": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+#### 6.2 Security Analytics Endpoints - Endpoints de Analítica de Seguridad
+- **GET /analytics/security/overview** - Vista general de seguridad
+  - **Description**: Métricas generales de seguridad
+  - **Query Parameters**: `start_date`, `end_date`, `metric_type`
+  - **Response**: `{ "failed_logins": "number", "blocked_attempts": "number", "security_incidents": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /analytics/security/threats** - Análisis de amenazas
+  - **Description**: Análisis detallado de amenazas
+  - **Query Parameters**: `threat_type`, `severity`, `time_range`
+  - **Response**: `{ "threat_trends": "array", "top_threats": "array", "risk_score": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /analytics/security/compliance** - Cumplimiento de seguridad
+  - **Description**: Métricas de cumplimiento de seguridad
+  - **Query Parameters**: `compliance_type`, `time_period`
+  - **Response**: `{ "compliance_score": "number", "violations": "array", "remediation_status": "object" }`
+  - **Status Codes**: 200, 400, 500
+
+#### 6.3 Performance Analytics Endpoints - Endpoints de Analítica de Rendimiento
+- **GET /analytics/performance/api** - Rendimiento de API
+  - **Description**: Métricas de rendimiento de API
+  - **Query Parameters**: `endpoint`, `time_range`, `metric`
+  - **Response**: `{ "response_time": "number", "throughput": "number", "error_rate": "number", "availability": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /analytics/performance/system** - Rendimiento del sistema
+  - **Description**: Métricas de rendimiento del sistema
+  - **Query Parameters**: `metric_type`, `time_range`
+  - **Response**: `{ "cpu_usage": "number", "memory_usage": "number", "disk_io": "number", "network_io": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /analytics/performance/database** - Rendimiento de base de datos
+  - **Description**: Métricas de rendimiento de base de datos
+  - **Query Parameters**: `database_type`, `metric_type`
+  - **Response**: `{ "query_time": "number", "connection_pool": "number", "cache_hit_rate": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+### 7. NOTIFICATION API - API DE NOTIFICACIONES
+
+#### 7.1 Email Notification Endpoints - Endpoints de Notificaciones por Email
+- **POST /notifications/email/send** - Enviar email
+  - **Description**: Envío de notificación por email
+  - **Request Body**: `{ "to": "array", "subject": "string", "body": "string", "template": "string", "variables": "object" }`
+  - **Response**: `{ "message_id": "string", "status": "sent|queued|failed", "sent_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **GET /notifications/email/status/{message_id}** - Estado de email
+  - **Description**: Verificación de estado de envío de email
+  - **Parameters**: `message_id` (path) - ID de mensaje
+  - **Response**: `{ "message_id": "string", "status": "sent|delivered|failed", "delivered_at": "datetime" }`
+  - **Status Codes**: 200, 404, 500
+
+- **POST /notifications/email/batch** - Envío batch de emails
+  - **Description**: Envío masivo de emails
+  - **Request Body**: `{ "recipients": "array", "template": "string", "variables": "object" }`
+  - **Response**: `{ "batch_id": "string", "total_emails": "number", "queued_emails": "number" }`
+  - **Status Codes**: 201, 400, 500
+
+#### 7.2 Push Notification Endpoints - Endpoints de Notificaciones Push
+- **POST /notifications/push/send** - Enviar notificación push
+  - **Description**: Envío de notificación push
+  - **Request Body**: `{ "user_ids": "array", "title": "string", "message": "string", "data": "object" }`
+  - **Response**: `{ "notification_id": "string", "sent_count": "number", "failed_count": "number" }`
+  - **Status Codes**: 201, 400, 500
+
+- **POST /notifications/push/register** - Registro de dispositivo
+  - **Description**: Registro de dispositivo para notificaciones push
+  - **Request Body**: `{ "user_id": "string", "device_token": "string", "platform": "ios|android" }`
+  - **Response**: `{ "device_id": "string", "registered_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **DELETE /notifications/push/unregister/{device_id}** - Desregistro de dispositivo
+  - **Description**: Eliminación de dispositivo de notificaciones push
+  - **Parameters**: `device_id` (path) - ID de dispositivo
+  - **Response**: `{ "success": "boolean", "unregistered_at": "datetime" }`
+  - **Status Codes**: 200, 404, 500
+
+#### 7.3 SMS Notification Endpoints - Endpoints de Notificaciones SMS
+- **POST /notifications/sms/send** - Enviar SMS
+  - **Description**: Envío de notificación por SMS
+  - **Request Body**: `{ "phone_numbers": "array", "message": "string", "template": "string" }`
+  - **Response**: `{ "message_id": "string", "status": "sent|queued|failed", "sent_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **GET /notifications/sms/status/{message_id}** - Estado de SMS
+  - **Description**: Verificación de estado de envío de SMS
+  - **Parameters**: `message_id` (path) - ID de mensaje
+  - **Response**: `{ "message_id": "string", "status": "sent|delivered|failed", "delivered_at": "datetime" }`
+  - **Status Codes**: 200, 404, 500
+
+- **POST /notifications/sms/verify** - Verificación SMS
+  - **Description**: Verificación de código SMS
+  - **Request Body**: `{ "phone_number": "string", "code": "string", "verification_id": "string" }`
+  - **Response**: `{ "verified": "boolean", "attempts_remaining": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+### 8. INTEGRATION API - API DE INTEGRACIÓN
+
+#### 8.1 Webhook Endpoints - Endpoints de Webhook
+- **POST /webhooks/register** - Registrar webhook
+  - **Description**: Registro de webhook para eventos del sistema
+  - **Request Body**: `{ "url": "string", "events": "array", "secret": "string", "active": "boolean" }`
+  - **Response**: `{ "webhook_id": "string", "status": "active|inactive", "created_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **GET /webhooks/{webhook_id}** - Obtener webhook
+  - **Description**: Recuperación de información de webhook
+  - **Parameters**: `webhook_id` (path) - ID de webhook
+  - **Response**: `{ "webhook_id": "string", "url": "string", "events": "array", "status": "string" }`
+  - **Status Codes**: 200, 404, 500
+
+- **PUT /webhooks/{webhook_id}** - Actualizar webhook
+  - **Description**: Actualización de configuración de webhook
+  - **Parameters**: `webhook_id` (path) - ID de webhook
+  - **Request Body**: `{ "url": "string", "events": "array", "active": "boolean" }`
+  - **Response**: `{ "success": "boolean", "updated_fields": "array" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+- **DELETE /webhooks/{webhook_id}** - Eliminar webhook
+  - **Description**: Eliminación de webhook
+  - **Parameters**: `webhook_id` (path) - ID de webhook
+  - **Response**: `{ "success": "boolean", "deleted_at": "datetime" }`
+  - **Status Codes**: 200, 404, 500
+
+#### 8.2 Third-Party Integration Endpoints - Endpoints de Integración con Terceros
+- **POST /integrations/oauth/authorize** - Autorización OAuth
+  - **Description**: Inicio de flujo de autorización OAuth
+  - **Request Body**: `{ "provider": "string", "scopes": "array", "redirect_uri": "string" }`
+  - **Response**: `{ "authorization_url": "string", "state": "string", "expires_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **POST /integrations/oauth/callback** - Callback OAuth
+  - **Description**: Procesamiento de callback OAuth
+  - **Request Body**: `{ "provider": "string", "code": "string", "state": "string" }`
+  - **Response**: `{ "access_token": "string", "refresh_token": "string", "expires_in": "number" }`
+  - **Status Codes**: 200, 400, 500
+
+- **GET /integrations/{provider}/profile** - Perfil de integración
+  - **Description**: Obtención de perfil desde proveedor externo
+  - **Parameters**: `provider` (path) - Nombre del proveedor
+  - **Headers**: `Authorization: Bearer xxx`
+  - **Response**: `{ "profile": "object", "connected_at": "datetime" }`
+  - **Status Codes**: 200, 401, 500
+
+#### 8.3 API Gateway Endpoints - Endpoints de API Gateway
+- **GET /gateway/routes** - Listar rutas
+  - **Description**: Listado de rutas configuradas en gateway
+  - **Response**: `{ "routes": "array", "total": "number" }`
+  - **Status Codes**: 200, 500
+
+- **POST /gateway/routes** - Crear ruta
+  - **Description**: Creación de nueva ruta en gateway
+  - **Request Body**: `{ "path": "string", "service": "string", "methods": "array", "middleware": "array" }`
+  - **Response**: `{ "route_id": "string", "created_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **PUT /gateway/routes/{route_id}** - Actualizar ruta
+  - **Description**: Actualización de configuración de ruta
+  - **Parameters**: `route_id` (path) - ID de ruta
+  - **Request Body**: `{ "path": "string", "service": "string", "methods": "array" }`
+  - **Response**: `{ "success": "boolean", "updated_route": "object" }`
+  - **Status Codes**: 200, 400, 404, 500
+
+### 9. DEVELOPMENT API - API DE DESARROLLO
+
+#### 9.1 Testing Endpoints - Endpoints de Pruebas
+- **POST /dev/test/authentication** - Prueba de autenticación
+  - **Description**: Endpoint de prueba para autenticación
+  - **Request Body**: `{ "test_credentials": "object", "test_scenario": "string" }`
+  - **Response**: `{ "test_result": "boolean", "test_details": "object" }`
+  - **Status Codes**: 200, 400, 500
+
+- **POST /dev/test/security** - Prueba de seguridad
+  - **Description**: Endpoint de prueba para seguridad
+  - **Request Body**: `{ "test_payload": "object", "security_test": "string" }`
+  - **Response**: `{ "security_test_result": "boolean", "vulnerabilities": "array" }`
+  - **Status Codes**: 200, 400, 500
+
+- **POST /dev/test/performance** - Prueba de rendimiento
+  - **Description**: Endpoint de prueba de rendimiento
+  - **Request Body**: `{ "test_scenario": "string", "load_parameters": "object" }`
+  - **Response**: `{ "performance_metrics": "object", "test_passed": "boolean" }`
+  - **Status Codes**: 200, 400, 500
+
+#### 9.2 Debugging Endpoints - Endpoints de Depuración
+- **GET /dev/debug/session/{session_id}** - Información de sesión
+  - **Description**: Obtención de información de depuración de sesión
+  - **Parameters**: `session_id` (path) - ID de sesión
+  - **Response**: `{ "session_data": "object", "debug_info": "object" }`
+  - **Status Codes**: 200, 404, 500
+
+- **POST /dev/debug/trace** - Iniciar traza
+  - **Description**: Inicio de traza de depuración
+  - **Request Body**: `{ "trace_type": "string", "trace_parameters": "object" }`
+  - **Response**: `{ "trace_id": "string", "started_at": "datetime" }`
+  - **Status Codes**: 201, 400, 500
+
+- **GET /dev/debug/logs** - Logs de depuración
+  - **Description**: Recuperación de logs de depuración
+  - **Query Parameters**: `level`, `component`, `time_range`
+  - **Response**: `{ "logs": "array", "total": "number", "filtered": "boolean" }`
+  - **Status Codes**: 200, 400, 500
+
+#### 9.3 Health Check Endpoints - Endpoints de Verificación de Salud
+- **GET /health** - Salud general del sistema
+  - **Description**: Verificación de salud general del sistema
+  - **Response**: `{ "status": "healthy|unhealthy", "timestamp": "datetime", "version": "string" }`
+  - **Status Codes**: 200, 503
+
+- **GET /health/database** - Salud de base de datos
+  - **Description**: Verificación de salud de base de datos
+  - **Response**: `{ "status": "healthy|unhealthy", "connection_pool": "object", "response_time": "number" }`
+  - **Status Codes**: 200, 503
+
+- **GET /health/cache** - Salud de cache
+  - **Description**: Verificación de salud de sistema de cache
+  - **Response**: `{ "status": "healthy|unhealthy", "cache_stats": "object", "hit_rate": "number" }`
+  - **Status Codes**: 200, 503
+
+- **GET /health/external-services** - Salud de servicios externos
+  - **Description**: Verificación de salud de servicios externos
+  - **Response**: `{ "services": "object", "overall_status": "healthy|unhealthy" }`
+  - **Status Codes**: 200, 503
+
+### 10. ERROR HANDLING AND RESPONSES - MANEJO DE ERRORES Y RESPUESTAS
+
+#### 10.1 Standard Error Responses - Respuestas de Error Estándar
+- **400 Bad Request** - Solicitud inválida
+  - **Response**: `{ "error": "bad_request", "message": "string", "details": "object" }`
+  - **Description**: La solicitud contiene parámetros inválidos o malformados
+
+- **401 Unauthorized** - No autorizado
+  - **Response**: `{ "error": "unauthorized", "message": "string", "auth_required": "boolean" }`
+  - **Description**: Autenticación requerida o credenciales inválidas
+
+- **403 Forbidden** - Prohibido
+  - **Response**: `{ "error": "forbidden", "message": "string", "required_permissions": "array" }`
+  - **Description**: Permisos insuficientes para acceder al recurso
+
+- **404 Not Found** - No encontrado
+  - **Response**: `{ "error": "not_found", "message": "string", "resource_type": "string" }`
+  - **Description**: El recurso solicitado no existe
+
+- **429 Too Many Requests** - Demasiadas solicitudes
+  - **Response**: `{ "error": "too_many_requests", "message": "string", "retry_after": "number" }`
+  - **Description**: Límite de tasa excedido
+
+- **500 Internal Server Error** - Error interno del servidor
+  - **Response**: `{ "error": "internal_server_error", "message": "string", "request_id": "string" }`
+  - **Description**: Error interno del servidor
+
+#### 10.2 Success Response Formats - Formatos de Respuesta Exitosa
+- **200 OK** - Solicitud exitosa
+  - **Response**: `{ "success": "boolean", "data": "object", "metadata": "object" }`
+  - **Description**: Solicitud procesada exitosamente
+
+- **201 Created** - Recurso creado
+  - **Response**: `{ "success": "boolean", "resource_id": "string", "created_at": "datetime" }`
+  - **Description**: Nuevo recurso creado exitosamente
+
+- **202 Accepted** - Aceptado
+  - **Response**: `{ "success": "boolean", "request_id": "string", "status": "pending|processing" }`
+  - **Description**: Solicitud aceptada para procesamiento asíncrono
+
+- **204 No Content** - Sin contenido
+  - **Response**: (sin cuerpo de respuesta)
+  - **Description**: Solicitud procesada exitosamente sin contenido de respuesta
+
+#### 10.3 Response Headers - Headers de Respuesta
+- **Content-Type**: `application/json` (por defecto)
+- **X-Request-ID**: Identificador único de solicitud
+- **X-Rate-Limit-Remaining**: Solicitudes restantes del límite
+- **X-Rate-Limit-Reset**: Tiempo de reset del límite
+- **Cache-Control**: Directivas de caché
+- **ETag**: Etiqueta de entidad para caché
+- **Last-Modified**: Fecha de última modificación
+- **X-API-Version**: Versión de la API
+- **X-Response-Time**: Tiempo de respuesta en milisegundos
+
+---
+**10197216CKKDG API DOCUMENTATION: COMPREHENSIVE API REFERENCE**
+**COMPLETE API DOCUMENTATION FOR 10197216CKKDG.SOFT DEVELOPMENT**
+**COVERING ALL ENDPOINTS, PARAMETERS, RESPONSES, AND EXAMPLES**
+**DATE: 2026-03-22**
+**SYSTEM: 10197210DRM/10197216LCH**

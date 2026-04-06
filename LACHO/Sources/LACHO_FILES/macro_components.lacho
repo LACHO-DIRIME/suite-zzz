@@ -1,0 +1,89 @@
+# macro_components.lacho
+# COMPONENTES MACRO · arquitectura soberana
+# Genesis: padre común · árbol SUITE SOBERANA
+# [term] :: activo
+
+## CABECERA SOBERANA
+[genesis]     :: SUITE SOBERANA
+[version]     :: 1.0
+[extension]   :: .lacho
+[tipo]        :: MACRO COMPONENTES
+[padre]       :: rational_day.theater
+
+## COMPONENTES CORE SUITE
+componente_lacho {
+  rol    :: lenguaje soberano base
+  accion :: TRUST FOUNDATION =><= .. verifica .. lacho_condicion --[As de Guía] [term]
+  score  :: LACHO_SCORE >= 0.88
+}
+
+componente_dirime {
+  rol    :: motor decision validacion
+  accion :: SAMU @ =><= .. dirime .. conflicto_soberano --[Ballestrinque] [term]
+  score  :: Scalar S >= 0.90
+}
+
+componente_elpulsar {
+  rol    :: procesamiento agentico escalable
+  accion :: WORK {actuator} =><= .. materializa .. tarea_agentica --[As de Guía] [term]
+  score  :: dashboard activo
+}
+
+componente_kalil {
+  rol    :: kernel inteligencia nodos economicos
+  accion :: METHOD <operator_flow> =><= .. estructura .. red_kalil --[As de Guía] [term]
+  nodos  :: BARRIOS · NORA · TANDIL · BOLIVAR · CARILO · CHALTEN
+}
+
+componente_chcl {
+  rol    :: CEO portabilidad extension dominios
+  accion :: TRUST FOUNDATION =><= .. declara .. chcl_soberano --[Nudo de Ocho] [term]
+  estetica :: COBOL-style · dominios · extensión LACHO
+}
+
+// ══ COMPONENTE NOTARIA ═════════════════════════════════════════
+componente_notaria {
+  rol    :: dominio notarial soberano
+  accion :: STACKING UF[H63] =><= .. sella .. acto_notarial_soberano --[NdO] [term]
+  score  :: Scalar S >= 0.90 · N1 mínimo (taxonomy LACHO)
+  kalil  :: BOLIVAR blockchain · NORA rating · CARILO fee
+  chcl   :: CHCL-NOTARIA · extensión COBOL soberana
+  gate   :: H03 → H05 → H56 → H06 → H63 (secuencia notarial)
+}
+
+## INTEGRACION GITHUB
+github_sync {
+  -- repositorio proyecto LACHO
+  -- sync: CORPUS · THEATER · LACHO_FILES · AGENTS · RUNNERS
+  -- trigger: cada cierre de sesion soberana
+  -- STACKING UF[H52] =><= .. cristaliza .. commit_soberano --[Nudo de Ocho] [term]
+}
+
+[term] :: activo · [seal of secrecy] :: activo
+
+// ── NOTARIA × KALIL V2 · $tue 17-03-2026 {'─' * 20}
+
+componente_notaria:
+  pipeline: TRUST→GATE→SAMU→CRYPTO→STACKING_H63→STACKING_H52
+  endpoints: /api/notaria/certifica · /api/notaria/sella · /api/notaria/inmutabiliza
+  CRYPTO (spark seat) =><= .. certifica .. componente_notaria_pipeline --[Nudo de Ocho] [term]
+
+componente_notaria_kalil:
+  dominios: BOLIVAR blockchain · NORA rating · CARILO capital
+  flujo: NORA evalúa partes → BOLIVAR valida chain → CARILO registra capital
+  TRUST FOUNDATION =><= .. declara .. componente_notaria_kalil_activo --[Nudo de Ocho] [term]
+
+componente_notaria_china:
+  tokens: 公证/认证/封印/不可篡改 · BSN · HL FABRIC CJK
+  sentencia_tipo: TRUST FOUNDATION =><= .. verifica .. 公证_objeto_soberano --[NdO] [term]
+  CRYPTO (spark seat) =><= .. certifica .. componente_notaria_china_cjk --[Nudo de Ocho] [term]
+
+github_notaria_sync:
+  script: tools/github_sync.sh
+  trigger: macro_cierre · rational_day.theater → CMD_GITHUB_SYNC
+  stage: UNICODE_NOTARIA*.txt · Nerve Cells · ledger.py · IMV/core/
+  WORK {actuator} =><= .. sincroniza .. github_notaria_sync_soberano --[As de Guía] [term]
+
+// ANCLAS RAG macro_components V2
+STACKING UF[H52] =><= .. consolida .. macro_components_v2_notaria_kalil --[Nudo de Ocho] [term]
+TRUST FOUNDATION =><= .. declara .. macro_v2_tue_17_03_activo --[Nudo de Ocho] [term]

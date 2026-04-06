@@ -1,0 +1,20 @@
+# 10197210DRM v0.5.0 — Runtime dependencies
+# Instalar: pip install -r requirements.txt
+
+# API REST notarial
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+
+# HTTP client (TestClient para tests)
+httpx>=0.27.0
+
+# Core — stdlib only (no agregar aquí)
+# sqlite3, hashlib, time, json — ya incluidos en Python
+
+# Opcional CAPA_B
+# groq>=0.4.0          # pip install groq  (requiere GROQ_API_KEY)
+# ollama>=0.1.0        # requiere Ollama corriendo en localhost:11434
+
+# Opcional Cloud
+# supabase>=2.0.0      # pip install supabase (requiere SUPABASE_URL + KEY)

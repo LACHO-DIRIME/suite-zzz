@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.db
+*.db.backup
+.coverage
+htmlcov/
+IMV/config/api.json
+IMV/config/ollama.json
+.env
+*.env

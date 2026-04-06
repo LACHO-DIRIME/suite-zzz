@@ -1,0 +1,300 @@
+# PRAGMA MIME LIST
+# DSL para programación de macros sobre micro componentes MIME
+# Fecha: 2026-03-24
+
+## ══ PRAGMA DIRECTIVES - MIME HANDLING ══════════════════════════════════
+
+### [PRAGMA:] - DIRECTIVA_PRAGMA
+[PRAGMA:MIME_AUTO_DETECT]        // Detección automática MIME
+[PRAGMA:MIME_FORCE_TYPE]         // Forzar tipo MIME
+[PRAGMA:MIME_VALIDATE]           // Validar MIME
+[PRAGMA:MIME_CONVERT]            // Convertir MIME
+[PRAGMA:MIME_STREAM]             // Streaming MIME
+
+### [MIME:] - MIME_TYPE
+[MIME:TEXT_PLAIN]                // text/plain
+[MIME:TEXT_HTML]                 // text/html
+[MIME:TEXT_CSS]                  // text/css
+[MIME:TEXT_JAVASCRIPT]           // text/javascript
+[MIME:TEXT_XML]                  // text/xml
+[MIME:TEXT_MARKDOWN]             // text/markdown
+[MIME:TEXT_CSV]                  // text/csv
+[MIME:TEXT_JSON]                 // application/json
+[MIME:TEXT_YAML]                 // application/x-yaml
+[MIME:TEXT_TOML]                 // application/toml
+
+### [IMAGE:] - IMAGE_MIME
+[IMAGE:PNG]                      // image/png
+[IMAGE:JPEG]                     // image/jpeg
+[IMAGE:GIF]                      // image/gif
+[IMAGE:SVG]                      // image/svg+xml
+[IMAGE:WEBP]                     // image/webp
+[IMAGE:BMP]                      // image/bmp
+[IMAGE:TIFF]                     // image/tiff
+[IMAGE:ICO]                      // image/x-icon
+[IMAGE:HEIC]                     // image/heic
+[IMAGE:AVIF]                     // image/avif
+
+### [AUDIO:] - AUDIO_MIME
+[AUDIO:MP3]                      // audio/mpeg
+[AUDIO:WAV]                      // audio/wav
+[AUDIO:OGG]                      // audio/ogg
+[AUDIO:FLAC]                     // audio/flac
+[AUDIO:AAC]                      // audio/aac
+[AUDIO:M4A]                      // audio/mp4
+[AUDIO:WEBM]                    // audio/webm
+[AUDIO:OPUS]                     // audio/opus
+[AUDIO:MIDI]                     // audio/midi
+[AUDIO:AIFF]                     // audio/aiff
+
+### [VIDEO:] - VIDEO_MIME
+[VIDEO:MP4]                      // video/mp4
+[VIDEO:WEBM]                     // video/webm
+[VIDEO:OGG]                      // video/ogg
+[VIDEO:AVI]                      // video/x-msvideo
+[VIDEO:MOV]                      // video/quicktime
+[VIDEO:MKV]                      // video/x-matroska
+[VIDEO:FLV]                      // video/x-flv
+[VIDEO:WMV]                      // video/x-ms-wmv
+[VIDEO:M4V]                      // video/x-m4v
+[VIDEO:3GP]                      // video/3gpp
+
+### [APPLICATION:] - APPLICATION_MIME
+[APPLICATION:JSON]              // application/json
+[APPLICATION:XML]               // application/xml
+[APPLICATION:PDF]               // application/pdf
+[APPLICATION:ZIP]              // application/zip
+[APPLICATION:TAR]              // application/x-tar
+[APPLICATION:GZIP]              // application/gzip
+[APPLICATION:RAR]              // application/x-rar-compressed
+[APPLICATION:7Z]                // application/x-7z-compressed
+[APPLICATION:MSWORD]            // application/msword
+[APPLICATION:VND_EXCEL]         // application/vnd.ms-excel
+[APPLICATION:VND_POWERPOINT]    // application/vnd.ms-powerpoint
+[APPLICATION:VND_OPENXML]      // application/vnd.openxmlformats-officedocument
+[APPLICATION:OCTET_STREAM]      // application/octet-stream
+[APPLICATION:JAVA_ARCHIVE]     // application/java-archive
+[APPLICATION:X_SH]              // application/x-sh
+[APPLICATION:X_PYTHON]          // application/x-python
+[APPLICATION:X_PERL]            // application/x-perl
+[APPLICATION:X_RUBY]            // application/x-ruby
+[APPLICATION:X_PHP]             // application/x-php
+[APPLICATION:X_JAVASCRIPT]      // application/x-javascript
+[APPLICATION:X_TYPESCRIPT]      // application/x-typescript
+[APPLICATION:X_GO]               // application/x-go
+[APPLICATION:X_RUST]            // application/x-rust
+[APPLICATION:X_CPP]             // application/x-c++
+[APPLICATION:X_C]               // application/x-c
+[APPLICATION:X_JAVA]            // application/x-java
+[APPLICATION:X_KOTLIN]          // application/x-kotlin
+[APPLICATION:X_SWIFT]           // application/x-swift
+[APPLICATION:X_DART]            // application/x-dart
+
+### [FONT:] - FONT_MIME
+[FONT:WOFF]                      // font/woff
+[FONT:WOFF2]                     // font/woff2
+[FONT:TTF]                       // font/ttf
+[FONT:OTF]                       // font/otf
+[FONT:EOT]                       // application/vnd.ms-fontobject
+[FONT:SFNT]                      // font/sfnt
+
+### [MULTIPART:] - MULTIPART_MIME
+[MULTIPART:FORM_DATA]           // multipart/form-data
+[MULTIPART:MIXED]               // multipart/mixed
+[MULTIPART:ALTERNATIVE]         // multipart/alternative
+[MULTIPART:RELATED]             // multipart/related
+[MULTIPART:DIGEST]              // multipart/digest
+[MULTIPART:PARALLEL]            // multipart/parallel
+[MULTIPART:ENCRYPTED]           // multipart/encrypted
+[MULTIPART:SIGNED]              // multipart/signed
+
+### [MESSAGE:] - MESSAGE_MIME
+[MESSAGE:RFC822]                 // message/rfc822
+[MESSAGE:HTTP]                   // message/http
+[MESSAGE:DELIVERY_STATUS]        // message/delivery-status
+[MESSAGE:DISPOSITION_NOTIFICATION] // message/disposition-notification
+[MESSAGE:EXTERNAL_BODY]         // message/external-body
+[MESSAGE:NEWS]                  // message/news
+[MESSAGE:PARTIAL]               // message/partial
+
+### [MODEL:] - MODEL_MIME
+[MODEL:VRML]                     // model/vrml
+[MODEL:MESH]                     // model/mesh
+[MODEL:STL]                      // model/stl
+[MODEL:OBJ]                      // model/obj
+[MODEL:COLLADA]                  // model/vnd.collada+xml
+[MODEL:GLTF]                     // model/gltf+json
+[MODEL:GLTF_BINARY]              // model/gltf-binary
+
+### [CHEMICAL:] - CHEMICAL_MIME
+[CHEMICAL:SMILES]                // chemical/x-smiles
+[CHEMICAL:CML]                   // chemical/x-cml
+[CHEMICAL:MOL]                   // chemical/x-mol
+[CHEMICAL:PDB]                   // chemical/x-pdb
+[CHEMICAL:SDF]                   // chemical/x-sdf
+[CHEMICAL:RXN]                   // chemical/x-rxn
+[CHEMICAL:JCAMP]                 // chemical/x-jcamp-dx
+
+## ══ PRAGMA PROCESSING DIRECTIVES ══════════════════════════════════
+
+### [PROCESS:] - PROCESAMIENTO_PRAGMA
+[PROCESS:PARSE_HEADER]           // Parsear header MIME
+[PROCESS:EXTRACT_BOUNDARY]       // Extraer boundary
+[PROCESS:DECODE_CONTENT]         // Decodificar contenido
+[PROCESS:VALIDATE_TYPE]          // Validar tipo
+[PROCESS:CONVERT_ENCODING]       // Convertir encoding
+
+### [ENCODE:] - CODIFICACIÓN_PRAGMA
+[ENCODE:BASE64]                  // Base64 encoding
+[ENCODE:QUOTED_PRINTABLE]        // Quoted-printable
+[ENCODE:BINARY]                  // Binary
+[ENCODE:UTF8]                    // UTF-8
+[ENCODE:UTF16]                   // UTF-16
+[ENCODE:ASCII]                   // ASCII
+[ENCODE:LATIN1]                  // Latin-1
+[ENCODE:CP1252]                  // CP1252
+
+### [DECODE:] - DECODIFICACIÓN_PRAGMA
+[DECODE:BASE64]                  // Base64 decoding
+[DECODE:QUOTED_PRINTABLE]        // Quoted-printable decoding
+[DECODE:BINARY]                  // Binary decoding
+[DECODE:UTF8]                    // UTF-8 decoding
+[DECODE:UTF16]                   // UTF-16 decoding
+[DECODE:ASCII]                   // ASCII decoding
+[DECODE:LATIN1]                  // Latin-1 decoding
+[DECODE:CP1252]                  // CP1252 decoding
+
+## ══ PRAGMA VALIDATION DIRECTIVES ══════════════════════════════════
+
+### [VALIDATE:] - VALIDACIÓN_PRAGMA
+[VALIDATE:CONTENT_TYPE]          // Validar content-type
+[VALIDATE:CONTENT_LENGTH]        // Validar content-length
+[VALIDATE:CHARSET]               // Validar charset
+[VALIDATE:BOUNDARY]              // Validar boundary
+[VALIDATE:ENCODING]              // Validar encoding
+
+### [CHECK:] - VERIFICACIÓN_PRAGMA
+[CHECK:MAGIC_BYTES]              // Verificar magic bytes
+[CHECK:FILE_EXTENSION]           // Verificar extensión archivo
+[CHECK:SIGNATURE]                // Verificar firma
+[CHECK:HEADER]                   // Verificar header
+[CHECK:TRAILER]                  // Verificar trailer
+
+### [SECURE:] - SEGURIDAD_PRAGMA
+[SECURE:SCAN_MALWARE]            // Escanear malware
+[SECURE:VALIDATE_SIGNATURE]      // Validar firma
+[SECURE:CHECK_PERMISSIONS]        // Verificar permisos
+[SECURE:SANITIZE_PATH]           // Sanitizar ruta
+[SECURE:ESCAPE_CONTENT]          // Escapar contenido
+
+## ══ PRAGMA TRANSFORMATION DIRECTIVES ══════════════════════════════════
+
+### [TRANSFORM:] - TRANSFORMACIÓN_PRAGMA
+[TRANSFORM:RESIZE_IMAGE]         // Redimensionar imagen
+[TRANSFORM:COMPRESS_IMAGE]       // Comprimir imagen
+[TRANSFORM:CONVERT_FORMAT]       // Convertir formato
+[TRANSFORM:OPTIMIZE_SIZE]         // Optimizar tamaño
+[TRANSFORM:EXTRACT_METADATA]      // Extraer metadatos
+
+### [OPTIMIZE:] - OPTIMIZACIÓN_PRAGMA
+[OPTIMIZE:MINIFY]                // Minificar
+[OPTIMIZE:COMPRESS]              // Comprimir
+[OPTIMIZE:CACHE]                 // Cache
+[OPTIMIZE:LAZY_LOAD]             // Lazy load
+[OPTIMIZE:STREAM]                // Stream
+
+### [ENHANCE:] - MEJORA_PRAGMA
+[ENHANCE:UPSCALE]                // Upscale
+[ENHANCE:DENOISE]                // Denoise
+[ENHANCE:SHARPEN]                // Sharpen
+[ENHANCE:COLOR_CORRECT]          // Corregir color
+[ENHANCE:BRIGHTNESS_ADJUST]      // Ajustar brillo
+
+## ══ PRAGMA STREAMING DIRECTIVES ══════════════════════════════════
+
+### [STREAM:] - STREAMING_PRAGMA
+[STREAM:CHUNKED]                 // Transferencia chunked
+[STREAM:PROGRESSIVE]             // Progresiva
+[STREAM:BUFFERED]                // Bufferizada
+[STREAM:NON_BUFFERED]            // No bufferizada
+[STREAM:ASYNC]                   // Asíncrona
+
+### [BUFFER:] - BUFFER_PRAGMA
+[BUFFER:SIZE]                    // Tamaño buffer
+[BUFFER:FLUSH]                   // Flush buffer
+[BUFFER:REFILL]                  // Refill buffer
+[BUFFER:OVERFLOW]                // Overflow buffer
+[BUFFER:UNDERFLOW]               // Underflow buffer
+
+### [THROTTLE:] - THROTTLING_PRAGMA
+[THROTTLE:RATE_LIMIT]            // Límite tasa
+[THROTTLE:BANDWIDTH]             // Ancho banda
+[THROTTLE:CONNECTIONS]           // Conexiones
+[THROTTLE:REQUESTS]              // Solicitudes
+[THROTTLE:DATA]                  // Datos
+
+## ══ PRAGMA CACHE DIRECTIVES ═══════════════════════════════════════════
+
+### [CACHE:] - CACHE_PRAGMA
+[CACHE:PUBLIC]                   // Cache público
+[CACHE:PRIVATE]                  // Cache privado
+[CACHE:NO_CACHE]                 // No cache
+[CACHE:NO_STORE]                 // No store
+[CACHE:MUST_REVALIDATE]          // Must revalidate
+
+### [EXPIRE:] - EXPIRACIÓN_PRAGMA
+[EXPIRE:MAX_AGE]                 // Max-age
+[EXPIRE:EXPIRES]                 // Expires
+[EXPIRE:ETAG]                    // ETag
+[EXPIRE:LAST_MODIFIED]           // Last-Modified
+[EXPIRE:VARY]                    // Vary
+
+### [STORAGE:] - ALMACENAMIENTO_PRAGMA
+[STORAGE:MEMORY]                 // Memoria
+[STORAGE:DISK]                   // Disco
+[STORAGE:DISTRIBUTED]            // Distribuido
+[STORAGE:PERSISTENT]             // Persistente
+[STORAGE:VOLATILE]               // Volátil
+
+## ══ PRAGMA ERROR HANDLING ═══════════════════════════════════════════
+
+### [ERROR:] - ERROR_PRAGMA
+[ERROR:INVALID_TYPE]             // Tipo inválido
+[ERROR:UNSUPPORTED_FORMAT]       // Formato no soportado
+[ERROR:CORRUPTED_FILE]           // Archivo corrupto
+[ERROR:SIZE_EXCEEDED]            // Tamaño excedido
+[ERROR:PERMISSION_DENIED]        // Permiso denegado
+
+### [RECOVER:] - RECUPERACIÓN_PRAGMA
+[RECOVER:RETRY]                  // Reintentar
+[RECOVER:FALLBACK]               // Fallback
+[RECOVER:ALTERNATIVE]            // Alternativa
+[RECOVER:GRACEFUL_DEGRADATION]   // Degradación graceful
+[RECOVER:PARTIAL_CONTENT]        // Contenido parcial
+
+### [LOG:] - LOG_PRAGMA
+[LOG:ERROR]                      // Log error
+[LOG:WARNING]                    // Log warning
+[LOG:INFO]                       // Log info
+[LOG:DEBUG]                      // Log debug
+[LOG:TRACE]                      // Log trace
+
+## ══ META-COMANDOS PRAGMA ═══════════════════════════════════════════
+
+### [META:] - META_PRAGMA
+[META:VERSION]                   // Versión pragma
+[META:AUTHOR]                    // Autor pragma
+[META:LICENSE]                   // Licencia pragma
+[META:DESCRIPTION]               // Descripción pragma
+[META:KEYWORDS]                  // Keywords pragma
+
+### [CONFIG:] - CONFIGURACIÓN_PRAGMA
+[CONFIG:DEFAULT_TYPE]            // Tipo default
+[CONFIG:FALLBACK_TYPE]           // Tipo fallback
+[CONFIG:STRICT_MODE]              // Modo estricto
+[CONFIG:LENIENT_MODE]            // Modo laxo
+[CONFIG:AUTO_DETECT]             // Auto-detectar
+
+---
+*Pragma MIME List para DSL de procesamiento de tipos MIME*
+*Versión 1.0 - 2026-03-24*

@@ -1,0 +1,103 @@
+{
+  "lang_id": "LACHO",
+  "version": "1.0",
+  "description": "LACHO sovereign language — DIRIME/IMV grammar",
+  "start_rule": "SENTENCE",
+
+  "keywords": [
+    "TRUST", "SAMU", "CRYPTO", "GATE",
+    "STACKING", "WORK", "SOCIAL", "METHOD", "ACTIVITY",
+    "COGNITIVO", "THEATER", "RUNNER", "KALIL"
+  ],
+
+  "operators": [
+    "=><=" , "=>", "<=", "--[", "]",
+    "!!", "∩", "≡", "::=", "⟷", "⊢", "⟲", "@"
+  ],
+
+  "delimiters": ["[", "]", "(", ")", "{", "}", "/*", "*/", "//"],
+
+  "knot_types": [
+    "As de Guía",
+    "Ballestrinque",
+    "⊗",
+    "Corredizo"
+  ],
+
+  "libraries": {
+    "TRUST":    { "scalar_min": 0.88, "hexagram_range": "H01-H08"  },
+    "SAMU":     { "scalar_min": 0.88, "hexagram_range": "H09-H16"  },
+    "CRYPTO":   { "scalar_min": 0.88, "hexagram_range": "H17-H24"  },
+    "GATE":     { "scalar_min": 0.88, "hexagram_range": "H25-H32"  },
+    "STACKING": { "scalar_min": 0.88, "hexagram_range": "H33-H40"  },
+    "WORK":     { "scalar_min": 0.88, "hexagram_range": "H41-H48"  },
+    "SOCIAL":   { "scalar_min": 0.88, "hexagram_range": "H49-H56"  },
+    "METHOD":   { "scalar_min": 0.88, "hexagram_range": "H57-H60"  },
+    "ACTIVITY": { "scalar_min": 0.88, "hexagram_range": "H61-H64"  }
+  },
+
+  "rules": [
+    {
+      "name": "SENTENCE",
+      "pattern": ["LIBRARY", "SUBJECT", "BIND", "VERB", "OBJECT", "KNOT", "TERM"],
+      "optional": [],
+      "repeatable": false,
+      "slot_count": 6,
+      "description": "Canonical LACHO sentence — 6 mandatory slots + TERM"
+    },
+    {
+      "name": "LIBRARY",
+      "pattern": ["KEYWORD"],
+      "optional": [],
+      "repeatable": false,
+      "description": "One of the 9 sovereign libraries"
+    },
+    {
+      "name": "BIND",
+      "pattern": ["=><="],
+      "optional": [],
+      "repeatable": false,
+      "description": "Sovereign binding operator — separates subject from verb"
+    },
+    {
+      "name": "KNOT",
+      "pattern": ["--[", "KNOT_TYPE", "]"],
+      "optional": [],
+      "repeatable": false,
+      "description": "Knot type qualifier"
+    },
+    {
+      "name": "TERM",
+      "pattern": ["[", "IDENTIFIER", "]"],
+      "optional": [],
+      "repeatable": false,
+      "description": "Active sovereign term — required for sentence to execute"
+    },
+    {
+      "name": "ABORT",
+      "pattern": ["!!", "Abort", "!!"],
+      "optional": ["--", "--", "IDENTIFIER"],
+      "repeatable": false,
+      "description": "Abort gate — halts execution, optional error hexagram"
+    },
+    {
+      "name": "CONV_DEF",
+      "pattern": ["IDENTIFIER", "::=", "EXPRESSION"],
+      "optional": [],
+      "repeatable": false,
+      "description": "CONV notation definition statement"
+    }
+  ],
+
+  "validation_rules": [
+    { "id": "V1", "desc": "Input is not empty" },
+    { "id": "V2", "desc": "No lexer errors" },
+    { "id": "V3", "desc": "Token count >= 6" },
+    { "id": "V4", "desc": "First token is a valid LIBRARY keyword" },
+    { "id": "V5", "desc": "BIND operator =><=  is present" },
+    { "id": "V6", "desc": "TERM [identifier] is present and non-empty" },
+    { "id": "V7", "desc": "KNOT --[...] is present" },
+    { "id": "V8", "desc": "Parser produces valid AST with no errors" },
+    { "id": "V9", "desc": "Scalar hint computed from rule coverage" }
+  ]
+}

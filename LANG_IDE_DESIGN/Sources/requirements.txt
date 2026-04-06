@@ -1,0 +1,20 @@
+# LANG DESIGN IDE v0.1.0 — requirements.txt
+# Phase 1 — minimal dependencies, Python stdlib only for core
+# Add here only when strictly needed
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Linting / formatting
+ruff>=0.3.0
+black>=24.0.0
+
+# Type checking (optional but recommended)
+mypy>=1.8.0
+
+# Phase 2+ (do not install yet)
+# faiss-cpu>=1.7.4       # vector search for INDEX_CODE axis
+# networkx>=3.2.0        # graph tools for SCAN_GRAPH axis
+# cryptography>=42.0.0   # for SECURITY/auth module
+# sqlalchemy>=2.0.0      # for persistent index storage

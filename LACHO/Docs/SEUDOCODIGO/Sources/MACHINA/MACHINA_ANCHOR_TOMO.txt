@@ -1,0 +1,823 @@
+primer: [A]/ultimo[SALIDO]
+ultimo:[A]/primer[ACCESO]
+primero salido[SALIDO] por [A]/ultimo entrado[ACCESO] para [A]
+
+primer: [ACCESO]/ultimo[A]
+ultimo:[ACCESO]/primer[ACRONOMICA]
+primero salido[A] por [ACCESO]/ultimo entrado[ACRONOMICA] para [ACCESO]
+
+primer: [ACRONOMICA]/ultimo[ACCESO]
+ultimo:[ACRONOMICA]/primer[AMISTOSO]
+primero salido[ACCESO] por [ACRONOMICA]/ultimo entrado[AMISTOSO] para [ACRONOMICA]
+
+primer: [AMISTOSO]/ultimo[ACRONOMICA]
+ultimo:[AMISTOSO]/primer[APARTADO]
+primero salido[ACRONOMICA] por [AMISTOSO]/ultimo entrado[APARTADO] para [AMISTOSO]
+
+primer: [APARTADO]/ultimo[AMISTOSO]
+ultimo:[APARTADO]/primer[ARTIFICIAL]
+primero salido[AMISTOSO] por [APARTADO]/ultimo entrado[ARTIFICIAL] para [APARTADO]
+
+primer: [ARTIFICIAL]/ultimo[APARTADO]
+ultimo:[ARTIFICIAL]/primer[AXEPTICOS]
+primero salido[APARTADO] por [ARTIFICIAL]/ultimo entrado[AXEPTICOS] para [ARTIFICIAL]
+
+primer: [AXEPTICOS]/ultimo[ARTIFICIAL]
+ultimo:[AXEPTICOS]/primer[BLANDO]
+primero salido[ARTIFICIAL] por [AXEPTICOS]/ultimo entrado[BLANDO] para [AXEPTICOS]
+
+primer: [BLANDO]/ultimo[AXEPTICOS]
+ultimo:[BLANDO]/primer[BUSQUEDA]
+primero salido[AXEPTICOS] por [BLANDO]/ultimo entrado[BUSQUEDA] para [BLANDO]
+
+primer: [BUSQUEDA]/ultimo[BLANDO]
+ultimo:[BUSQUEDA]/primer[CADENAS]
+primero salido[BLANDO] por [BUSQUEDA]/ultimo entrado[CADENAS] para [BUSQUEDA]
+
+primer: [CADENAS]/ultimo[BUSQUEDA]
+ultimo:[CADENAS]/primer[CAPA]
+primero salido[BUSQUEDA] por [CADENAS]/ultimo entrado[CAPA] para [CADENAS]
+
+primer: [CAPA]/ultimo[CADENAS]
+ultimo:[CAPA]/primer[CARA]
+primero salido[CADENAS] por [CAPA]/ultimo entrado[CARA] para [CAPA]
+
+primer: [CARA]/ultimo[CAPA]
+ultimo:[CARA]/primer[CARACTER]
+primero salido[CAPA] por [CARA]/ultimo entrado[CARACTER] para [CARA]
+
+primer: [CARACTER]/ultimo[CARA]
+ultimo:[CARACTER]/primer[CARACTERISTICA]
+primero salido[CARA] por [CARACTER]/ultimo entrado[CARACTERISTICA] para [CARACTER]
+
+primer: [CARACTERISTICA]/ultimo[CARACTER]
+ultimo:[CARACTERISTICA]/primer[CARACTERIZABLE]
+primero salido[CARACTER] por [CARACTERISTICA]/ultimo entrado[CARACTERIZABLE] para [CARACTERISTICA]
+
+primer: [CARACTERIZABLE]/ultimo[CARACTERISTICA]
+ultimo:[CARACTERIZABLE]/primer[CARACTERIZADOR]
+primero salido[CARACTERISTICA] por [CARACTERIZABLE]/ultimo entrado[CARACTERIZADOR] para [CARACTERIZABLE]
+
+primer: [CARACTERIZADOR]/ultimo[CARACTERIZABLE]
+ultimo:[CARACTERIZADOR]/primer[CARGA]
+primero salido[CARACTERIZABLE] por [CARACTERIZADOR]/ultimo entrado[CARGA] para [CARACTERIZADOR]
+
+primer: [CARGA]/ultimo[CARACTERIZADOR]
+ultimo:[CARGA]/primer[COMPU]
+primero salido[CARACTERIZADOR] por [CARGA]/ultimo entrado[COMPU] para [CARGA]
+
+primer: [COMPU]/ultimo[CARGA]
+ultimo:[COMPU]/primer[COMPUTABLE]
+primero salido[CARGA] por [COMPU]/ultimo entrado[COMPUTABLE] para [COMPU]
+
+primer: [COMPUTABLE]/ultimo[COMPU]
+ultimo:[COMPUTABLE]/primer[COMPUTACION]
+primero salido[COMPU] por [COMPUTABLE]/ultimo entrado[COMPUTACION] para [COMPUTABLE]
+
+primer: [COMPUTACION]/ultimo[COMPUTABLE]
+ultimo:[COMPUTACION]/primer[COMPUTADORA]
+primero salido[COMPUTABLE] por [COMPUTACION]/ultimo entrado[COMPUTADORA] para [COMPUTACION]
+
+primer: [COMPUTADORA]/ultimo[COMPUTACION]
+ultimo:[COMPUTADORA]/primer[COMPUTO]
+primero salido[COMPUTACION] por [COMPUTADORA]/ultimo entrado[COMPUTO] para [COMPUTADORA]
+
+primer: [COMPUTO]/ultimo[COMPUTADORA]
+ultimo:[COMPUTO]/primer[CONDUCTIVO]
+primero salido[COMPUTADORA] por [COMPUTO]/ultimo entrado[CONDUCTIVO] para [COMPUTO]
+
+primer: [CONDUCTIVO]/ultimo[COMPUTO]
+ultimo:[CONDUCTIVO]/primer[CONSOLIDACION]
+primero salido[COMPUTO] por [CONDUCTIVO]/ultimo entrado[CONSOLIDACION] para [CONDUCTIVO]
+
+primer: [CONSOLIDACION]/ultimo[CONDUCTIVO]
+ultimo:[CONSOLIDACION]/primer[CONSOLIDAD]
+primero salido[CONDUCTIVO] por [CONSOLIDACION]/ultimo entrado[CONSOLIDAD] para [CONSOLIDACION]
+
+primer: [CONSOLIDAD]/ultimo[CONSOLIDACION]
+ultimo:[CONSOLIDAD]/primer[CONSOLIDADO]
+primero salido[CONSOLIDACION] por [CONSOLIDAD]/ultimo entrado[CONSOLIDADO] para [CONSOLIDAD]
+
+primer: [CONSOLIDADO]/ultimo[CONSOLIDAD]
+ultimo:[CONSOLIDADO]/primer[CONSOLIDADOR]
+primero salido[CONSOLIDAD] por [CONSOLIDADO]/ultimo entrado[CONSOLIDADOR] para [CONSOLIDADO]
+
+primer: [CONSOLIDADOR]/ultimo[CONSOLIDADO]
+ultimo:[CONSOLIDADOR]/primer[CONSOLIDAMIENTACION]
+primero salido[CONSOLIDADO] por [CONSOLIDADOR]/ultimo entrado[CONSOLIDAMIENTACION] para [CONSOLIDADOR]
+
+primer: [CONSOLIDAMIENTACION]/ultimo[CONSOLIDADOR]
+ultimo:[CONSOLIDAMIENTACION]/primer[CONSOLIDAMIENTO]
+primero salido[CONSOLIDADOR] por [CONSOLIDAMIENTACION]/ultimo entrado[CONSOLIDAMIENTO] para [CONSOLIDAMIENTACION]
+
+primer: [CONSOLIDAMIENTO]/ultimo[CONSOLIDAMIENTACION]
+ultimo:[CONSOLIDAMIENTO]/primer[CONSOLIDANTE]
+primero salido[CONSOLIDAMIENTACION] por [CONSOLIDAMIENTO]/ultimo entrado[CONSOLIDANTE] para [CONSOLIDAMIENTO]
+
+primer: [CONSOLIDANTE]/ultimo[CONSOLIDAMIENTO]
+ultimo:[CONSOLIDANTE]/primer[CONSOLIDISTA]
+primero salido[CONSOLIDAMIENTO] por [CONSOLIDANTE]/ultimo entrado[CONSOLIDISTA] para [CONSOLIDANTE]
+
+primer: [CONSOLIDISTA]/ultimo[CONSOLIDANTE]
+ultimo:[CONSOLIDISTA]/primer[CONSUL]
+primero salido[CONSOLIDANTE] por [CONSOLIDISTA]/ultimo entrado[CONSUL] para [CONSOLIDISTA]
+
+primer: [CONSUL]/ultimo[CONSOLIDISTA]
+ultimo:[CONSUL]/primer[CONSULADO]
+primero salido[CONSOLIDISTA] por [CONSUL]/ultimo entrado[CONSULADO] para [CONSUL]
+
+primer: [CONSULADO]/ultimo[CONSUL]
+ultimo:[CONSULADO]/primer[CONSULTA]
+primero salido[CONSUL] por [CONSULADO]/ultimo entrado[CONSULTA] para [CONSULADO]
+
+primer: [CONSULTA]/ultimo[CONSULADO]
+ultimo:[CONSULTA]/primer[CONSULTANTE]
+primero salido[CONSULADO] por [CONSULTA]/ultimo entrado[CONSULTANTE] para [CONSULTA]
+
+primer: [CONSULTANTE]/ultimo[CONSULTA]
+ultimo:[CONSULTANTE]/primer[CREACION]
+primero salido[CONSULTA] por [CONSULTANTE]/ultimo entrado[CREACION] para [CONSULTANTE]
+
+primer: [CREACION]/ultimo[CONSULTANTE]
+ultimo:[CREACION]/primer[CREDITO]
+primero salido[CONSULTANTE] por [CREACION]/ultimo entrado[CREDITO] para [CREACION]
+
+primer: [CREDITO]/ultimo[CREACION]
+ultimo:[CREDITO]/primer[DATA]
+primero salido[CREACION] por [CREDITO]/ultimo entrado[DATA] para [CREDITO]
+
+primer: [DATA]/ultimo[CREDITO]
+ultimo:[DATA]/primer[DATACION]
+primero salido[CREDITO] por [DATA]/ultimo entrado[DATACION] para [DATA]
+
+primer: [DATACION]/ultimo[DATA]
+ultimo:[DATACION]/primer[DATADO]
+primero salido[DATA] por [DATACION]/ultimo entrado[DATADO] para [DATACION]
+
+primer: [DATADO]/ultimo[DATACION]
+ultimo:[DATADO]/primer[DATAJE]
+primero salido[DATACION] por [DATADO]/ultimo entrado[DATAJE] para [DATADO]
+
+primer: [DATAJE]/ultimo[DATADO]
+ultimo:[DATAJE]/primer[DATAMIENTO]
+primero salido[DATADO] por [DATAJE]/ultimo entrado[DATAMIENTO] para [DATAJE]
+
+primer: [DATAMIENTO]/ultimo[DATAJE]
+ultimo:[DATAMIENTO]/primer[DATO]
+primero salido[DATAJE] por [DATAMIENTO]/ultimo entrado[DATO] para [DATAMIENTO]
+
+primer: [DATO]/ultimo[DATAMIENTO]
+ultimo:[DATO]/primer[DATOS]
+primero salido[DATAMIENTO] por [DATO]/ultimo entrado[DATOS] para [DATO]
+
+primer: [DATOS]/ultimo[DATO]
+ultimo:[DATOS]/primer[DE]
+primero salido[DATO] por [DATOS]/ultimo entrado[DE] para [DATOS]
+
+primer: [DE]/ultimo[DATOS]
+ultimo:[DE]/primer[DECLARATIVO]
+primero salido[DATOS] por [DE]/ultimo entrado[DECLARATIVO] para [DE]
+
+primer: [DECLARATIVO]/ultimo[DE]
+ultimo:[DECLARATIVO]/primer[DEL]
+primero salido[DE] por [DECLARATIVO]/ultimo entrado[DEL] para [DECLARATIVO]
+
+primer: [DEL]/ultimo[DECLARATIVO]
+ultimo:[DEL]/primer[DISPOSITVO]
+primero salido[DECLARATIVO] por [DEL]/ultimo entrado[DISPOSITVO] para [DEL]
+
+primer: [DISPOSITVO]/ultimo[DEL]
+ultimo:[DISPOSITVO]/primer[DISPOSTIVO]
+primero salido[DEL] por [DISPOSITVO]/ultimo entrado[DISPOSTIVO] para [DISPOSITVO]
+
+primer: [DISPOSTIVO]/ultimo[DISPOSITVO]
+ultimo:[DISPOSTIVO]/primer[ECONOMIA]
+primero salido[DISPOSITVO] por [DISPOSTIVO]/ultimo entrado[ECONOMIA] para [DISPOSTIVO]
+
+primer: [ECONOMIA]/ultimo[DISPOSTIVO]
+ultimo:[ECONOMIA]/primer[ECONOMICO]
+primero salido[DISPOSTIVO] por [ECONOMIA]/ultimo entrado[ECONOMICO] para [ECONOMIA]
+
+primer: [ECONOMICO]/ultimo[ECONOMIA]
+ultimo:[ECONOMICO]/primer[ECONOMISTA]
+primero salido[ECONOMIA] por [ECONOMICO]/ultimo entrado[ECONOMISTA] para [ECONOMICO]
+
+primer: [ECONOMISTA]/ultimo[ECONOMICO]
+ultimo:[ECONOMISTA]/primer[EGO]
+primero salido[ECONOMICO] por [ECONOMISTA]/ultimo entrado[EGO] para [ECONOMISTA]
+
+primer: [EGO]/ultimo[ECONOMISTA]
+ultimo:[EGO]/primer[EL]
+primero salido[ECONOMISTA] por [EGO]/ultimo entrado[EL] para [EGO]
+
+primer: [EL]/ultimo[EGO]
+ultimo:[EL]/primer[EN]
+primero salido[EGO] por [EL]/ultimo entrado[EN] para [EL]
+
+primer: [EN]/ultimo[EL]
+ultimo:[EN]/primer[ETIQUETA]
+primero salido[EL] por [EN]/ultimo entrado[ETIQUETA] para [EN]
+
+primer: [ETIQUETA]/ultimo[EN]
+ultimo:[ETIQUETA]/primer[EXISTE]
+primero salido[EN] por [ETIQUETA]/ultimo entrado[EXISTE] para [ETIQUETA]
+
+primer: [EXISTE]/ultimo[ETIQUETA]
+ultimo:[EXISTE]/primer[EXTRAIBLE]
+primero salido[ETIQUETA] por [EXISTE]/ultimo entrado[EXTRAIBLE] para [EXISTE]
+
+primer: [EXTRAIBLE]/ultimo[EXISTE]
+ultimo:[EXTRAIBLE]/primer[FACETADO]
+primero salido[EXISTE] por [EXTRAIBLE]/ultimo entrado[FACETADO] para [EXTRAIBLE]
+
+primer: [FACETADO]/ultimo[EXTRAIBLE]
+ultimo:[FACETADO]/primer[FACETADOR]
+primero salido[EXTRAIBLE] por [FACETADO]/ultimo entrado[FACETADOR] para [FACETADO]
+
+primer: [FACETADOR]/ultimo[FACETADO]
+ultimo:[FACETADOR]/primer[FACETISMO]
+primero salido[FACETADO] por [FACETADOR]/ultimo entrado[FACETISMO] para [FACETADOR]
+
+primer: [FACETISMO]/ultimo[FACETADOR]
+ultimo:[FACETISMO]/primer[FASE]
+primero salido[FACETADOR] por [FACETISMO]/ultimo entrado[FASE] para [FACETISMO]
+
+primer: [FASE]/ultimo[FACETISMO]
+ultimo:[FASE]/primer[FAZ]
+primero salido[FACETISMO] por [FASE]/ultimo entrado[FAZ] para [FASE]
+
+primer: [FAZ]/ultimo[FASE]
+ultimo:[FAZ]/primer[FI]
+primero salido[FASE] por [FAZ]/ultimo entrado[FI] para [FAZ]
+
+primer: [FI]/ultimo[FAZ]
+ultimo:[FI]/primer[FIABLE]
+primero salido[FAZ] por [FI]/ultimo entrado[FIABLE] para [FI]
+
+primer: [FIABLE]/ultimo[FI]
+ultimo:[FIABLE]/primer[FINAL]
+primero salido[FI] por [FIABLE]/ultimo entrado[FINAL] para [FIABLE]
+
+primer: [FINAL]/ultimo[FIABLE]
+ultimo:[FINAL]/primer[FINANCIERA]
+primero salido[FIABLE] por [FINAL]/ultimo entrado[FINANCIERA] para [FINAL]
+
+primer: [FINANCIERA]/ultimo[FINAL]
+ultimo:[FINANCIERA]/primer[FO]
+primero salido[FINAL] por [FINANCIERA]/ultimo entrado[FO] para [FINANCIERA]
+
+primer: [FO]/ultimo[FINANCIERA]
+ultimo:[FO]/primer[FORMAL]
+primero salido[FINANCIERA] por [FO]/ultimo entrado[FORMAL] para [FO]
+
+primer: [FORMAL]/ultimo[FO]
+ultimo:[FORMAL]/primer[FORMANTE]
+primero salido[FO] por [FORMAL]/ultimo entrado[FORMANTE] para [FORMAL]
+
+primer: [FORMANTE]/ultimo[FORMAL]
+ultimo:[FORMANTE]/primer[FUENTES]
+primero salido[FORMAL] por [FORMANTE]/ultimo entrado[FUENTES] para [FORMANTE]
+
+primer: [FUENTES]/ultimo[FORMANTE]
+ultimo:[FUENTES]/primer[FUNCIONAL]
+primero salido[FORMANTE] por [FUENTES]/ultimo entrado[FUNCIONAL] para [FUENTES]
+
+primer: [FUNCIONAL]/ultimo[FUENTES]
+ultimo:[FUNCIONAL]/primer[GRAMATICAL]
+primero salido[FUENTES] por [FUNCIONAL]/ultimo entrado[GRAMATICAL] para [FUNCIONAL]
+
+primer: [GRAMATICAL]/ultimo[FUNCIONAL]
+ultimo:[GRAMATICAL]/primer[HACIA]
+primero salido[FUNCIONAL] por [GRAMATICAL]/ultimo entrado[HACIA] para [GRAMATICAL]
+
+primer: [HACIA]/ultimo[GRAMATICAL]
+ultimo:[HACIA]/primer[HAY]
+primero salido[GRAMATICAL] por [HACIA]/ultimo entrado[HAY] para [HACIA]
+
+primer: [HAY]/ultimo[HACIA]
+ultimo:[HAY]/primer[HECHOS]
+primero salido[HACIA] por [HAY]/ultimo entrado[HECHOS] para [HAY]
+
+primer: [HECHOS]/ultimo[HAY]
+ultimo:[HECHOS]/primer[HISTORIAL]
+primero salido[HAY] por [HECHOS]/ultimo entrado[HISTORIAL] para [HECHOS]
+
+primer: [HISTORIAL]/ultimo[HECHOS]
+ultimo:[HISTORIAL]/primer[IDIOMATICA]
+primero salido[HECHOS] por [HISTORIAL]/ultimo entrado[IDIOMATICA] para [HISTORIAL]
+
+primer: [IDIOMATICA]/ultimo[HISTORIAL]
+ultimo:[IDIOMATICA]/primer[IMPERATIVO]
+primero salido[HISTORIAL] por [IDIOMATICA]/ultimo entrado[IMPERATIVO] para [IDIOMATICA]
+
+primer: [IMPERATIVO]/ultimo[IDIOMATICA]
+ultimo:[IMPERATIVO]/primer[INDEXABLE]
+primero salido[IDIOMATICA] por [IMPERATIVO]/ultimo entrado[INDEXABLE] para [IMPERATIVO]
+
+primer: [INDEXABLE]/ultimo[IMPERATIVO]
+ultimo:[INDEXABLE]/primer[INFORMACION]
+primero salido[IMPERATIVO] por [INDEXABLE]/ultimo entrado[INFORMACION] para [INDEXABLE]
+
+primer: [INFORMACION]/ultimo[INDEXABLE]
+ultimo:[INFORMACION]/primer[INFORMADOR]
+primero salido[INDEXABLE] por [INFORMACION]/ultimo entrado[INFORMADOR] para [INFORMACION]
+
+primer: [INFORMADOR]/ultimo[INFORMACION]
+ultimo:[INFORMADOR]/primer[INFORMANTE]
+primero salido[INFORMACION] por [INFORMADOR]/ultimo entrado[INFORMANTE] para [INFORMADOR]
+
+primer: [INFORMANTE]/ultimo[INFORMADOR]
+ultimo:[INFORMANTE]/primer[INFORMATICA]
+primero salido[INFORMADOR] por [INFORMANTE]/ultimo entrado[INFORMATICA] para [INFORMANTE]
+
+primer: [INFORMATICA]/ultimo[INFORMANTE]
+ultimo:[INFORMATICA]/primer[INFORME]
+primero salido[INFORMANTE] por [INFORMATICA]/ultimo entrado[INFORME] para [INFORMATICA]
+
+primer: [INFORME]/ultimo[INFORMATICA]
+ultimo:[INFORME]/primer[INGRESO]
+primero salido[INFORMATICA] por [INFORME]/ultimo entrado[INGRESO] para [INFORME]
+
+primer: [INGRESO]/ultimo[INFORME]
+ultimo:[INGRESO]/primer[INSTRUCCION]
+primero salido[INFORME] por [INGRESO]/ultimo entrado[INSTRUCCION] para [INGRESO]
+
+primer: [INSTRUCCION]/ultimo[INGRESO]
+ultimo:[INSTRUCCION]/primer[INTELIGENCIA]
+primero salido[INGRESO] por [INSTRUCCION]/ultimo entrado[INTELIGENCIA] para [INSTRUCCION]
+
+primer: [INTELIGENCIA]/ultimo[INSTRUCCION]
+ultimo:[INTELIGENCIA]/primer[INTERES]
+primero salido[INSTRUCCION] por [INTELIGENCIA]/ultimo entrado[INTERES] para [INTELIGENCIA]
+
+primer: [INTERES]/ultimo[INTELIGENCIA]
+ultimo:[INTERES]/primer[KANJI]
+primero salido[INTELIGENCIA] por [INTERES]/ultimo entrado[KANJI] para [INTERES]
+
+primer: [KANJI]/ultimo[INTERES]
+ultimo:[KANJI]/primer[KANJI]
+primero salido[INTERES] por [KANJI]/ultimo entrado[KANJI] para [KANJI]
+
+primer: [KANJI]/ultimo[KANJI]
+ultimo:[KANJI]/primer[KI]
+primero salido[KANJI] por [KANJI]/ultimo entrado[KI] para [KANJI]
+
+primer: [KI]/ultimo[KANJI]
+ultimo:[KI]/primer[KU]
+primero salido[KANJI] por [KI]/ultimo entrado[KU] para [KI]
+
+primer: [KU]/ultimo[KI]
+ultimo:[KU]/primer[LA]
+primero salido[KI] por [KU]/ultimo entrado[LA] para [KU]
+
+primer: [LA]/ultimo[KU]
+ultimo:[LA]/primer[LAS]
+primero salido[KU] por [LA]/ultimo entrado[LAS] para [LA]
+
+primer: [LAS]/ultimo[LA]
+ultimo:[LAS]/primer[LENGUAJE]
+primero salido[LA] por [LAS]/ultimo entrado[LENGUAJE] para [LAS]
+
+primer: [LENGUAJE]/ultimo[LAS]
+ultimo:[LENGUAJE]/primer[LETRA]
+primero salido[LAS] por [LENGUAJE]/ultimo entrado[LETRA] para [LENGUAJE]
+
+primer: [LETRA]/ultimo[LENGUAJE]
+ultimo:[LETRA]/primer[LEXICO]
+primero salido[LENGUAJE] por [LETRA]/ultimo entrado[LEXICO] para [LETRA]
+
+primer: [LEXICO]/ultimo[LETRA]
+ultimo:[LEXICO]/primer[LEXICOGRAFIA]
+primero salido[LETRA] por [LEXICO]/ultimo entrado[LEXICOGRAFIA] para [LEXICO]
+
+primer: [LEXICOGRAFIA]/ultimo[LEXICO]
+ultimo:[LEXICOGRAFIA]/primer[LEXICOGRAFICA]
+primero salido[LEXICO] por [LEXICOGRAFIA]/ultimo entrado[LEXICOGRAFICA] para [LEXICOGRAFIA]
+
+primer: [LEXICOGRAFICA]/ultimo[LEXICOGRAFIA]
+ultimo:[LEXICOGRAFICA]/primer[LEXICOGRAFICO]
+primero salido[LEXICOGRAFIA] por [LEXICOGRAFICA]/ultimo entrado[LEXICOGRAFICO] para [LEXICOGRAFICA]
+
+primer: [LEXICOGRAFICO]/ultimo[LEXICOGRAFICA]
+ultimo:[LEXICOGRAFICO]/primer[LEXICOGRAFO]
+primero salido[LEXICOGRAFICA] por [LEXICOGRAFICO]/ultimo entrado[LEXICOGRAFO] para [LEXICOGRAFICO]
+
+primer: [LEXICOGRAFO]/ultimo[LEXICOGRAFICO]
+ultimo:[LEXICOGRAFO]/primer[LI]
+primero salido[LEXICOGRAFICO] por [LEXICOGRAFO]/ultimo entrado[LI] para [LEXICOGRAFO]
+
+primer: [LI]/ultimo[LEXICOGRAFO]
+ultimo:[LI]/primer[LIDER]
+primero salido[LEXICOGRAFO] por [LI]/ultimo entrado[LIDER] para [LI]
+
+primer: [LIDER]/ultimo[LI]
+ultimo:[LIDER]/primer[LIMITE]
+primero salido[LI] por [LIDER]/ultimo entrado[LIMITE] para [LIDER]
+
+primer: [LIMITE]/ultimo[LIDER]
+ultimo:[LIMITE]/primer[LIMITES]
+primero salido[LIDER] por [LIMITE]/ultimo entrado[LIMITES] para [LIMITE]
+
+primer: [LIMITES]/ultimo[LIMITE]
+ultimo:[LIMITES]/primer[LO]
+primero salido[LIMITE] por [LIMITES]/ultimo entrado[LO] para [LIMITES]
+
+primer: [LO]/ultimo[LIMITES]
+ultimo:[LO]/primer[LOANS]
+primero salido[LIMITES] por [LO]/ultimo entrado[LOANS] para [LO]
+
+primer: [LOANS]/ultimo[LO]
+ultimo:[LOANS]/primer[LOGITUD]
+primero salido[LO] por [LOANS]/ultimo entrado[LOGITUD] para [LOANS]
+
+primer: [LOGITUD]/ultimo[LOANS]
+ultimo:[LOGITUD]/primer[LOS]
+primero salido[LOANS] por [LOGITUD]/ultimo entrado[LOS] para [LOGITUD]
+
+primer: [LOS]/ultimo[LOGITUD]
+ultimo:[LOS]/primer[MANEJO]
+primero salido[LOGITUD] por [LOS]/ultimo entrado[MANEJO] para [LOS]
+
+primer: [MANEJO]/ultimo[LOS]
+ultimo:[MANEJO]/primer[MAQUINAS]
+primero salido[LOS] por [MANEJO]/ultimo entrado[MAQUINAS] para [MANEJO]
+
+primer: [MAQUINAS]/ultimo[MANEJO]
+ultimo:[MAQUINAS]/primer[MATEMATICO]
+primero salido[MANEJO] por [MAQUINAS]/ultimo entrado[MATEMATICO] para [MAQUINAS]
+
+primer: [MATEMATICO]/ultimo[MAQUINAS]
+ultimo:[MATEMATICO]/primer[MENSAJERIA]
+primero salido[MAQUINAS] por [MATEMATICO]/ultimo entrado[MENSAJERIA] para [MATEMATICO]
+
+primer: [MENSAJERIA]/ultimo[MATEMATICO]
+ultimo:[MENSAJERIA]/primer[MENSAJES]
+primero salido[MATEMATICO] por [MENSAJERIA]/ultimo entrado[MENSAJES] para [MENSAJERIA]
+
+primer: [MENSAJES]/ultimo[MENSAJERIA]
+ultimo:[MENSAJES]/primer[MITAD]
+primero salido[MENSAJERIA] por [MENSAJES]/ultimo entrado[MITAD] para [MENSAJES]
+
+primer: [MITAD]/ultimo[MENSAJES]
+ultimo:[MITAD]/primer[MODELAR]
+primero salido[MENSAJES] por [MITAD]/ultimo entrado[MODELAR] para [MITAD]
+
+primer: [MODELAR]/ultimo[MITAD]
+ultimo:[MODELAR]/primer[MODELO]
+primero salido[MITAD] por [MODELAR]/ultimo entrado[MODELO] para [MODELAR]
+
+primer: [MODELO]/ultimo[MODELAR]
+ultimo:[MODELO]/primer[MUTABILIDAD]
+primero salido[MODELAR] por [MODELO]/ultimo entrado[MUTABILIDAD] para [MODELO]
+
+primer: [MUTABILIDAD]/ultimo[MODELO]
+ultimo:[MUTABILIDAD]/primer[MUTACION]
+primero salido[MODELO] por [MUTABILIDAD]/ultimo entrado[MUTACION] para [MUTABILIDAD]
+
+primer: [MUTACION]/ultimo[MUTABILIDAD]
+ultimo:[MUTACION]/primer[MUTADOR]
+primero salido[MUTABILIDAD] por [MUTACION]/ultimo entrado[MUTADOR] para [MUTACION]
+
+primer: [MUTADOR]/ultimo[MUTACION]
+ultimo:[MUTADOR]/primer[MUTANTE]
+primero salido[MUTACION] por [MUTADOR]/ultimo entrado[MUTANTE] para [MUTADOR]
+
+primer: [MUTANTE]/ultimo[MUTADOR]
+ultimo:[MUTANTE]/primer[MUTANTES]
+primero salido[MUTADOR] por [MUTANTE]/ultimo entrado[MUTANTES] para [MUTANTE]
+
+primer: [MUTANTES]/ultimo[MUTANTE]
+ultimo:[MUTANTES]/primer[NEGACION]
+primero salido[MUTANTE] por [MUTANTES]/ultimo entrado[NEGACION] para [MUTANTES]
+
+primer: [NEGACION]/ultimo[MUTANTES]
+ultimo:[NEGACION]/primer[NIPONAS]
+primero salido[MUTANTES] por [NEGACION]/ultimo entrado[NIPONAS] para [NEGACION]
+
+primer: [NIPONAS]/ultimo[NEGACION]
+ultimo:[NIPONAS]/primer[NIVEL]
+primero salido[NEGACION] por [NIPONAS]/ultimo entrado[NIVEL] para [NIPONAS]
+
+primer: [NIVEL]/ultimo[NIPONAS]
+ultimo:[NIVEL]/primer[NIVELADOR]
+primero salido[NIPONAS] por [NIVEL]/ultimo entrado[NIVELADOR] para [NIVEL]
+
+primer: [NIVELADOR]/ultimo[NIVEL]
+ultimo:[NIVELADOR]/primer[NIVELES]
+primero salido[NIVEL] por [NIVELADOR]/ultimo entrado[NIVELES] para [NIVELADOR]
+
+primer: [NIVELES]/ultimo[NIVELADOR]
+ultimo:[NIVELES]/primer[NIVELIDAD]
+primero salido[NIVELADOR] por [NIVELES]/ultimo entrado[NIVELIDAD] para [NIVELES]
+
+primer: [NIVELIDAD]/ultimo[NIVELES]
+ultimo:[NIVELIDAD]/primer[NIVELISMO]
+primero salido[NIVELES] por [NIVELIDAD]/ultimo entrado[NIVELISMO] para [NIVELIDAD]
+
+primer: [NIVELISMO]/ultimo[NIVELIDAD]
+ultimo:[NIVELISMO]/primer[NO]
+primero salido[NIVELIDAD] por [NIVELISMO]/ultimo entrado[NO] para [NIVELISMO]
+
+primer: [NO]/ultimo[NIVELISMO]
+ultimo:[NO]/primer[OBJETOS]
+primero salido[NIVELISMO] por [NO]/ultimo entrado[OBJETOS] para [NO]
+
+primer: [OBJETOS]/ultimo[NO]
+ultimo:[OBJETOS]/primer[OMISION]
+primero salido[NO] por [OBJETOS]/ultimo entrado[OMISION] para [OBJETOS]
+
+primer: [OMISION]/ultimo[OBJETOS]
+ultimo:[OMISION]/primer[ONTOLOGICO]
+primero salido[OBJETOS] por [OMISION]/ultimo entrado[ONTOLOGICO] para [OMISION]
+
+primer: [ONTOLOGICO]/ultimo[OMISION]
+ultimo:[ONTOLOGICO]/primer[OPCIONAL]
+primero salido[OMISION] por [ONTOLOGICO]/ultimo entrado[OPCIONAL] para [ONTOLOGICO]
+
+primer: [OPCIONAL]/ultimo[ONTOLOGICO]
+ultimo:[OPCIONAL]/primer[ORDEN]
+primero salido[ONTOLOGICO] por [OPCIONAL]/ultimo entrado[ORDEN] para [OPCIONAL]
+
+primer: [ORDEN]/ultimo[OPCIONAL]
+ultimo:[ORDEN]/primer[ORDENADO]
+primero salido[OPCIONAL] por [ORDEN]/ultimo entrado[ORDENADO] para [ORDEN]
+
+primer: [ORDENADO]/ultimo[ORDEN]
+ultimo:[ORDENADO]/primer[ORDENADOR]
+primero salido[ORDEN] por [ORDENADO]/ultimo entrado[ORDENADOR] para [ORDENADO]
+
+primer: [ORDENADOR]/ultimo[ORDENADO]
+ultimo:[ORDENADOR]/primer[ORDENAMIENTO]
+primero salido[ORDENADO] por [ORDENADOR]/ultimo entrado[ORDENAMIENTO] para [ORDENADOR]
+
+primer: [ORDENAMIENTO]/ultimo[ORDENADOR]
+ultimo:[ORDENAMIENTO]/primer[ORDENANTE]
+primero salido[ORDENADOR] por [ORDENAMIENTO]/ultimo entrado[ORDENANTE] para [ORDENAMIENTO]
+
+primer: [ORDENANTE]/ultimo[ORDENAMIENTO]
+ultimo:[ORDENANTE]/primer[ORIGEN]
+primero salido[ORDENAMIENTO] por [ORDENANTE]/ultimo entrado[ORIGEN] para [ORDENANTE]
+
+primer: [ORIGEN]/ultimo[ORDENANTE]
+ultimo:[ORIGEN]/primer[OSCURIDAD]
+primero salido[ORDENANTE] por [ORIGEN]/ultimo entrado[OSCURIDAD] para [ORIGEN]
+
+primer: [OSCURIDAD]/ultimo[ORIGEN]
+ultimo:[OSCURIDAD]/primer[PALABRA]
+primero salido[ORIGEN] por [OSCURIDAD]/ultimo entrado[PALABRA] para [OSCURIDAD]
+
+primer: [PALABRA]/ultimo[OSCURIDAD]
+ultimo:[PALABRA]/primer[PÀLABRA]
+primero salido[OSCURIDAD] por [PALABRA]/ultimo entrado[PÀLABRA] para [PALABRA]
+
+primer: [PÀLABRA]/ultimo[PALABRA]
+ultimo:[PÀLABRA]/primer[PALABRAS]
+primero salido[PALABRA] por [PÀLABRA]/ultimo entrado[PALABRAS] para [PÀLABRA]
+
+primer: [PALABRAS]/ultimo[PÀLABRA]
+ultimo:[PALABRAS]/primer[PAR]
+primero salido[PÀLABRA] por [PALABRAS]/ultimo entrado[PAR] para [PALABRAS]
+
+primer: [PAR]/ultimo[PALABRAS]
+ultimo:[PAR]/primer[PARA]
+primero salido[PALABRAS] por [PAR]/ultimo entrado[PARA] para [PAR]
+
+primer: [PARA]/ultimo[PAR]
+ultimo:[PARA]/primer[PARALELISMO]
+primero salido[PAR] por [PARA]/ultimo entrado[PARALELISMO] para [PARA]
+
+primer: [PARALELISMO]/ultimo[PARA]
+ultimo:[PARALELISMO]/primer[PARTE]
+primero salido[PARA] por [PARALELISMO]/ultimo entrado[PARTE] para [PARALELISMO]
+
+primer: [PARTE]/ultimo[PARALELISMO]
+ultimo:[PARTE]/primer[PARTICION]
+primero salido[PARALELISMO] por [PARTE]/ultimo entrado[PARTICION] para [PARTE]
+
+primer: [PARTICION]/ultimo[PARTE]
+ultimo:[PARTICION]/primer[PARTICIPACION]
+primero salido[PARTE] por [PARTICION]/ultimo entrado[PARTICIPACION] para [PARTICION]
+
+primer: [PARTICIPACION]/ultimo[PARTICION]
+ultimo:[PARTICIPACION]/primer[PARTICIPIO]
+primero salido[PARTICION] por [PARTICIPACION]/ultimo entrado[PARTICIPIO] para [PARTICIPACION]
+
+primer: [PARTICIPIO]/ultimo[PARTICIPACION]
+ultimo:[PARTICIPIO]/primer[PARTICULA]
+primero salido[PARTICIPACION] por [PARTICIPIO]/ultimo entrado[PARTICULA] para [PARTICIPIO]
+
+primer: [PARTICULA]/ultimo[PARTICIPIO]
+ultimo:[PARTICULA]/primer[PARTICULARMENTE]
+primero salido[PARTICIPIO] por [PARTICULA]/ultimo entrado[PARTICULARMENTE] para [PARTICULA]
+
+primer: [PARTICULARMENTE]/ultimo[PARTICULA]
+ultimo:[PARTICULARMENTE]/primer[PASO]
+primero salido[PARTICULA] por [PARTICULARMENTE]/ultimo entrado[PASO] para [PARTICULARMENTE]
+
+primer: [PASO]/ultimo[PARTICULARMENTE]
+ultimo:[PASO]/primer[POTENCIAL]
+primero salido[PARTICULARMENTE] por [PASO]/ultimo entrado[POTENCIAL] para [PASO]
+
+primer: [POTENCIAL]/ultimo[PASO]
+ultimo:[POTENCIAL]/primer[PRIMER]
+primero salido[PASO] por [POTENCIAL]/ultimo entrado[PRIMER] para [POTENCIAL]
+
+primer: [PRIMER]/ultimo[POTENCIAL]
+ultimo:[PRIMER]/primer[PROCESAMIENTO]
+primero salido[POTENCIAL] por [PRIMER]/ultimo entrado[PROCESAMIENTO] para [PRIMER]
+
+primer: [PROCESAMIENTO]/ultimo[PRIMER]
+ultimo:[PROCESAMIENTO]/primer[PROTOCOLO]
+primero salido[PRIMER] por [PROCESAMIENTO]/ultimo entrado[PROTOCOLO] para [PROCESAMIENTO]
+
+primer: [PROTOCOLO]/ultimo[PROCESAMIENTO]
+ultimo:[PROTOCOLO]/primer[QI]
+primero salido[PROCESAMIENTO] por [PROTOCOLO]/ultimo entrado[QI] para [PROTOCOLO]
+
+primer: [QI]/ultimo[PROTOCOLO]
+ultimo:[QI]/primer[RAZON]
+primero salido[PROTOCOLO] por [QI]/ultimo entrado[RAZON] para [QI]
+
+primer: [RAZON]/ultimo[QI]
+ultimo:[RAZON]/primer[RECEPTIVO]
+primero salido[QI] por [RAZON]/ultimo entrado[RECEPTIVO] para [RAZON]
+
+primer: [RECEPTIVO]/ultimo[RAZON]
+ultimo:[RECEPTIVO]/primer[REGISTRO]
+primero salido[RAZON] por [RECEPTIVO]/ultimo entrado[REGISTRO] para [RECEPTIVO]
+
+primer: [REGISTRO]/ultimo[RECEPTIVO]
+ultimo:[REGISTRO]/primer[RESTRICCION]
+primero salido[RECEPTIVO] por [REGISTRO]/ultimo entrado[RESTRICCION] para [REGISTRO]
+
+primer: [RESTRICCION]/ultimo[REGISTRO]
+ultimo:[RESTRICCION]/primer[RESTRINGIBLES]
+primero salido[REGISTRO] por [RESTRICCION]/ultimo entrado[RESTRINGIBLES] para [RESTRICCION]
+
+primer: [RESTRINGIBLES]/ultimo[RESTRICCION]
+ultimo:[RESTRINGIBLES]/primer[RESTRINGUIDAS]
+primero salido[RESTRICCION] por [RESTRINGIBLES]/ultimo entrado[RESTRINGUIDAS] para [RESTRINGIBLES]
+
+primer: [RESTRINGUIDAS]/ultimo[RESTRINGIBLES]
+ultimo:[RESTRINGUIDAS]/primer[RIESGO]
+primero salido[RESTRINGIBLES] por [RESTRINGUIDAS]/ultimo entrado[RIESGO] para [RESTRINGUIDAS]
+
+primer: [RIESGO]/ultimo[RESTRINGUIDAS]
+ultimo:[RIESGO]/primer[SE]
+primero salido[RESTRINGUIDAS] por [RIESGO]/ultimo entrado[SE] para [RIESGO]
+
+primer: [SE]/ultimo[RIESGO]
+ultimo:[SE]/primer[SEMILOLOGIA]
+primero salido[RIESGO] por [SE]/ultimo entrado[SEMILOLOGIA] para [SE]
+
+primer: [SEMILOLOGIA]/ultimo[SE]
+ultimo:[SEMILOLOGIA]/primer[SEMIOLOGIA]
+primero salido[SE] por [SEMILOLOGIA]/ultimo entrado[SEMIOLOGIA] para [SEMILOLOGIA]
+
+primer: [SEMIOLOGIA]/ultimo[SEMILOLOGIA]
+ultimo:[SEMIOLOGIA]/primer[SI]
+primero salido[SEMILOLOGIA] por [SEMIOLOGIA]/ultimo entrado[SI] para [SEMIOLOGIA]
+
+primer: [SI]/ultimo[SEMIOLOGIA]
+ultimo:[SI]/primer[SIGUIENTE]
+primero salido[SEMIOLOGIA] por [SI]/ultimo entrado[SIGUIENTE] para [SI]
+
+primer: [SIGUIENTE]/ultimo[SI]
+ultimo:[SIGUIENTE]/primer[SIN]
+primero salido[SI] por [SIGUIENTE]/ultimo entrado[SIN] para [SIGUIENTE]
+
+primer: [SIN]/ultimo[SIGUIENTE]
+ultimo:[SIN]/primer[SINTACTICO]
+primero salido[SIGUIENTE] por [SIN]/ultimo entrado[SINTACTICO] para [SIN]
+
+primer: [SINTACTICO]/ultimo[SIN]
+ultimo:[SINTACTICO]/primer[SOLO]
+primero salido[SIN] por [SINTACTICO]/ultimo entrado[SOLO] para [SINTACTICO]
+
+primer: [SOLO]/ultimo[SINTACTICO]
+ultimo:[SOLO]/primer[SUBINDICE]
+primero salido[SINTACTICO] por [SOLO]/ultimo entrado[SUBINDICE] para [SOLO]
+
+primer: [SUBINDICE]/ultimo[SOLO]
+ultimo:[SUBINDICE]/primer[SUPERIOR]
+primero salido[SOLO] por [SUBINDICE]/ultimo entrado[SUPERIOR] para [SUBINDICE]
+
+primer: [SUPERIOR]/ultimo[SUBINDICE]
+ultimo:[SUPERIOR]/primer[TAXONOMICO]
+primero salido[SUBINDICE] por [SUPERIOR]/ultimo entrado[TAXONOMICO] para [SUPERIOR]
+
+primer: [TAXONOMICO]/ultimo[SUPERIOR]
+ultimo:[TAXONOMICO]/primer[TECNICA]
+primero salido[SUPERIOR] por [TAXONOMICO]/ultimo entrado[TECNICA] para [TAXONOMICO]
+
+primer: [TECNICA]/ultimo[TAXONOMICO]
+ultimo:[TECNICA]/primer[TECNICATURA]
+primero salido[TAXONOMICO] por [TECNICA]/ultimo entrado[TECNICATURA] para [TECNICA]
+
+primer: [TECNICATURA]/ultimo[TECNICA]
+ultimo:[TECNICATURA]/primer[TECNICO]
+primero salido[TECNICA] por [TECNICATURA]/ultimo entrado[TECNICO] para [TECNICATURA]
+
+primer: [TECNICO]/ultimo[TECNICATURA]
+ultimo:[TECNICO]/primer[TELEMATICA]
+primero salido[TECNICATURA] por [TECNICO]/ultimo entrado[TELEMATICA] para [TECNICO]
+
+primer: [TELEMATICA]/ultimo[TECNICO]
+ultimo:[TELEMATICA]/primer[TERMINO]
+primero salido[TECNICO] por [TELEMATICA]/ultimo entrado[TERMINO] para [TELEMATICA]
+
+primer: [TERMINO]/ultimo[TELEMATICA]
+ultimo:[TERMINO]/primer[TIENEN]
+primero salido[TELEMATICA] por [TERMINO]/ultimo entrado[TIENEN] para [TERMINO]
+
+primer: [TIENEN]/ultimo[TERMINO]
+ultimo:[TIENEN]/primer[TOKEN]
+primero salido[TERMINO] por [TIENEN]/ultimo entrado[TOKEN] para [TIENEN]
+
+primer: [TOKEN]/ultimo[TIENEN]
+ultimo:[TOKEN]/primer[TOKENS]
+primero salido[TIENEN] por [TOKEN]/ultimo entrado[TOKENS] para [TOKEN]
+
+primer: [TOKENS]/ultimo[TOKEN]
+ultimo:[TOKENS]/primer[TOMO]
+primero salido[TOKEN] por [TOKENS]/ultimo entrado[TOMO] para [TOKENS]
+
+primer: [TOMO]/ultimo[TOKENS]
+ultimo:[TOMO]/primer[TRANSITOR]
+primero salido[TOKENS] por [TOMO]/ultimo entrado[TRANSITOR] para [TOMO]
+
+primer: [TRANSITOR]/ultimo[TOMO]
+ultimo:[TRANSITOR]/primer[UNIBINARIO]
+primero salido[TOMO] por [TRANSITOR]/ultimo entrado[UNIBINARIO] para [TRANSITOR]
+
+primer: [UNIBINARIO]/ultimo[TRANSITOR]
+ultimo:[UNIBINARIO]/primer[UNIBLE]
+primero salido[TRANSITOR] por [UNIBINARIO]/ultimo entrado[UNIBLE] para [UNIBINARIO]
+
+primer: [UNIBLE]/ultimo[UNIBINARIO]
+ultimo:[UNIBLE]/primer[UNICIDAD]
+primero salido[UNIBINARIO] por [UNIBLE]/ultimo entrado[UNICIDAD] para [UNIBLE]
+
+primer: [UNICIDAD]/ultimo[UNIBLE]
+ultimo:[UNICIDAD]/primer[UNICIMO]
+primero salido[UNIBLE] por [UNICIDAD]/ultimo entrado[UNICIMO] para [UNICIDAD]
+
+primer: [UNICIMO]/ultimo[UNICIDAD]
+ultimo:[UNICIMO]/primer[UNIDAD]
+primero salido[UNICIDAD] por [UNICIMO]/ultimo entrado[UNIDAD] para [UNICIMO]
+
+primer: [UNIDAD]/ultimo[UNICIMO]
+ultimo:[UNIDAD]/primer[UNIDECIMAL]
+primero salido[UNICIMO] por [UNIDAD]/ultimo entrado[UNIDECIMAL] para [UNIDAD]
+
+primer: [UNIDECIMAL]/ultimo[UNIDAD]
+ultimo:[UNIDECIMAL]/primer[UNIDECIMO]
+primero salido[UNIDAD] por [UNIDECIMAL]/ultimo entrado[UNIDECIMO] para [UNIDECIMAL]
+
+primer: [UNIDECIMO]/ultimo[UNIDECIMAL]
+ultimo:[UNIDECIMO]/primer[UNIHEXADECIMAL]
+primero salido[UNIDECIMAL] por [UNIDECIMO]/ultimo entrado[UNIHEXADECIMAL] para [UNIDECIMO]
+
+primer: [UNIHEXADECIMAL]/ultimo[UNIDECIMO]
+ultimo:[UNIHEXADECIMAL]/primer[UNIOCTAL]
+primero salido[UNIDECIMO] por [UNIHEXADECIMAL]/ultimo entrado[UNIOCTAL] para [UNIHEXADECIMAL]
+
+primer: [UNIOCTAL]/ultimo[UNIHEXADECIMAL]
+ultimo:[UNIOCTAL]/primer[UNION]
+primero salido[UNIHEXADECIMAL] por [UNIOCTAL]/ultimo entrado[UNION] para [UNIOCTAL]
+
+primer: [UNION]/ultimo[UNIOCTAL]
+ultimo:[UNION]/primer[UNITARIAMENTE]
+primero salido[UNIOCTAL] por [UNION]/ultimo entrado[UNITARIAMENTE] para [UNION]
+
+primer: [UNITARIAMENTE]/ultimo[UNION]
+ultimo:[UNITARIAMENTE]/primer[UNITARIAMIENTO]
+primero salido[UNION] por [UNITARIAMENTE]/ultimo entrado[UNITARIAMIENTO] para [UNITARIAMENTE]
+
+primer: [UNITARIAMIENTO]/ultimo[UNITARIAMENTE]
+ultimo:[UNITARIAMIENTO]/primer[UNITARIO]
+primero salido[UNITARIAMENTE] por [UNITARIAMIENTO]/ultimo entrado[UNITARIO] para [UNITARIAMIENTO]
+
+primer: [UNITARIO]/ultimo[UNITARIAMIENTO]
+ultimo:[UNITARIO]/primer[UNO]
+primero salido[UNITARIAMIENTO] por [UNITARIO]/ultimo entrado[UNO] para [UNITARIO]
+
+primer: [UNO]/ultimo[UNITARIO]
+ultimo:[UNO]/primer[UNTOR]
+primero salido[UNITARIO] por [UNO]/ultimo entrado[UNTOR] para [UNO]
+
+primer: [UNTOR]/ultimo[UNO]
+ultimo:[UNTOR]/primer[VACIO]
+primero salido[UNO] por [UNTOR]/ultimo entrado[VACIO] para [UNTOR]
+
+primer: [VACIO]/ultimo[UNTOR]
+ultimo:[VACIO]/primer[VALOR]
+primero salido[UNTOR] por [VACIO]/ultimo entrado[VALOR] para [VACIO]
+
+primer: [VALOR]/ultimo[VACIO]
+ultimo:[VALOR]/primer[VEN]
+primero salido[VACIO] por [VALOR]/ultimo entrado[VEN] para [VALOR]
+
+primer: [VEN]/ultimo[VALOR]
+ultimo:[VEN]/primer[A]
+primero salido[VALOR] por [VEN]/ultimo entrado[A] para [VEN]

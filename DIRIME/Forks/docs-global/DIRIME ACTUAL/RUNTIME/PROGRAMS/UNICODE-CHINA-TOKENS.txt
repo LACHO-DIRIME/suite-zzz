@@ -1,0 +1,35 @@
+# UNICODE-CHINA-TOKENS
+# Tokens semánticos soberanos — mapeo CJK → 10197216LCH
+# [term] :: activo
+
+## FORMATO: HANZI | PINYIN | TOKEN_LACHO | BIBLIOTECA | HEXAGRAMA | NODO_KALIL | DUAL_EXT | DUAL_INT
+
+信任 | xìnrèn    | TRUST FOUNDATION      | TRUST    | H01 | 10197216BLVR  | KYC occidental  | guanxi verificado
+关系 | guānxi    | SOCIAL {relay}        | SOCIAL   | H08 | 10197216BRRS  | red diáspora    | relaciones internas
+面子 | miànzi    | SAMU scalar-S         | SAMU     | H15 | 10197216NR     | DeFi score      | Sesame Credit
+资本 | zīběn     | STACKING UF[H48]      | STACKING | H48 | 10197216CRL   | capital global  | capital e-CNY
+交易 | jiāoyì    | WORK {actuator}       | WORK     | H49 | 10197216TNDL   | TX blockchain   | TX e-CNY
+合同 | hétong    | TRUST [term]          | TRUST    | H43 | 10197216BLVR  | contrato ETH    | contrato BSN
+安全 | ānquán    | CRYPTO (shield seat)  | CRYPTO   | H14 | CUSTODIA | shield crypto   | shield PBOC
+验证 | yànzhèng  | TRUST FOUNDATION      | TRUST    | H61 | 10197216BLVR  | KYC Web3        | KYC PBOC
+数字 | shùzì     | CRYPTO (spark seat)   | CRYPTO   | H30 | 10197216TNDL   | token ERC-20    | token BSN
+货币 | huòbì     | CRYPTO (flow seat)    | CRYPTO   | H58 | 10197216CHLTN  | USDT exterior   | e-CNY interior
+银行 | yínháng   | SOCIAL {launch-bot}   | SOCIAL   | H07 | 10197216BRRS  | banca diáspora  | banca rural
+贷款 | dàikuǎn   | METHOD <equation>     | METHOD   | H42 | 10197216CRL   | loan USDT       | loan e-CNY
+风险 | fēngxiǎn  | GATE UF[H06]          | GATE     | H06 | 10197216NR     | riesgo DeFi     | riesgo PBOC
+网络 | wǎngluò   | STACKING UF[H52]      | STACKING | H52 | 10197216BLVR  | HL FABRIC ext   | HL FABRIC int
+节点 | jiédiǎn   | ACTIVITY UF[H57]      | ACTIVITY | H57 | 10197216KLL    | nodo externo    | nodo interior
+主权 | zhǔquán   | TRUST [scope]         | TRUST    | H01 | 10197216LCH    | soberanía outer | soberanía inner
+协议 | xiéyì     | TRUST [management]    | TRUST    | H60 | 10197216LCH    | protocolo WS    | protocolo BSN
+社区 | shèqū     | SOCIAL {chair}        | SOCIAL   | H13 | 10197216BRRS  | comunidad Web3  | comunidad rural
+智能 | zhìnéng   | METHOD <operator_flow>| METHOD   | H50 | 10197216KLL    | AI exterior     | AI kernel
+桥梁 | qiáoliáng | WORK {actuator}       | WORK     | H59 | PUENTES  | bridge EXT      | bridge INT
+
+## SENTENCIAS CANÓNICAS CJK
+TRUST FOUNDATION =><= .. verifica .. 信任_soberana_dual --[As de Guía] [term]
+SOCIAL {relay} =><= .. conecta .. 关系_exterior_interior --[As de Guía] [term]
+METHOD <equation> =><= .. calcula .. 贷款_ratio_carilo --[Ballestrinque] [term]
+GATE UF[H06] =><= .. filtra .. 风险_operacion_china --[Nudo Corredizo] [term]
+STACKING UF[H52] =><= .. inmutabiliza .. 网络_registro_BSN --[Nudo de Ocho] [term]
+
+[term] :: activo · [seal of secrecy] :: activo

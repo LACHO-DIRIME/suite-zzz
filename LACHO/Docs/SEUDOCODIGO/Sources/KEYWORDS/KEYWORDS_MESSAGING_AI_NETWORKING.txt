@@ -1,0 +1,368 @@
+# KEYWORDS MESSAGING Y REDES AI: MAILING Y MANAGEMENT DE PROTOCOLOS
+# DSL para programación de macros sobre micro componentes de mensajería AI
+# Fecha: 2026-03-24
+
+## ══ MESSAGING AI - PROTOCOLOS DE COMUNICACIÓN ═══════════════════════════════════════════
+
+### [MSG:] - MENSAJERÍA_AI
+[MSG:PROTOCOL_MANAGER]           // Gestor de protocolos
+[MSG:AI_MESSAGE_ROUTER]           // Router de mensajes AI
+[MSG:INTELLIGENT_DISPATCH]        // Despacho inteligente
+[MSG:CONTEXT_AWARE_MESSAGING]     // Mensajería consciente contexto
+[MSG:ADAPTIVE_PROTOCOL]           // Protocolo adaptativo
+[MSG:SMART_FILTERING]             // Filtrado inteligente
+[MSG:PREDICTIVE_ROUTING]          // Enrutamiento predictivo
+[MSG:SEMANTIC_UNDERSTANDING]     // Comprensión semántica
+[MSG:INTENT_DETECTION]            // Detección de intenciones
+[MSG:PERSONALIZED_DELIVERY]       // Entrega personalizada
+[MSG:OPTIMIZED_THROUGHPUT]        // Throughput optimizado
+
+### [MAIL:] - MAILING_AI
+[MAIL:INTELLIGENT_CLIENT]         // Cliente inteligente
+[MAIL:AI_POWERED_SERVER]          // Servidor potenciado AI
+[MAIL:SMART_COMPOSER]              // Compositor inteligente
+[MAIL:AUTOMATIC_CLASSIFICATION]    // Clasificación automática
+[MAIL:PRIORITY_ROUTING]            // Enrutamiento prioridad
+[MAIL:SPAM_DETECTION_AI]           // Detección spam AI
+[MAIL:RESPONSE_GENERATION]         // Generación respuestas
+[MAIL:SENTIMENT_ANALYSIS]          // Análisis sentimiento
+[MAIL:CONTEXTUAL_RECOMMENDATIONS] // Recomendaciones contextuales
+[MAIL:ADAPTIVE_FILTERING]          // Filtrado adaptativo
+
+### [PROTOCOL:] - PROTOCOLO_MANAGEMENT
+[PROTOCOL:SMTP_AI_ENHANCED]        // SMTP mejorado AI
+[PROTOCOL:IMAP_INTELLIGENT]        // IMAP inteligente
+[PROTOCOL:POP3_SMART]              // POP3 inteligente
+[PROTOCOL:HTTP_AI_AWARE]          // HTTP consciente AI
+[PROTOCOL:WEBSOCKET_ENHANCED]      // WebSocket mejorado
+[PROTOCOL:MQTT_AI_POWERED]         // MQTT potenciado AI
+[PROTOCOL:AMQP_INTELLIGENT]        // AMQP inteligente
+[PROTOCOL:COAP_SMART]              // CoAP inteligente
+[PROTOCOL:XMPP_AI_ENHANCED]        // XMPP mejorado AI
+[PROTOCOL:MATRIX_AI_AWARE]         // Matrix consciente AI
+
+## ══ PROMPTS SIN RAG CONDUCTOR ═══════════════════════════════════════════
+
+### [PROMPT:] - PROMPT_CONDUCTOR
+[PROMPT:DIRECTIVE_BASED]           // Basado en directivas
+[PROMPT:RULE_DRIVEN]               // Impulsado por reglas
+[PROMPT:PATTERN_GUIDED]            // Guiado por patrones
+[PROMPT:TEMPLATE_STRUCTURED]       // Estructurado por plantillas
+[PROMPT:CONTEXT_FREE]              // Libre de contexto
+[PROMPT:STATIC_RESPONSE]           // Respuesta estática
+[PROMPT:DETERMINISTIC_OUTPUT]      // Salida determinista
+[PROMPT:RULE_BASED_GENERATION]     // Generación basada reglas
+[PROMPT:PATTERN_MATCHING]          // Matching de patrones
+[PROMPT:TEMPLATE_FILLING]           // Llenado plantillas
+
+### [CONDUCTOR:] - CONDUCTOR_PROMPT
+[CONDUCTOR:SEQUENTIAL_EXECUTION]    // Ejecución secuencial
+[CONDUCTOR:PARALLEL_PROCESSING]     // Procesamiento paralelo
+[CONDUCTOR:CONDITIONAL_BRANCHING]   // Bifurcación condicional
+[CONDUCTOR:LOOP_CONTROL]           // Control de bucles
+[CONDUCTOR:ERROR_HANDLING]          // Manejo errores
+[CONDUCTOR:STATE_MANAGEMENT]        // Gestión estados
+[CONDUCTOR:FLOW_CONTROL]            // Control flujo
+[CONDUCTOR:RESOURCE_MANAGEMENT]     // Gestión recursos
+[CONDUCTOR:PERFORMANCE_MONITORING]  // Monitoreo rendimiento
+[CONDUCTOR:OPTIMIZATION_ENGINE]     // Motor optimización
+
+## ══ SPECS Y PRAXIS DE MENSJERÍA ═══════════════════════════════════════════
+
+### [SPEC:] - ESPECIFICACIONES_MENSAJERÍA
+[SPEC:MESSAGE_FORMAT]              // Formato mensaje
+[SPEC:PROTOCOL_SPECIFICATION]      // Especificación protocolo
+[SPEC:INTERFACE_DEFINITION]        // Definición interfaz
+[SPEC:API_CONTRACT]                // Contrato API
+[SPEC:DATA_SCHEMA]                 // Esquema datos
+[SPEC:SECURITY_SPEC]               // Especificación seguridad
+[SPEC:PERFORMANCE_SPEC]           // Especificación rendimiento
+[SPEC:COMPLIANCE_SPEC]             // Especificación cumplimiento
+[SPEC:INTEROPERABILITY_SPEC]      // Especificación interoperabilidad
+[SPEC:SCALABILITY_SPEC]            // Especificación escalabilidad
+
+### [PRAXIS:] - PRAXIS_MENSAJERÍA
+[PRAXIS:IMPLEMENTATION_PATTERN]    // Patrón implementación
+[PRAXIS:DEPLOYMENT_STRATEGY]       // Estrategia despliegue
+[PRAXIS:MONITORING_PRACTICE]       // Práctica monitoreo
+[PRAXIS:DEBUGGING_TECHNIQUE]       // Técnica depuración
+[PRAXIS:TESTING_METHOD]            // Método prueba
+[PRAXIS:OPTIMIZATION_PRACTICE]     // Práctica optimización
+[PRAXIS:MAINTENANCE_PROCEDURE]     // Procedimiento mantenimiento
+[PRAXIS:TROUBLESHOOTING_GUIDE]     // Guía solución problemas
+[PRAXIS:PERFORMANCE_TUNING]        // Ajuste rendimiento
+[PRAXIS:SECURITY_HARDENING]        // Endurecimiento seguridad
+
+## ══ CHEATSHEET NETWORKING STOCKERS ═══════════════════════════════════════════
+
+### [CHEAT:] - CHEATSHEET_REDES
+[CHEAT:QUICK_REFERENCE]            // Referencia rápida
+[CHEAT:COMMAND_LIST]               // Lista comandos
+[CHEAT:CONFIGURATION_EXAMPLE]      // Ejemplo configuración
+[CHEAT:TROUBLESHOOTING_GUIDE]      // Guía solución problemas
+[CHEAT:BEST_PRACTICES]             // Mejores prácticas
+[CHEAT:PERFORMANCE_TIPS]           // Tips rendimiento
+[CHEAT:SECURITY_CHECKLIST]         // Checklist seguridad
+[CHEAT:DEBUGGING_COMMANDS]         // Comandos depuración
+[CHEAT:MONITORING_TOOLS]           // Herramientas monitoreo
+[CHEAT:OPTIMIZATION_TECHNIQUES]    // Técnicas optimización
+[CHEAT:COMMON_PATTERNS]            // Patrones comunes
+
+### [STOCKER:] - STOCKER_REDES
+[STOCKER:NETWORK_RESOURCES]        // Recursos red
+[STOCKER:PROTOCOL_STACKS]          // Stacks protocolo
+[STOCKER:MESSAGE_QUEUES]           // Colas mensajes
+[STOCKER:CONNECTION_POOLS]         // Pools conexión
+[STOCKER:CACHE_STORES]              // Almacenes caché
+[STOCKER:CONFIGURATION_REPOSITORY] // Repositorio configuración
+[STOCKER:LOG_STORAGE]              // Almacenamiento logs
+[STOCKER:METRICS_DATABASE]         // Base datos métricas
+[STOCKER:ASSET_LIBRARY]            // Biblioteca assets
+[STOCKER:TOOLKIT_COLLECTION]       // Colección toolkit
+
+### [NETWORKING:] - REDES_AI
+[NETWORKING:INTELLIGENT_ROUTING]    // Enrutamiento inteligente
+[NETWORKING:ADAPTIVE_BANDWIDTH]     // Ancho banda adaptativo
+[NETWORKING:SMART_LOAD_BALANCING]   // Balanceo carga inteligente
+[NETWORKING:PREDICTIVE_SCALING]     // Escalamiento predictivo
+[NETWORKING:ANOMALY_DETECTION]      // Detección anomalías
+[NETWORKING:SECURITY_MONITORING]     // Monitoreo seguridad
+[NETWORKING:PERFORMANCE_OPTIMIZATION] // Optimización rendimiento
+[NETWORKING:FAULT_TOLERANCE]        // Tolerancia fallos
+[NETWORKING:QUALITY_SERVICE]        // Calidad servicio
+[NETWORKING:TRAFFIC_SHAPING]        // Formación tráfico
+
+## ══ KEYWORDS GAPS DE COMUNICACIÓN ═══════════════════════════════════════════
+
+### [GAP:] - GAP_COMUNICACIÓN
+[GAP:PROTOCOL_MISMATCH]           // Desajuste protocolo
+[GAP:FORMAT_INCOMPATIBILITY]       // Incompatibilidad formato
+[GAP:ENCODING_DIFFERENCE]         // Diferencia codificación
+[GAP:SEMANTIC_DRIFT]               // Deriva semántica
+[GAP:CONTEXT_LOSS]                 // Pérdida contexto
+[GAP:TIMING_MISMATCH]              // Desajuste tiempo
+[GAP:SECURITY_MISMATCH]            // Desajuste seguridad
+[GAP:PERFORMANCE_GAP]              // Gap rendimiento
+[GAP:SCALABILITY_LIMIT]            // Límite escalabilidad
+[GAP:INTEROPERABILITY_ISSUE]       // Issue interoperabilidad
+
+### [BRIDGE:] - PUENTE_COMUNICACIÓN
+[BRIDGE:PROTOCOL_ADAPTER]          // Adaptador protocolo
+[BRIDGE:FORMAT_CONVERTER]          // Convertidor formato
+[BRIDGE:ENCODING_TRANSLATOR]       // Traductor codificación
+[BRIDGE:SEMANTIC_MAPPER]           // Mapeador semántico
+[BRIDGE:CONTEXT_PRESERVER]         // Preservador contexto
+[BRIDGE:TIMING_SYNCHRONIZER]       // Sincronizador tiempo
+[BRIDGE:SECURITY_BRIDGE]           // Puente seguridad
+[BRIDGE:PERFORMANCE_OPTIMIZER]     // Optimizador rendimiento
+[BRIDGE:SCALABILITY_ENABLER]       // Habilitador escalabilidad
+[BRIDGE:INTEROPERABILITY_LAYER]    // Capa interoperabilidad
+
+## ══ TOKENS DE LECTURA HUMANA ══════════════════════════════════════════════
+
+### [HUMAN:] - TOKEN_LECTURA_HUMANA
+[HUMAN:READABILITY_SCORE]          // Score legibilidad
+[HUMAN:COMPREHENSION_LEVEL]        // Nivel comprensión
+[HUMAN:ENGAGEMENT_METRIC]          // Métrica engagement
+[HUMAN:SENTIMENT_INDICATOR]        // Indicador sentimiento
+[HUMAN:CLARITY_INDEX]              // Índice claridad
+[HUMAN:CONCISENESS_SCORE]           // Score concisión
+[HUMAN:FORMALITY_LEVEL]             // Nivel formalidad
+[HUMAN:TONE_ANALYSIS]              // Análisis tono
+[HUMAN:STYLE_CONSISTENCY]          // Consistencia estilo
+[HUMAN:AUDIENCE_ADAPTATION]        // Adaptación audiencia
+
+### [READABILITY:] - LEGIBILIDAD_TOKEN
+[READABILITY:FLESCH_KINCAID]        // Flesch-Kincaid
+[READABILITY:GUNNING_FOG]           // Gunning Fog
+[READABILITY:SMOG_INDEX]            // SMOG Index
+[READABILITY:COLEMAN_LIAU]          // Coleman-Liau
+[READABILITY:DALE_CHALL]            // Dale-Chall
+[READABILITY:FORCAST]               // Forcast
+[READABILITY:RIX_INDEX]             // RIX Index
+[READABILITY:CLIO_SCORE]           // CLIO Score
+[READABILITY:LENSING]              // LENSing
+[READABILITY:READABILITY_FORMULA]   // Fórmula legibilidad
+
+### [COMPREHENSION:] - COMPRENSIÓN_TOKEN
+[COMPREHENSION:VOCABULARY_LEVEL]   // Nivel vocabulario
+[COMPREHENSION:SENTENCE_COMPLEXITY] // Complejidad oración
+[COMPREHENSION:CONCEPT_DENSITY]     // Densidad concepto
+[COMPREHENSION:COHERENCE_SCORE]     // Score coherencia
+[COMPREHENSION:LOGICAL_FLOW]        // Flujo lógico
+[COMPREHENSION:STRUCTURE_CLARITY]   // Claridad estructura
+[COMPREHENSION:EXAMPLE_RELEVANCE]   // Relevancia ejemplo
+[COMPREHENSION:EXPLANATION_QUALITY] // Calidad explicación
+[COMPREHENSION:SUMMARIZATION_EFFECTIVENESS] // Efectividad resumen
+[COMPREHENSION:RETENTION_POTENTIAL] // Potencial retención
+
+## ══ MENSAJES INTELIGENTES ══════════════════════════════════════════════
+
+### [INTELLIGENT_MSG:] - MENSAJE_INTELIGENTE
+[INTELLIGENT_MSG:CONTEXT_AWARE]      // Consciente contexto
+[INTELLIGENT_MSG:PERSONALIZED]       // Personalizado
+[INTELLIGENT_MSG:ADAPTIVE]           // Adaptativo
+[INTELLIGENT_MSG:PREDICTIVE]         // Predictivo
+[INTELLIGENT_MSG:PROACTIVE]          // Proactivo
+[INTELLIGENT_MSG:LEARNING]           // Aprendizaje
+[INTELLIGENT_MSG:SELF_OPTIMIZING]    // Auto-optimización
+[INTELLIGENT_MSG:ERROR_RECOVERING]   // Recuperación errores
+[INTELLIGENT_MSG:SECURITY_ENHANCED]  // Seguridad mejorada
+[INTELLIGENT_MSG:PERFORMANCE_TUNED]  // Rendimiento ajustado
+
+### [SMART_MESSAGE:] - MENSAJE_SMART
+[SMART_MESSAGE:SEMANTIC_RICH]        // Semánticamente rico
+[SMART_MESSAGE:STRUCTURED_DATA]       // Datos estructurados
+[SMART_MESSAGE:META_AWARE]           // Consciente metadatos
+[SMART_MESSAGE:VERSION_CONTROLLED]   // Control versiones
+[SMART_MESSAGE:ENCRYPTED]            // Encriptado
+[SMART_MESSAGE:SIGNED]               // Firmado
+[SMART_MESSAGE:COMPRESSED]           // Comprimido
+[SMART_MESSAGE:CACHED]               // Cacheado
+[SMART_MESSAGE:PRIORITIZED]          // Priorizado
+[SMART_MESSAGE:TRACKED]              // Rastreado
+
+### [AI_MESSAGE:] - MENSAJE_AI
+[AI_MESSAGE:GENERATED]              // Generado por IA
+[AI_MESSAGE:ENHANCED]               // Mejorado por IA
+[AI_MESSAGE:TRANSLATED]             // Traducido por IA
+[AI_MESSAGE:SUMMARIZED]             // Resumido por IA
+[AI_MESSAGE:CLASSIFIED]             // Clasificado por IA
+[AI_MESSAGE:FILTERED]               // Filtrado por IA
+[AI_MESSAGE:ROUTED]                 // Enrutado por IA
+[AI_MESSAGE:OPTIMIZED]              // Optimizado por IA
+[AI_MESSAGE:PERSONALIZED]           // Personalizado por IA
+[AI_MESSAGE:VALIDATED]              // Validado por IA
+
+## ══ MANAGEMENT DE PROTOCOLOS ═══════════════════════════════════════════
+
+### [MANAGE:] - GESTIÓN_PROTOCOLOS
+[MANAGE:PROTOCOL_LIFECYCLE]         // Ciclo vida protocolo
+[MANAGE:VERSION_CONTROL]            // Control versiones
+[MANAGE:CONFIGURATION_MANAGEMENT]   // Gestión configuración
+[MANAGE:PERFORMANCE_MONITORING]     // Monitoreo rendimiento
+[MANAGE:SECURITY_MANAGEMENT]        // Gestión seguridad
+[MANAGE:ERROR_HANDLING]             // Manejo errores
+[MANAGE:FAULT_RECOVERY]             // Recuperación fallos
+[MANAGE:SCALABILITY_MANAGEMENT]     // Gestión escalabilidad
+[MANAGE:COMPLIANCE_MANAGEMENT]      // Gestión cumplimiento
+[MANAGE:RESOURCE_OPTIMIZATION]     // Optimización recursos
+
+### [LIFECYCLE:] - CICLO_VIDA_PROTOCOLO
+[LIFECYCLE:INITIALIZATION]         // Inicialización
+[LIFECYCLE:CONFIGURATION]          // Configuración
+[LIFECYCLE:ACTIVATION]              // Activación
+[LIFECYCLE:OPERATION]               // Operación
+[LIFECYCLE:MONITORING]              // Monitoreo
+[LIFECYCLE:MAINTENANCE]             // Mantenimiento
+[LIFECYCLE:UPGRADE]                 // Actualización
+[LIFECYCLE:DECOMMISSION]            // Desactivación
+[LIFECYCLE:ARCHIVAL]                // Archivado
+[LIFECYCLE:RESTORATION]             // Restauración
+
+### [OPTIMIZATION:] - OPTIMIZACIÓN_PROTOCOLOS
+[OPTIMIZATION:PERFORMANCE_TUNING]    // Ajuste rendimiento
+[OPTIMIZATION:RESOURCE_ALLOCATION]  // Asignación recursos
+[OPTIMIZATION:LOAD_BALANCING]        // Balanceo carga
+[OPTIMIZATION:CACHING_STRATEGY]      // Estrategia caché
+[OPTIMIZATION:COMPRESSION_TECHNIQUE] // Técnica compresión
+[OPTIMIZATION:ENCRYPTION_OVERHEAD]   // Overhead encriptación
+[OPTIMIZATION:NETWORK_OPTIMIZATION] // Optimización red
+[OPTIMIZATION:MEMORY_OPTIMIZATION]  // Optimización memoria
+[OPTIMIZATION:CPU_OPTIMIZATION]     // Optimización CPU
+[OPTIMIZATION:IO_OPTIMIZATION]       // Optimización I/O
+
+## ══ REDES Y COMUNICACIÓN AVANZADA ═══════════════════════════════════════════
+
+### [ADVANCED:] - RED_AVANZADA
+[ADVANCED:MESH_NETWORKING]          // Redes mesh
+[ADVANCED:SOFTWARE_DEFINED_NETWORK] // Red definida software
+[ADVANCED:NETWORK_FUNCTION_VIRTUALIZATION] // Virtualización funciones red
+[ADVANCED:INTENT_BASED_NETWORKING]  // Red basada intención
+[ADVANCED:POLICY_BASED_ROUTING]      // Enrutamiento basado políticas
+[ADVANCED:AUTONOMOUS_NETWORKING]     // Red autónoma
+[ADVANCED:SELF_HEALING_NETWORK]      // Red auto-sanación
+[ADVANCED:COGNITIVE_NETWORKING]      // Red cognitiva
+[ADVANCED:QUANTUM_NETWORKING]        // Red cuántica
+[ADVANCED:BIOMIMETRIC_NETWORKING]    // Red biomimética
+
+### [COMMUNICATION:] - COMUNICACIÓN_AVANZADA
+[COMMUNICATION:REAL_TIME_MESSAGING]   // Mensajería tiempo real
+[COMMUNICATION:STREAMING_PROTOCOL]   // Protocolo streaming
+[COMMUNICATION:BROADCAST_MESSAGING]   // Mensajería broadcast
+[COMMUNICATION:MULTICAST_MESSAGING]   // Mensajería multicast
+[COMMUNICATION:UNICAST_MESSAGING]     // Mensajería unicast
+[COMMUNICATION:ANYCAST_MESSAGING]    // Mensajería anycast
+[COMMUNICATION:PEER_TO_PEER]          // Peer-to-peer
+[COMMUNICATION:PUBLISH_SUBSCRIBE]     // Publicar-suscribir
+[COMMUNICATION:REQUEST_RESPONSE]      // Request-response
+[COMMUNICATION:EVENT_DRIVEN]          // Impulsado eventos
+
+## ══ SEGURIDAD EN MENSAJERÍA ══════════════════════════════════════════════
+
+### [SECURITY:] - SEGURIDAD_MENSAJERÍA
+[SECURITY:END_TO_END_ENCRYPTION]    // Encriptación end-to-end
+[SECURITY:MESSAGE_AUTHENTICATION]   // Autenticación mensaje
+[SECURITY:DIGITAL_SIGNATURES]        // Firmas digitales
+[SECURITY:KEY_EXCHANGE]              // Intercambio claves
+[SECURITY:CERTIFICATE_MANAGEMENT]   // Gestión certificados
+[SECURITY:ACCESS_CONTROL]            // Control acceso
+[SECURITY:AUDIT_TRAIL]               // Rastro auditoría
+[SECURITY:INTRUSION_DETECTION]       // Detección intrusión
+[SECURITY:THREAT_PREVENTION]         // Prevención amenazas
+[SECURITY:SECURITY_POLICY]           // Política seguridad
+
+### [ENCRYPTION:] - ENCRIPTACIÓN_MENSAJES
+[ENCRYPTION:SYMMETRIC_KEY]          // Clave simétrica
+[ENCRYPTION:ASYMMETRIC_KEY]          // Clave asimétrica
+[ENCRYPTION:HYBRID_ENCRYPTION]       // Encriptación híbrida
+[ENCRYPTION:QUANTUM_RESISTANT]       // Resistente cuántico
+[ENCRYPTION:HOMOMORPHIC]             // Homomórfica
+[ENCRYPTION:ATTRIBUTE_BASED]         // Basada atributos
+[ENCRYPTION:IDENTITY_BASED]          // Basada identidad
+[ENCRYPTION:FUNCTION_BASED]          // Basada funciones
+[ENCRYPTION:TIME_BASED]              // Basada tiempo
+[ENCRYPTION:CONTEXT_BASED]           // Basada contexto
+
+## ══ META-COMANDOS MESSAGING AI ═══════════════════════════════════════════
+
+### [MSG_META:] - META_COMANDOS_MENSAJERÍA
+[MSG_META:INITIALIZE_PROTOCOL]       // Inicializar protocolo
+[MSG_META:CONFIGURE_ROUTER]          // Configurar router
+[MSG_META:DEPLOY_MESSAGE_HANDLER]   // Desplegar manejador mensajes
+[MSG_META:MONITOR_PERFORMANCE]      // Monitorear rendimiento
+[MSG_META:OPTIMIZE_THROUGHPUT]      // Optimizar throughput
+[MSG_META:SECURE_CHANNELS]           // Asegurar canales
+[MSG_META:VALIDATE_MESSAGES]        // Validar mensajes
+[MSG_META:ANALYZE_TRAFFIC]           // Analizar tráfico
+[MSG_META:SCALE_RESOURCES]          // Escalar recursos
+[MSG_META:MAINTAIN_SYSTEM]           // Mantener sistema
+
+### [AI_META:] - META_COMANDOS_AI
+[AI_META:TRAIN_MESSAGE_CLASSIFIER]  // Entrenar clasificador mensajes
+[AI_META:OPTIMIZE_RESPONSE_GENERATOR] // Optimizar generador respuestas
+[AI_META:UPDATE_SENTIMENT_MODEL]     // Actualizar modelo sentimiento
+[AI_META:ENHANCE_UNDERSTANDING]     // Mejorar comprensión
+[AI_META:VALIDATE_ACCURACY]          // Validar precisión
+[AI_META:MONITOR_LEARNING]           // Monitorear aprendizaje
+[AI_META:ADAPT_STRATEGY]             // Adaptar estrategia
+[AI_META:IMPROVE_PERFORMANCE]       // Mejorar rendimiento
+[AI_META:SECURE_SYSTEM]              // Asegurar sistema
+[AI_META:SCALE_INTELLIGENCE]        // Escalar inteligencia
+
+### [NETWORK_META:] - META_COMANDOS_RED
+[NETWORK_META:CONFIGURE_TOPOLOGY]    // Configurar topología
+[NETWORK_META:OPTIMIZE_ROUTING]      // Optimizar enrutamiento
+[NETWORK_META:MONITOR_CONNECTIVITY]  // Monitorear conectividad
+[NETWORK_META:MANAGE_BANDWIDTH]      // Gestionar ancho banda
+[NETWORK_META:SECURE_CONNECTIONS]    // Asegurar conexiones
+[NETWORK_META:SCALE_NETWORK]         // Escalar red
+[NETWORK_META:OPTIMIZE_PERFORMANCE] // Optimizar rendimiento
+[NETWORK_META:MONITOR_TRAFFIC]       // Monitorear tráfico
+[NETWORK_META:MANAGE_RESOURCES]      // Gestionar recursos
+[NETWORK_META:MAINTAIN_INFRASTRUCTURE] // Mantener infraestructura
+
+---
+*Keywords DSL para messaging y redes AI con mailing y management de protocolos*
+*Incluye prompts sin RAG conductor, specs, praxis, cheatsheet networking y tokens lectura humana*
+*Versión 1.0 - 2026-03-24*

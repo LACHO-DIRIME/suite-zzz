@@ -1,0 +1,22 @@
+Este es un documento de prueba para el sistema RAG de DIRIME.
+
+Contenido sobre actos notariales:
+- El acto notarial certifica la autenticidad de los documentos
+- La certificación notarial requiere validación de identidad
+- El notario certifica actos con valor jurídico
+- Los documentos notariales son públicos y fehacientes
+- La certificación notarial da fe pública
+
+Proceso de certificación:
+1. Verificación de identidad
+2. Validación del documento
+3. Certificación del acto
+4. Registro en el ledger
+5. Archivo del documento
+
+Tipos de actos notariales:
+- Testamentos
+- Poderes
+- Contratos
+- Escrituras
+- Protocolos

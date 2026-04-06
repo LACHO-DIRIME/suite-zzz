@@ -1,0 +1,186 @@
+# KEYWORDS DE PRAXIS SPEC PARA DSL APLICADO A EDICIÓN DE DISEÑO MODULAR
+# DSL para programación de macros sobre micro componentes de edición
+# Fecha: 2026-03-24
+
+## ══ PRAXIS SPEC - EDICIÓN DE DISEÑO MODULAR ══════════════════════════════════
+
+### [EDIT:] - OPERACIÓN_EDICIÓN
+[EDIT:INSERT_COMPONENT]         // Insertar componente modular
+[EDIT:DELETE_COMPONENT]         // Eliminar componente modular
+[EDIT:MODIFY_COMPONENT]         // Modificar componente modular
+[EDIT:REPLACE_COMPONENT]        // Reemplazar componente modular
+[EDIT:COPY_COMPONENT]           // Copiar componente modular
+
+### [COMP:] - COMPONENTE_EDICIÓN
+[COMP:TEXT_BLOCK]               // Bloque de texto
+[COMP:CODE_BLOCK]               // Bloque de código
+[COMP:MARKUP_BLOCK]             // Bloque de markup
+[COMP:DATA_BLOCK]               // Bloque de datos
+[COMP:STRUCTURE_BLOCK]          // Bloque de estructura
+
+### [PATTERN:] - PATRÓN_EDICIÓN
+[PATTERN:REPEAT_BLOCK]           // Repetir bloque
+[PATTERN:CONDITIONAL_BLOCK]      // Bloque condicional
+[PATTERN:ITERATIVE_BLOCK]        // Bloque iterativo
+[PATTERN:NESTED_BLOCK]           // Bloque anidado
+[PATTERN:TEMPLATE_BLOCK]         // Bloque plantilla
+
+### [MACRO:] - MACRO_EDICIÓN
+[MACRO:EXPAND_TEMPLATE]          // Expandir plantilla
+[MACRO:APPLY_PATTERN]            // Aplicar patrón
+[MACRO:GENERATE_CODE]            // Generar código
+[MACRO:TRANSFORM_DATA]           // Transformar datos
+[MACRO:VALIDATE_STRUCTURE]       // Validar estructura
+
+### [TRANSFORM:] - TRANSFORMACIÓN_EDICIÓN
+[TRANSFORM:REFACTOR]             // Refactorizar
+[TRANSFORM:RENAME]               // Renombrar
+[TRANSFORM:RESTRUCTURE]          // Reestructurar
+[TRANSFORM:OPTIMIZE]             // Optimizar
+[TRANSFORM:MINIFY]               // Minimizar
+
+## ══ HERRAMIENTAS DE EDICIÓN MODULAR ══════════════════════════════════
+
+### [TOOL:] - HERRAMIENTA_EDICIÓN
+[TOOL:SYNTAX_HIGHLIGHTER]        // Resaltador de sintaxis
+[TOOL:CODE_COMPLETION]          // Completado de código
+[TOOL:ERROR_DETECTOR]           // Detector de errores
+[TOOL:FORMATER]                 // Formateador
+[TOOL:LINTER]                   // Analizador de estilo
+
+### [VIEW:] - VISTA_EDICIÓN
+[VIEW:SOURCE_VIEW]              // Vista fuente
+[VIEW:PREVIEW_VIEW]             // Vista previa
+[VIEW:STRUCTURE_VIEW]           // Vista estructura
+[VIEW:OUTLINE_VIEW]              // Vista esquema
+[VIEW:HIERARCHY_VIEW]           // Vista jerarquía
+
+### [NAV:] - NAVEGACIÓN_EDICIÓN
+[NAV:GOTO_DEFINITION]           // Ir a definición
+[NAV:FIND_REFERENCES]           // Encontrar referencias
+[NAV:SYMBOL_SEARCH]             // Búsqueda de símbolos
+[NAV:FILE_NAVIGATOR]            // Navegador de archivos
+[NAV:BOOKMARK_NAVIGATOR]        // Navegador de marcadores
+
+## ══ EDICIÓN DE LENGUAJES ESPECÍFICOS ══════════════════════════════════
+
+### [LANG_EDIT:] - EDICIÓN_LENGUAJE
+[LANG_EDIT:MARKDOWN]             // Edición Markdown
+[LANG_EDIT:JSON]                 // Edición JSON
+[LANG_EDIT:YAML]                 // Edición YAML
+[LANG_EDIT:XML]                  // Edición XML
+[LANG_EDIT:TOML]                 // Edición TOML
+
+### [CODE_EDIT:] - EDICIÓN_CÓDIGO
+[CODE_EDIT:FUNCTION]             // Edición de funciones
+[CODE_EDIT:CLASS]                // Edición de clases
+[CODE_EDIT:INTERFACE]            // Edición de interfaces
+[CODE_EDIT:MODULE]               // Edición de módulos
+[CODE_EDIT:PACKAGE]              // Edición de paquetes
+
+### [DATA_EDIT:] - EDICIÓN_DATOS
+[DATA_EDIT:SCHEMA]               // Edición de esquemas
+[DATA_EDIT:VALIDATION]           // Edición de validación
+[DATA_EDIT:MIGRATION]            // Edición de migración
+[DATA_EDIT:TRANSFORMATION]       // Edición de transformación
+[DATA_EDIT:SERIALIZATION]        // Edición de serialización
+
+## ══ EDICIÓN COLABORATIVA ═══════════════════════════════════════════
+
+### [COLLAB:] - COLABORACIÓN_EDICIÓN
+[COLLAB:REAL_TIME]              // Edición en tiempo real
+[COLLAB:VERSION_CONTROL]        // Control de versiones
+[COLLAB:MERGE_CONFLICT]          // Resolución de conflictos
+[COLLAB:REVIEW_PROCESS]          // Proceso de revisión
+[COLLAB:COMMENT_SYSTEM]         // Sistema de comentarios
+
+### [SYNC:] - SINCRONIZACIÓN_EDICIÓN
+[SYNC:AUTO_SAVE]                // Guardado automático
+[SYNC:CHANGE_DETECTION]         // Detección de cambios
+[SYNC:CONFLICT_RESOLUTION]       // Resolución de conflictos
+[SYNC:STATE_SYNC]                // Sincronización de estado
+[SYNC:LOCK_MANAGEMENT]           // Gestión de bloqueos
+
+## ══ EDICIÓN AVANZADA ═══════════════════════════════════════════════
+
+### [ADVANCED:] - EDICIÓN_AVANZADA
+[ADVANCED:MACRO_RECORDING]      // Grabación de macros
+[ADVANCED:BATCH_PROCESSING]      // Procesamiento por lotes
+[ADVANCED:TEMPLATE_ENGINE]       // Motor de plantillas
+[ADVANCED:PLUGIN_SYSTEM]         // Sistema de plugins
+[ADVANCED:EXTENSION_API]         // API de extensiones
+
+### [INTELLIGENT:] - EDICIÓN_INTELIGENTE
+[INTELLIGENT:AI_ASSIST]         // Asistente IA
+[INTELLIGENT:PATTERN_RECOGNITION] // Reconocimiento de patrones
+[INTELLIGENT:CODE_SUGGESTION]   // Sugerencia de código
+[INTELLIGENT:ERROR_PREDICTION]  // Predicción de errores
+[INTELLIGENT:REFACTOR_SUGGEST]  // Sugerencia de refactor
+
+## ══ EDICIÓN DE CONFIGURACIÓN ═══════════════════════════════════════════
+
+### [CONFIG:] - CONFIGURACIÓN_EDICIÓN
+[CONFIG:EDITOR_SETTINGS]        // Configuración del editor
+[CONFIG:SYNTAX_RULES]           // Reglas de sintaxis
+[CONFIG:FORMATTING_RULES]       // Reglas de formato
+[CONFIG:VALIDATION_RULES]       // Reglas de validación
+[CONFIG:THEME_SETTINGS]         // Configuración de temas
+
+### [PROFILE:] - PERFIL_EDICIÓN
+[PROFILE:DEVELOPER]             // Perfil desarrollador
+[PROFILE:DESIGNER]              // Perfil diseñador
+[PROFILE:ANALYST]               // Perfil analista
+[PROFILE:REVIEWER]              // Perfil revisor
+[PROFILE:ADMIN]                 // Perfil administrador
+
+## ══ EDICIÓN DE DOCUMENTACIÓN ═══════════════════════════════════════════
+
+### [DOC_EDIT:] - EDICIÓN_DOCUMENTACIÓN
+[DOC_EDIT:API_DOCS]              // Documentación API
+[DOC_EDIT:USER_GUIDE]            // Guía de usuario
+[DOC_EDIT:TECHNICAL_DOCS]        // Documentación técnica
+[DOC_EDIT:TUTORIAL]              // Tutorial
+[DOC_EDIT:REFERENCE]             // Referencia
+
+### [GEN:] - GENERACIÓN_DOCUMENTACIÓN
+[GEN:FROM_CODE]                 // Generar desde código
+[GEN:FROM_COMMENTS]              // Generar desde comentarios
+[GEN:FROM_SCHEMA]               // Generar desde esquema
+[GEN:FROM_EXAMPLES]              // Generar desde ejemplos
+[GEN:FROM_TESTS]                 // Generar desde pruebas
+
+## ══ VALIDACIÓN Y CALIDAD ══════════════════════════════════════════════
+
+### [VALIDATE:] - VALIDACIÓN_EDICIÓN
+[VALIDATE:SYNTAX_CHECK]          // Verificación sintáctica
+[VALIDATE:SEMANTIC_CHECK]        // Verificación semántica
+[VALIDATE:STYLE_CHECK]           // Verificación de estilo
+[VALIDATE:PERFORMANCE_CHECK]     // Verificación de rendimiento
+[VALIDATE:SECURITY_CHECK]         // Verificación de seguridad
+
+### [QUALITY:] - CALIDAD_EDICIÓN
+[QUALITY:CODE_COVERAGE]          // Cobertura de código
+[QUALITY:COMPLEXITY_ANALYSIS]    // Análisis de complejidad
+[QUALITY:DUPLICATE_DETECTION]   // Detección de duplicados
+[QUALITY:METRICS_TRACKING]       // Seguimiento de métricas
+[QUALITY:BENCHMARK_TESTING]      // Pruebas de benchmark
+
+## ══ META-COMANDOS DE EDICIÓN ═══════════════════════════════════════════
+
+### [ACTION:] - ACCIÓN_EDICIÓN
+[ACTION:UNDO]                    // Deshacer
+[ACTION:REDO]                    // Rehacer
+[ACTION:CUT]                     // Cortar
+[ACTION:COPY]                    // Copiar
+[ACTION:PASTE]                   // Pegar
+
+### [MODE:] - MODO_EDICIÓN
+[MODE:INSERT]                   // Modo inserción
+[MODE:OVERWRITE]                // Modo sobrescritura
+[MODE:COMMAND]                  // Modo comando
+[MODE:VISUAL]                   // Modo visual
+[MODE:SELECT]                   // Modo selección
+
+---
+*Keywords DSL para praxis spec de edición modular*
+*Versión 1.0 - 2026-03-24*

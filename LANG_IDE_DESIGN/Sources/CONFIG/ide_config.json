@@ -1,0 +1,64 @@
+{
+  "IDE_ID": "LANG_DESIGN_IDE",
+  "VERSION": "0.1.0",
+  "PHASE": 1,
+  "SYSTEM": "parallel to DIRIME/LACHO",
+  "DATE_CREATED": "2026-03-22",
+
+  "ACTIVE_LANGUAGES": ["LACHO", "C", "COOKIE_DOG"],
+
+  "AXES_PHASE1": [
+    "AXIS_LIST", "INDEX_CODE", "LANG_FILE", "TOKEN_ZIP",
+    "SCAN_GRAPH", "EXCEPTION", "METHOD_SET", "PEEK_CLUSTER",
+    "CLI_GUI", "PRINT_EXEC", "DICC_DEF"
+  ],
+  "AXES_PHASE2": [
+    "CLOUD_WORLD", "LAND_OTHER", "HARDWARE", "HOME_MAKE",
+    "LOCAL_MAP", "WORKER_STATS", "CLOUD_HOST", "LICENCE_GIT",
+    "AUTH_SEC", "API_LIFE"
+  ],
+  "AXES_PHASE3": [
+    "MANTENCE", "OBSERV", "DEPLOY_PIPE", "QUANTUM_SEC", "COMPLIANCE"
+  ],
+
+  "CONV_NOTATION": {
+    "FORMULA": "(A ∩ B) ⟷ # | ≡",
+    "SEPARATOR": "_",
+    "ACCESSOR": ".",
+    "DEFINITION": "::=",
+    "CONVERGE": "=>",
+    "SYMBOLON": "#",
+    "REGULA": "|",
+    "IDENTITY": "≡"
+  },
+
+  "LACHO_LIBRARIES": [
+    "TRUST", "SAMU", "CRYPTO", "GATE",
+    "STACKING", "WORK", "SOCIAL", "METHOD", "ACTIVITY"
+  ],
+  "LACHO_BIND_OPERATOR": "=><=" ,
+  "LACHO_ABORT_OPERATOR": "!! Abort !!",
+  "LACHO_SCALAR_MIN": 0.80,
+
+  "COOKIE_DOG_PROTOCOL": "DOG_SECURITY_v1",
+  "COOKIE_DOG_AUTH_TYPE": "COOKIE_BASED",
+  "COOKIE_DOG_ZERO_TRUST": true,
+
+  "PATHS": {
+    "CORE": "CORE/",
+    "AXES": "AXES/",
+    "LANG_SAMPLES": "LANG/samples/",
+    "LANG_SPECS": "LANG/specs/",
+    "TOOLS": "TOOLS/",
+    "TESTS": "TESTS/",
+    "DOCS": "DOCS/"
+  },
+
+  "NAMING_CONVENTION": {
+    "CLASSES": "PascalCase",
+    "FUNCTIONS": "snake_case",
+    "CONSTANTS": "UPPER_CASE",
+    "FILES": "snake_case.py",
+    "CONFIG_KEYS": "UPPER_CASE"
+  }
+}
